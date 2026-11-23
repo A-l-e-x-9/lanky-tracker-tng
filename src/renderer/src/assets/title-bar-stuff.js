@@ -33,9 +33,9 @@
         case 6:
           titleBar.innerHTML = "<header id='funky'><h1>Lanky Tracker<br><sub>New Funky Mode!</sub></h1><h2><a href='https://www.youtube.com/watch?v=7h7bnYA1LXE'>What a Funky!</a></h2><p id='tip'></p></header>"
           if (isDST) {
-            getBody.style.backgroundColor = "#ffffff"
-          } else {
             getBody.style.backgroundColor = "#002040"
+          } else {
+            getBody.style.backgroundColor = "#ffffff"
           }
           break
         case 5:

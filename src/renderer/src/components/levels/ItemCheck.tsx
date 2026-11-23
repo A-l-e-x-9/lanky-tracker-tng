@@ -34,6 +34,7 @@ const ItemCheck: React.FC<ItemCheckProps> = (props) => {
   const isBonusSeed = useKRoolKontracts('Bonus Levels')
   const isKeyCheck = useKRoolKontracts('Keys')
   const isDKArcadeSeed = useKRoolKontracts('Round 2 of DK Arcade')
+  const isToyMonsterSeed = useKRoolKontracts('Defeat the Toy Monster')
   const isKRoolsChallenge = useDonkStore(useShallow((state) => state.winCondition.kRoolChallenge))
   const medalsInRotation = useDonkStore(useShallow((state) => state.settings.poolBananaMedals))
   const ninCoin = useDonkStore(useShallow((state) => state.settings.poolNintendoCoin))
@@ -102,7 +103,8 @@ const ItemCheck: React.FC<ItemCheckProps> = (props) => {
     || props.id === 7033
     || props.id === 7040
     || props.id === 7043))
-  || (isDKArcadeSeed && props.id === 3005)) {
+  || (isDKArcadeSeed && props.id === 3005)
+  || (isToyMonsterSeed && props.id === 3040)) {
     rowNames.push('foolish')
   } else if (isHoard) {
     rowNames.push('woth')
