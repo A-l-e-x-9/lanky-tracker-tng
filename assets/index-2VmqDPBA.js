@@ -55252,7 +55252,6 @@ const SimpleIcon = (props) => {
         alt: props.title,
         title: props.title,
         width: 24,
-        height: 24,
         src: props.imgUrl,
         style: { filter: `grayscale(${value ? "0" : "1"})` }
       }
@@ -56768,7 +56767,6 @@ const SimpleRadioIcon = (props) => {
         alt: props.title,
         title: props.title,
         width: 24,
-        height: 24,
         src: props.imgUrl,
         style: { filter: `grayscale(${value ? "0" : "1"})` }
       }
@@ -56778,7 +56776,7 @@ const SimpleRadioIcon = (props) => {
 };
 const halfMedalIcon = "data:image/png;base64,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";
 const dropIcon = "" + new URL("beaver-hQ5QlB0C.png", import.meta.url).href;
-const bonusBarrelIcon = "" + new URL("bonus-Bf3zX_ol.png", import.meta.url).href;
+const bonusBarrelIcon = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAvCAMAAAC18jgTAAAAV1BMVEX///94eHCgoKDQ0NBwQCAgGBiIUCgoMDBQUFDYmABYMBiwaDCYWCh4cGhAKBC4uLAYEAjIeDgoGAioaDhIAABwSABAMACgCAj4+Pj4aAhgAACACAj42AgKclOAAAAAAXRSTlMAQObYZgAAAmRJREFUeF51k+du5DAQgz2jXlzLluTe/zmP1PqUbIIj/MfgZ4ozgoeucZjnMULjOA+/NM7jGO00bduybW7LIY7fbZjZUhkE5Bwg/4U86jRZ34EJAKBliz0A2d5bPLn5kAPQMyICsqcszYtwzpb5AkaccAGoeWmydX40IqCxJVBxRCcm2NA/gDP6Wn0DcrZ+hN0BrIaaIZC0uuYOwKYeP1QIuOl/wLwWrgKNQvwNzOMKVQSw8wKGMRc2zoWLA1AIXGNz1EyVtZSKlzeAq6q1WqqstRQAFv76LYGbytZmADDAZr+WGoblAhCZqhIQk6R4opgCwIvA9iQlY3IWTUlXtowxBAILbx8lJUHWwE+KllFNwBIboOJcmCTd72Se96QxqPmjMVY/bACMcYB2APdn2oGpiSYliWVtwMJwY9L+oIwRvqCIbYtggWVPTzA3cwk2ouwLgI+MxHgAqqLGPPCSxHLZFQD8TVDtfiD9OA4xZmdAA8bBNaARhxoB1oCkPwDOcFOjO49QBBhjjfiCPTgCYl4JHIIACA5GwBFoPhNeeoB4MRIGhwhtQzBBz/MUIHsDdgQAWAg8L+Dz8zjOBuBzj8schgUSdEw7S4L7IAA72xAaQDnMmdhBlUWUDWHnCMA1YJF0osMlLupP0OCRwAgKe7gAlWsEo3nogCSMeTtvt9vxgYLQLiKxA5Kg80RF9Acg/I3R8gsQXDu3QbDdFAhrmcCWfRD424YR1WYA9DtBYEr0t0mSMCDH0IEmWNc/lHOm3fxOOKj/ppFLdG54J8IS+IQYm0v/jehyTT2/I52h29N/QtS7+Rd4XT0vUq2TGwAAAABJRU5ErkJggg==";
 const bananaIcon = "data:image/png;base64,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";
 const anyGunIcon = "" + new URL("hard_shoot-B_JOAn4q.png", import.meta.url).href;
 const melonIcon = "data:image/png;base64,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";
@@ -60647,6 +60645,7 @@ const Kontracts = () => {
   const taskCountList = [taskCount1, taskCount2, taskCount3, taskCount4, taskCount5, taskCount6, taskCount7, taskCount8];
   let [task1State, task2State, task3State, task4State, task5State, task6State, task7State, task8State] = ["not-available", "not-available", "not-available", "not-available", "not-available", "not-available", "not-available", "not-available"];
   const allTaskStates = [task1State, task2State, task3State, task4State, task5State, task6State, task7State, task8State];
+  let t9 = [t1, t2, t3, t4, t5, t6, t7, t8];
   const currentKeyCount = useCurrentKeyCount();
   const kaptures = useKremKaptureEnemyCount();
   const currentGBCount = useCurrentGBCount();
@@ -60670,6 +60669,50 @@ const Kontracts = () => {
     } else {
       allTaskStates[i] = "not-available";
     }
+    switch (taskList[i]) {
+      case "Keys":
+        t9[i] = keyIcon;
+        break;
+      case "Kremling Kapture":
+        t9[i] = filmIcon;
+        break;
+      case "Golden Bananas":
+        t9[i] = gbIcon;
+        break;
+      case "Blueprints":
+        t9[i] = bpIcon;
+        break;
+      case "Company Coins":
+        t9[i] = coCoinIcon;
+        break;
+      case "Medals":
+        t9[i] = medalIcon;
+        break;
+      case "Crowns":
+        t9[i] = crownIcon;
+        break;
+      case "Fairies":
+        t9[i] = fairyIcon;
+        break;
+      case "Rainbow Coins":
+        t9[i] = rainbowCoinIcon;
+        break;
+      case "The Bean™":
+        t9[i] = theBean;
+        break;
+      case "Pearls":
+        t9[i] = pearlIcon;
+        break;
+      case "Bosses":
+        t9[i] = kutOutIcon;
+        break;
+      case "Bonus Levels":
+        t9[i] = bonusBarrelIcon;
+        break;
+      case "Barrel Blast Courses":
+        t9[i] = dkc2BarrelCannon;
+        break;
+    }
   }
   if (isKontractSeed) {
     return /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "kontract-section", children: [
@@ -60683,7 +60726,7 @@ const Kontracts = () => {
             {
               storeKey: "taskCount1",
               title: "Amount of the item you need to complete this task.",
-              imgUrl: t1,
+              imgUrl: t9[0],
               prefix: "taskCount",
               setCount: setTaskCount,
               maxValue: task1 === "Golden Bananas" || task1 === "Medals" || task1 === "Crowns" || task1 === "Fairies" || task1 === "Rainbow Coins" || task1 === "Pearls" ? 255 : task1 === "Bosses" || task1 === "Barrel Blast Courses" ? 7 : task1 === "Keys" ? 8 : task1 === "Kremling Kapture" ? 42 : task1 === "Blueprints" ? 40 : task1 === "Company Coins" ? 2 : task1 === "The Bean™" ? 1 : task1 === "Bonus Levels" ? 43 : 0
@@ -60699,7 +60742,7 @@ const Kontracts = () => {
             {
               storeKey: "taskCount2",
               title: "Amount of the item you need to complete this task.",
-              imgUrl: t2,
+              imgUrl: t9[1],
               prefix: "taskCount",
               setCount: setTaskCount,
               maxValue: task2 === "Golden Bananas" || task2 === "Medals" || task2 === "Crowns" || task2 === "Fairies" || task2 === "Rainbow Coins" || task2 === "Pearls" ? 255 : task2 === "Bosses" || task2 === "Barrel Blast Courses" ? 7 : task2 === "Keys" ? 8 : task2 === "Kremling Kapture" ? 42 : task2 === "Blueprints" ? 40 : task2 === "Company Coins" ? 2 : task2 === "The Bean™" ? 1 : task2 === "Bonus Levels" ? 43 : 0
@@ -60715,7 +60758,7 @@ const Kontracts = () => {
             {
               storeKey: "taskCount3",
               title: "Amount of the item you need to complete this task.",
-              imgUrl: t3,
+              imgUrl: t9[2],
               prefix: "taskCount",
               setCount: setTaskCount,
               maxValue: task3 === "Golden Bananas" || task3 === "Medals" || task3 === "Crowns" || task3 === "Fairies" || task3 === "Rainbow Coins" || task3 === "Pearls" ? 255 : task3 === "Bosses" || task3 === "Barrel Blast Courses" ? 7 : task3 === "Keys" ? 8 : task3 === "Kremling Kapture" ? 42 : task3 === "Blueprints" ? 40 : task3 === "Company Coins" ? 2 : task3 === "The Bean™" ? 1 : task3 === "Bonus Levels" ? 43 : 0
@@ -60731,7 +60774,7 @@ const Kontracts = () => {
             {
               storeKey: "taskCount4",
               title: "Amount of the item you need to complete this task.",
-              imgUrl: t4,
+              imgUrl: t9[3],
               prefix: "taskCount",
               setCount: setTaskCount,
               maxValue: task4 === "Golden Bananas" || task4 === "Medals" || task4 === "Crowns" || task4 === "Fairies" || task4 === "Rainbow Coins" || task4 === "Pearls" ? 255 : task4 === "Bosses" || task4 === "Barrel Blast Courses" ? 7 : task4 === "Keys" ? 8 : task4 === "Kremling Kapture" ? 42 : task4 === "Blueprints" ? 40 : task4 === "Company Coins" ? 2 : task4 === "The Bean™" ? 1 : task4 === "Bonus Levels" ? 43 : 0
@@ -60747,7 +60790,7 @@ const Kontracts = () => {
             {
               storeKey: "taskCount5",
               title: "Amount of the item you need to complete this task.",
-              imgUrl: t5,
+              imgUrl: t9[4],
               prefix: "taskCount",
               setCount: setTaskCount,
               maxValue: task5 === "Golden Bananas" || task5 === "Medals" || task5 === "Crowns" || task5 === "Fairies" || task5 === "Rainbow Coins" || task5 === "Pearls" ? 255 : task5 === "Bosses" || task5 === "Barrel Blast Courses" ? 7 : task5 === "Keys" ? 8 : task5 === "Kremling Kapture" ? 42 : task5 === "Blueprints" ? 40 : task5 === "Company Coins" ? 2 : task5 === "The Bean™" ? 1 : task5 === "Bonus Levels" ? 43 : 0
@@ -60763,7 +60806,7 @@ const Kontracts = () => {
             {
               storeKey: "taskCount6",
               title: "Amount of the item you need to complete this task.",
-              imgUrl: t6,
+              imgUrl: t9[5],
               prefix: "taskCount",
               setCount: setTaskCount,
               maxValue: task6 === "Golden Bananas" || task6 === "Medals" || task6 === "Crowns" || task6 === "Fairies" || task6 === "Rainbow Coins" || task6 === "Pearls" ? 255 : task6 === "Bosses" || task6 === "Barrel Blast Courses" ? 7 : task6 === "Keys" ? 8 : task6 === "Kremling Kapture" ? 42 : task6 === "Blueprints" ? 40 : task6 === "Company Coins" ? 2 : task6 === "The Bean™" ? 1 : task6 === "Bonus Levels" ? 43 : 0
@@ -60779,7 +60822,7 @@ const Kontracts = () => {
             {
               storeKey: "taskCount7",
               title: "Amount of the item you need to complete this task.",
-              imgUrl: t7,
+              imgUrl: t9[6],
               prefix: "taskCount",
               setCount: setTaskCount,
               maxValue: task7 === "Golden Bananas" || task7 === "Medals" || task7 === "Crowns" || task7 === "Fairies" || task7 === "Rainbow Coins" || task7 === "Pearls" ? 255 : task7 === "Bosses" || task7 === "Barrel Blast Courses" ? 7 : task7 === "Keys" ? 8 : task7 === "Kremling Kapture" ? 42 : task7 === "Blueprints" ? 40 : task7 === "Company Coins" ? 2 : task7 === "The Bean™" ? 1 : task7 === "Bonus Levels" ? 43 : 0
@@ -60795,7 +60838,7 @@ const Kontracts = () => {
             {
               storeKey: "taskCount8",
               title: "Amount of the item you need to complete this task.",
-              imgUrl: t8,
+              imgUrl: t9[7],
               prefix: "taskCount",
               setCount: setTaskCount,
               maxValue: task8 === "Golden Bananas" || task8 === "Medals" || task8 === "Crowns" || task8 === "Fairies" || task8 === "Rainbow Coins" || task8 === "Pearls" ? 255 : task8 === "Bosses" || task8 === "Barrel Blast Courses" ? 7 : task8 === "Keys" ? 8 : task8 === "Kremling Kapture" ? 42 : task8 === "Blueprints" ? 40 : task8 === "Company Coins" ? 2 : task8 === "The Bean™" ? 1 : task8 === "Bonus Levels" ? 43 : 0
