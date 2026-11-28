@@ -60501,6 +60501,56 @@ const taskToIcon = (task) => {
       return unknownIcon;
   }
 };
+const taskState = (task) => {
+  switch (task) {
+    case "Keys":
+      return "not-available";
+    case "Kremling Kapture":
+      return "not-available";
+    case "Golden Bananas":
+      return "not-available";
+    case "Blueprints":
+      return "not-available";
+    case "Company Coins":
+      return "not-available";
+    case "Medals":
+      return "not-available";
+    case "Crowns":
+      return "not-available";
+    case "Fairies":
+      return "not-available";
+    case "Rainbow Coins":
+      return "not-available";
+    case "The Bean™":
+      return "not-available";
+    case "Pearls":
+      return "not-available";
+    case "Bosses":
+      return "not-available";
+    case "Bonus Levels":
+      return "not-available";
+    case "Barrel Blast Courses":
+      return "not-available";
+    case "Get Key 8 only":
+      return "not-available";
+    case "Kill the Wabbit":
+      return "not-available";
+    case "Complete the DK Rap":
+      return "not-available";
+    case "Take Down the Mechfish Agenda":
+      return "not-available";
+    case "Round 2 of DK Arcade":
+      return "not-available";
+    case "Jetpac":
+      return "not-available";
+    case "Defeat the Toy Monster":
+      return "not-available";
+    case "Get the Rareware Banana":
+      return "not-available";
+    default:
+      return "not-available";
+  }
+};
 const nextTask = (task) => {
   switch (task) {
     case "Keys":
@@ -60620,18 +60670,21 @@ const TaskSelector = ({ storeKey }) => {
     }
   };
   const taskTitle = task !== "" ? task : "None";
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(
-    "img",
-    {
-      alt: taskTitle,
-      title: taskTitle,
-      height: 24,
-      src: taskToIcon(task),
-      onClick: handleNextTask,
-      onContextMenu: handlePrevTask,
-      onWheel: handleWheel
-    }
-  ) });
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      "img",
+      {
+        alt: taskTitle,
+        title: taskTitle,
+        height: 24,
+        src: taskToIcon(task),
+        onClick: handleNextTask,
+        onContextMenu: handlePrevTask,
+        onWheel: handleWheel
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: taskState(task), children: "⬤" })
+  ] });
 };
 const Kontracts = () => {
   const isKontractSeed = useDonkStore(useShallow((state) => state.winCondition.kontracts));
