@@ -60652,7 +60652,7 @@ const Kontracts = () => {
               imgUrl: t1,
               prefix: "taskCount",
               setCount: setTaskCount,
-              maxValue: task1 === "Golden Bananas" ? 255 : task1 === "Bosses" ? 7 : task1 === "Keys" ? 8 : task1 === "Kremling Kapture" ? 42 : task1 === "Blueprints" ? 40 : task1 === "Company Coins" ? 2 : task1 === "The Bean™" ? 1 : task1 === "Bonus Levels" ? 43 : 0
+              maxValue: task1 === "Golden Bananas" || task1 === "Medals" || task1 === "Crowns" || task1 === "Fairies" || task1 === "Rainbow Coins" || task1 === "Pearls" ? 255 : task1 === "Bosses" || task1 === "Barrel Blast Courses" ? 7 : task1 === "Keys" ? 8 : task1 === "Kremling Kapture" ? 42 : task1 === "Blueprints" ? 40 : task1 === "Company Coins" ? 2 : task1 === "The Bean™" ? 1 : task1 === "Bonus Levels" ? 43 : 0
             }
           )
         ] }),
