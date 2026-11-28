@@ -2,7 +2,6 @@ import { WheelEvent } from 'react'
 import { useShallow } from 'zustand/react/shallow'
 import useDonkStore from '@renderer/store'
 import { Task } from '@renderer/store/common'
-import { useTheFridge } from '@renderer/hooks/helm'
 
 import unknownIcon from '../../assets/images/unknown.png'
 import keyIcon from '../../assets/images/key.png'
@@ -80,92 +79,6 @@ const RWGBIcon = unknownIcon
       return RWGBIcon
     default:
       return unknownIcon
-  }
-}
-
-export const taskState = (task: Task): string => {
-const hasKey8 = useDonkStore(useShallow((state) => state.key8))
-const tookItToTheFridge = useTheFridge()
-const [didCheck] = useDonkStore(useShallow((state) => [state.checks]))
-  switch (task) {
-    case 'Keys':
-      return 'not-available'
-    case 'Kremling Kapture':
-      return 'not-available'
-    case 'Golden Bananas':
-      return 'not-available'
-    case 'Blueprints':
-      return 'not-available'
-    case 'Company Coins':
-      return 'not-available'
-    case 'Medals':
-      return 'not-available'
-    case 'Crowns':
-      return 'not-available'
-    case 'Fairies':
-      return 'not-available'
-    case 'Rainbow Coins':
-      return 'not-available'
-    case 'The Bean™':
-      return 'not-available'
-    case 'Pearls':
-      return 'not-available'
-    case 'Bosses':
-      return 'not-available'
-    case 'Bonus Levels':
-      return 'not-available'
-    case 'Barrel Blast Courses':
-      return 'not-available'
-    case 'Get Key 8 only':
-      if (hasKey8) {
-        return 'available'
-      } else {
-        return 'not-available'
-      }
-    case 'Kill the Wabbit':
-      if (didCheck[6042]) {
-        return 'available'
-      } else {
-        return 'not-available'
-      }
-    case 'Complete the DK Rap':
-      if (tookItToTheFridge) {
-        return 'available'
-      } else {
-        return 'not-available'
-      }
-    case 'Take Down the Mechfish Agenda':
-      if (didCheck[4012]) {
-        return 'available'
-      } else {
-        return 'not-available'
-      }
-    case 'Round 2 of DK Arcade':
-      if (didCheck[3005]) {
-        return 'available'
-      } else {
-        return 'not-available'
-      }
-    case 'Jetpac':
-      if (didCheck[105]) {
-        return 'available'
-      } else {
-        return 'not-available'
-      }
-    case 'Defeat the Toy Monster':
-      if (didCheck[3040]) {
-        return 'available'
-      } else {
-        return 'not-available'
-      }
-    case 'Get the Rareware Banana':
-      if (didCheck[47]) {
-        return 'available'
-      } else {
-        return 'not-available'
-      }
-    default:
-      return 'not-available'
   }
 }
 
@@ -307,7 +220,6 @@ const TaskSelector: React.FC<TaskSelectorProps> = ({ storeKey }) => {
         onContextMenu={handlePrevTask}
         onWheel={handleWheel}
       />
-      <span className={taskState(task)}>⬤</span>
     </>
   )
 }
