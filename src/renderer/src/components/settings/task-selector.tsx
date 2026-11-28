@@ -2,6 +2,7 @@ import { WheelEvent } from 'react'
 import { useShallow } from 'zustand/react/shallow'
 import useDonkStore from '@renderer/store'
 import { Task } from '@renderer/store/common'
+import { useTheFridge } from '@renderer/hooks/helm'
 
 import unknownIcon from '../../assets/images/unknown.png'
 import keyIcon from '../../assets/images/key.png'
@@ -83,6 +84,8 @@ const RWGBIcon = unknownIcon
 }
 
 export const taskState = (task: Task): string => {
+const hasKey8 = useDonkStore(useShallow((state) => state.key8))
+const tookItToTheFridge = useTheFridge()
 const [didCheck] = useDonkStore(useShallow((state) => [state.checks]))
   switch (task) {
     case 'Keys':
@@ -114,19 +117,47 @@ const [didCheck] = useDonkStore(useShallow((state) => [state.checks]))
     case 'Barrel Blast Courses':
       return 'not-available'
     case 'Get Key 8 only':
-      return 'not-available'
+      if (hasKey8) {
+        return 'available'
+      } else {
+        return 'not-available'
+      }
     case 'Kill the Wabbit':
-      return 'not-available'
+      if (didCheck[6042]) {
+        return 'available'
+      } else {
+        return 'not-available'
+      }
     case 'Complete the DK Rap':
-      return 'not-available'
+      if (tookItToTheFridge) {
+        return 'available'
+      } else {
+        return 'not-available'
+      }
     case 'Take Down the Mechfish Agenda':
-      return 'not-available'
+      if (didCheck[4012]) {
+        return 'available'
+      } else {
+        return 'not-available'
+      }
     case 'Round 2 of DK Arcade':
-      return 'not-available'
+      if (didCheck[3005]) {
+        return 'available'
+      } else {
+        return 'not-available'
+      }
     case 'Jetpac':
-      return 'not-available'
+      if (didCheck[105]) {
+        return 'available'
+      } else {
+        return 'not-available'
+      }
     case 'Defeat the Toy Monster':
-      return 'not-available'
+      if (didCheck[3040]) {
+        return 'available'
+      } else {
+        return 'not-available'
+      }
     case 'Get the Rareware Banana':
       if (didCheck[47]) {
         return 'available'
