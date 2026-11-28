@@ -690,7 +690,7 @@ const GeneratorSettings: React.FC = () => {
                 imgUrl={pearlIcon}
                 prefix="fastChecks"
                 setCount={setFastCheck}
-                maxValue={5} //I don't currently know if the Randomizer allows the Mermaid to demand more than five Pearls if you allotted more with the Item Count Modifier; not currently increasing this cap
+                maxValue={5} //I don't currently know if the Randomizer allows the Mermaid to demand more than five Pearls if you allotted more with the Item Count Modifier as I usually set my seeds to require zero Pearls in this case; not currently increasing this cap
               />
             </>
             <h3>UI Settings</h3>

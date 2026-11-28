@@ -1,6 +1,6 @@
 import useDonkStore from '@renderer/store'
 import { useShallow } from 'zustand/react/shallow'
-
+import { Task } from '@renderer/store/common'
 import TaskSelector from './task-selector'
 import CountSelector from './CountSelector'
 
@@ -13,9 +13,10 @@ import t6 from '../../assets/images/6.png'
 import t7 from '../../assets/images/7.png'
 import t8 from '../../assets/images/8.png'
 
-const Kontracts = (): JSX.Element => {
+const Kontracts = (task: Task): JSX.Element => {
   const isKontractSeed = useDonkStore(useShallow((state) => state.winCondition.kontracts))
   const setTaskCount = useDonkStore(useShallow((state) => state.setTaskCount))
+  const [task1, task2, task3, task4, task5, task6, task7, task8] = useDonkStore(useShallow((state) => [state.task1, state.task2, state.task3, state.task4, state.task5, state.task6, state.task7, state.task8]))
   if (isKontractSeed) {
   return (
     <section className="kontract-section">
@@ -30,7 +31,7 @@ const Kontracts = (): JSX.Element => {
             imgUrl={t1}
             prefix="taskCount"
             setCount={setTaskCount}
-            maxValue={255}
+            maxValue={task1 === ('Golden Bananas' || 'Medals' || 'Crowns' || 'Fairies' || 'Rainbow Coins' || 'Pearls') ? 255 : task1 === ('Bosses' || 'Barrel Blast Courses') ? 7 : task1 === 'Keys' ? 8 : task1 === 'Kremling Kapture' ? 42 : task1 === 'Blueprints' ? 40 : task1 === 'Company Coins' ? 2 : task1 === 'The Bean™' ? 1 : task1 === 'Bonus Levels' ? 43 : 0} //The 43 count for Bonus Levels does not include the oil drum challenges in Helm (rendered in the tracker as "Shutting Down the Blast-O-Matic: [Kong name]"), which a seed WILL include if you have a sufficiently high number of bonuses as the goal, making the max 53 if you set Helm to require two bonuses and all five phases. Beware of this!
           />
         </section>
         <section className="task2">

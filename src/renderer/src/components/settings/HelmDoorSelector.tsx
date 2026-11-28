@@ -101,7 +101,7 @@ export const HelmDoorSelector2: React.FC = () => {
       <img
         className="simple-icon"
         height={24}
-        title={helmItem2 == 1 ? 'Golden Bananas' : helmItem2 == 2 ? 'Blueprints' : helmItem2 == 3 ? 'Company Coins' : helmItem2 == 4 ? 'Keys' : helmItem2 == 5 ? 'Banana Medals' : helmItem2 == 6 ? 'Battle Arena Crowns' : helmItem2 == 7 ? 'Banana Fairies' : helmItem2 == 8 ? 'Rainbow Coins' : helmItem2 == 9 ? 'THE BEAN' : helmItem2 == 10 ? 'Pearls' : 'Door already opened'}
+        title={helmItem2 == 1 ? 'Golden Bananas' : helmItem2 == 2 ? 'Blueprints' : helmItem2 == 3 ? 'Company Coins' : helmItem2 == 4 ? 'Keys' : helmItem2 == 5 ? 'Banana Medals' : helmItem2 == 6 ? 'Battle Arena Crowns' : helmItem2 == 7 ? 'Banana Fairies' : helmItem2 == 8 ? 'Rainbow Coins' : helmItem2 == 9 ? 'The Bean™' : helmItem2 == 10 ? 'Pearls' : 'Door already opened'}
         src={itemToIcon(helmItem2)}
         onClick={handleNextItem}
         onContextMenu={handlePrevItem}

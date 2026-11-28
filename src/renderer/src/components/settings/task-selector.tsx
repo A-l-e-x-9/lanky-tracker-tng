@@ -22,6 +22,7 @@ import wabbit from '../../assets/images/rabbit.png'
 import crankyIcon from '../../assets/images/cranky.png'
 import mechfishIcon from '../../assets/images/mechfish-agenda.png'
 import chunkyIcon from '../../assets/images/chunky.png'
+import kutOutIcon from '../../assets/images/kutout.png'
 
 type TaskSelectorProps = {
   storeKey: string
@@ -30,8 +31,6 @@ type TaskSelectorProps = {
 export const taskToIcon = (task: Task): string => {
   switch (task) {
     case 'Keys':
-    case 'Bosses':
-    case 'Get Key 8 only':
       return keyIcon
     case 'Kremling Kapture':
       return filmIcon
@@ -46,7 +45,6 @@ export const taskToIcon = (task: Task): string => {
     case 'Crowns':
       return crownIcon
     case 'Fairies':
-    case 'Get the Rareware Banana':
       return fairyIcon
     case 'Rainbow Coins':
       return rainbowCoinIcon
@@ -54,20 +52,28 @@ export const taskToIcon = (task: Task): string => {
       return theBean
     case 'Pearls':
       return pearlIcon
+    case 'Bosses':
+      return kutOutIcon
     case 'Bonus Levels':
       return bonusBarrelIcon
     case 'Barrel Blast Courses':
       return dkc2BarrelCannon
+    case 'Get Key 8 only':
+      return "Get Key 8 Only"
     case 'Kill the Wabbit':
       return wabbit
     case 'Complete the DK Rap':
-    case 'Round 2 of DK Arcade':
-    case 'Jetpac':
       return crankyIcon
     case 'Take Down the Mechfish Agenda':
       return mechfishIcon
+    case 'Round 2 of DK Arcade':
+      return "Round 2 of DK Arcade"
+    case 'Jetpac':
+      return "Jetpac"
     case 'Defeat the Toy Monster':
-      return chunkyIcon
+      return "Defeat the Toy Monster"
+    case 'Get the Rareware Banana':
+      return "Get the Rareware Banana"
     default:
       return unknownIcon
   }
