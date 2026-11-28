@@ -20,7 +20,6 @@ const SimpleRadioIcon: React.FC<SimpleIconProps> = (props) => {
         alt={props.title}
         title={props.title}
         width={24}
-        height={24}
         src={props.imgUrl}
         style={{ filter: `grayscale(${value ? '0' : '1'})` }}
       />

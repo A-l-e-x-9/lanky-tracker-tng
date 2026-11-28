@@ -13,6 +13,20 @@ import t5 from '../../assets/images/5.png'
 import t6 from '../../assets/images/6.png'
 import t7 from '../../assets/images/7.png'
 import t8 from '../../assets/images/8.png'
+import keyIcon from '../../assets/images/key.png'
+import filmIcon from '../../assets/images/film.png'
+import gbIcon from '../../assets/images/GB.png'
+import bpIcon from '../../assets/images/lanky_bp.png'
+import coCoinIcon from '../../assets/images/n64rw_coin.png'
+import medalIcon from '../../assets/images/bananamedal.gif'
+import crownIcon from '../../assets/images/crown.png'
+import fairyIcon from '../../assets/images/fairy.png'
+import rainbowCoinIcon from '../../assets/images/rainbowcoin.png'
+import theBean from '../../assets/images/bean.png'
+import pearlIcon from '../../assets/images/pearl.png'
+import bonusBarrelIcon from '../../assets/images/bonus.png'
+import dkc2BarrelCannon from '../../assets/images/dkc2-arrow-cannon.png'
+import kutOutIcon from '../../assets/images/kutout.png'
 
 const Kontracts = (): JSX.Element => {
   const isKontractSeed = useDonkStore(useShallow((state) => state.winCondition.kontracts))
@@ -23,6 +37,7 @@ const Kontracts = (): JSX.Element => {
   const taskCountList = [taskCount1, taskCount2, taskCount3, taskCount4, taskCount5, taskCount6, taskCount7, taskCount8]
   let [task1State, task2State, task3State, task4State, task5State, task6State, task7State, task8State] = ['not-available', 'not-available', 'not-available', 'not-available', 'not-available', 'not-available', 'not-available', 'not-available']
   const allTaskStates = [task1State, task2State, task3State, task4State, task5State, task6State, task7State, task8State]
+  let t = [t1, t2, t3, t4, t5, t6, t7, t8]
   const currentKeyCount = useCurrentKeyCount()
   const kaptures = useKremKaptureEnemyCount()
   const currentGBCount = useCurrentGBCount()
@@ -68,6 +83,52 @@ const Kontracts = (): JSX.Element => {
     } else {
       allTaskStates[i] = 'not-available'
     }
+    
+    switch (taskList[i]) {
+      case 'Keys':
+        t[i] = keyIcon
+        break
+      case 'Kremling Kapture':
+        t[i] = filmIcon
+        break
+      case 'Golden Bananas':
+        t[i] = gbIcon
+        break
+      case 'Blueprints':
+        t[i] = bpIcon
+        break
+      case 'Company Coins':
+        t[i] = coCoinIcon
+        break
+      case 'Medals':
+        t[i] = medalIcon
+        break
+      case 'Crowns':
+        t[i] = crownIcon
+        break
+      case 'Fairies':
+        t[i] = fairyIcon
+        break
+      case 'Rainbow Coins':
+        t[i] = rainbowCoinIcon
+        break
+      case 'The Bean™':
+        t[i] = theBean
+        break
+      case 'Pearls':
+        t[i] = pearlIcon
+        break
+      case 'Bosses':
+        t[i] = kutOutIcon
+        break
+      case 'Bonus Levels':
+        t[i] = bonusBarrelIcon
+        break
+      case 'Barrel Blast Courses':
+        t[i] = dkc2BarrelCannon
+        break
+      default: //do nothing, causing the counter icon to be the same as the number on the left. This is just here for GitHub, who judges this tracker much more strictly than the "npm run dev" environment and would have a cow if I didn't put a "default" here for some reason ("not all code paths return a value" or some shit). ~_~;
+    }
   }
 
   if (isKontractSeed) {
@@ -81,7 +142,7 @@ const Kontracts = (): JSX.Element => {
           <CountSelector
             storeKey="taskCount1"
             title="Amount of the item you need to complete this task."
-            imgUrl={t1}
+            imgUrl={t[0]}
             prefix="taskCount"
             setCount={setTaskCount}
             maxValue={(task1 === 'Golden Bananas' || task1 === 'Medals' || task1 === 'Crowns' || task1 === 'Fairies' || task1 === 'Rainbow Coins' || task1 === 'Pearls') ? 255 : (task1 === 'Bosses' || task1 === 'Barrel Blast Courses') ? 7 : task1 === 'Keys' ? 8 : task1 === 'Kremling Kapture' ? 42 : task1 === 'Blueprints' ? 40 : task1 === 'Company Coins' ? 2 : task1 === 'The Bean™' ? 1 : task1 === 'Bonus Levels' ? 43 : 0} //The 43 count for Bonus Levels does not include the oil drum challenges in Helm (rendered in the tracker as "Shutting Down the Blast-O-Matic: [Kong name]"), which a seed WILL include if you have a sufficiently high number of bonuses as the goal, making the max 53 if you set Helm to require two bonuses and all five phases. Beware of this!
@@ -94,7 +155,7 @@ const Kontracts = (): JSX.Element => {
           <CountSelector
             storeKey="taskCount2"
             title="Amount of the item you need to complete this task."
-            imgUrl={t2}
+            imgUrl={t[1]}
             prefix="taskCount"
             setCount={setTaskCount}
             maxValue={(task2 === 'Golden Bananas' || task2 === 'Medals' || task2 === 'Crowns' || task2 === 'Fairies' || task2 === 'Rainbow Coins' || task2 === 'Pearls') ? 255 : (task2 === 'Bosses' || task2 === 'Barrel Blast Courses') ? 7 : task2 === 'Keys' ? 8 : task2 === 'Kremling Kapture' ? 42 : task2 === 'Blueprints' ? 40 : task2 === 'Company Coins' ? 2 : task2 === 'The Bean™' ? 1 : task2 === 'Bonus Levels' ? 43 : 0}
@@ -107,7 +168,7 @@ const Kontracts = (): JSX.Element => {
           <CountSelector
             storeKey="taskCount3"
             title="Amount of the item you need to complete this task."
-            imgUrl={t3}
+            imgUrl={t[2]}
             prefix="taskCount"
             setCount={setTaskCount}
             maxValue={(task3 === 'Golden Bananas' || task3 === 'Medals' || task3 === 'Crowns' || task3 === 'Fairies' || task3 === 'Rainbow Coins' || task3 === 'Pearls') ? 255 : (task3 === 'Bosses' || task3 === 'Barrel Blast Courses') ? 7 : task3 === 'Keys' ? 8 : task3 === 'Kremling Kapture' ? 42 : task3 === 'Blueprints' ? 40 : task3 === 'Company Coins' ? 2 : task3 === 'The Bean™' ? 1 : task3 === 'Bonus Levels' ? 43 : 0}
@@ -120,7 +181,7 @@ const Kontracts = (): JSX.Element => {
           <CountSelector
             storeKey="taskCount4"
             title="Amount of the item you need to complete this task."
-            imgUrl={t4}
+            imgUrl={t[3]}
             prefix="taskCount"
             setCount={setTaskCount}
             maxValue={(task4 === 'Golden Bananas' || task4 === 'Medals' || task4 === 'Crowns' || task4 === 'Fairies' || task4 === 'Rainbow Coins' || task4 === 'Pearls') ? 255 : (task4 === 'Bosses' || task4 === 'Barrel Blast Courses') ? 7 : task4 === 'Keys' ? 8 : task4 === 'Kremling Kapture' ? 42 : task4 === 'Blueprints' ? 40 : task4 === 'Company Coins' ? 2 : task4 === 'The Bean™' ? 1 : task4 === 'Bonus Levels' ? 43 : 0}
@@ -133,7 +194,7 @@ const Kontracts = (): JSX.Element => {
           <CountSelector
             storeKey="taskCount5"
             title="Amount of the item you need to complete this task."
-            imgUrl={t5}
+            imgUrl={t[4]}
             prefix="taskCount"
             setCount={setTaskCount}
             maxValue={(task5 === 'Golden Bananas' || task5 === 'Medals' || task5 === 'Crowns' || task5 === 'Fairies' || task5 === 'Rainbow Coins' || task5 === 'Pearls') ? 255 : (task5 === 'Bosses' || task5 === 'Barrel Blast Courses') ? 7 : task5 === 'Keys' ? 8 : task5 === 'Kremling Kapture' ? 42 : task5 === 'Blueprints' ? 40 : task5 === 'Company Coins' ? 2 : task5 === 'The Bean™' ? 1 : task5 === 'Bonus Levels' ? 43 : 0}
@@ -146,7 +207,7 @@ const Kontracts = (): JSX.Element => {
           <CountSelector
             storeKey="taskCount6"
             title="Amount of the item you need to complete this task."
-            imgUrl={t6}
+            imgUrl={t[5]}
             prefix="taskCount"
             setCount={setTaskCount}
             maxValue={(task6 === 'Golden Bananas' || task6 === 'Medals' || task6 === 'Crowns' || task6 === 'Fairies' || task6 === 'Rainbow Coins' || task6 === 'Pearls') ? 255 : (task6 === 'Bosses' || task6 === 'Barrel Blast Courses') ? 7 : task6 === 'Keys' ? 8 : task6 === 'Kremling Kapture' ? 42 : task6 === 'Blueprints' ? 40 : task6 === 'Company Coins' ? 2 : task6 === 'The Bean™' ? 1 : task6 === 'Bonus Levels' ? 43 : 0}
@@ -159,7 +220,7 @@ const Kontracts = (): JSX.Element => {
           <CountSelector
             storeKey="taskCount7"
             title="Amount of the item you need to complete this task."
-            imgUrl={t7}
+            imgUrl={t[6]}
             prefix="taskCount"
             setCount={setTaskCount}
             maxValue={(task7 === 'Golden Bananas' || task7 === 'Medals' || task7 === 'Crowns' || task7 === 'Fairies' || task7 === 'Rainbow Coins' || task7 === 'Pearls') ? 255 : (task7 === 'Bosses' || task7 === 'Barrel Blast Courses') ? 7 : task7 === 'Keys' ? 8 : task7 === 'Kremling Kapture' ? 42 : task7 === 'Blueprints' ? 40 : task7 === 'Company Coins' ? 2 : task7 === 'The Bean™' ? 1 : task7 === 'Bonus Levels' ? 43 : 0}
@@ -172,7 +233,7 @@ const Kontracts = (): JSX.Element => {
           <CountSelector
             storeKey="taskCount8"
             title="Amount of the item you need to complete this task."
-            imgUrl={t8}
+            imgUrl={t[7]}
             prefix="taskCount"
             setCount={setTaskCount}
             maxValue={(task8 === 'Golden Bananas' || task8 === 'Medals' || task8 === 'Crowns' || task8 === 'Fairies' || task8 === 'Rainbow Coins' || task8 === 'Pearls') ? 255 : (task8 === 'Bosses' || task8 === 'Barrel Blast Courses') ? 7 : task8 === 'Keys' ? 8 : task8 === 'Kremling Kapture' ? 42 : task8 === 'Blueprints' ? 40 : task8 === 'Company Coins' ? 2 : task8 === 'The Bean™' ? 1 : task8 === 'Bonus Levels' ? 43 : 0}
