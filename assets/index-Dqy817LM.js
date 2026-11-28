@@ -55354,7 +55354,7 @@ const gbIcon = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAAsCAMAAADcpC
 const medalIcon = "" + new URL("bananamedal-bkq8SUQj.gif", import.meta.url).href;
 const barrelIcon = "" + new URL("barrel2-CIOHUXl8.png", import.meta.url).href;
 const theBean = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAqZQTFRFQSAxORgpzWqLnEpqg0FaxWKDtFp7pFJzlEpie0Fii0FiczlSYjFKajFK1WqLrFJzezlaSiA53nOUWilBOSAxvWKDvVp7ORgxezlS/5y07oOcUilB5nOU1XOL/5SslEpqUik5/7TFrFpz3mqU/6y9/4usQSA5xWqD7nucvWJ7zWKL5nuc/4Ok/73N/83V/8XVajlS3nuU9oukpFJq//+ki0FaYjFBnFJqlEFi/8XNpEpqxVqD/6S99nuki0pi7nOcg0Fi9oOkMRgp1XOUzWKD//aL/4uk5nuU/5y9/+6Di5xBg8VBnL1K/6S0/5S0//aUasU5/+6cvb1a1WKL1c1qtFpztFJzSik5i71B/6zFe0Faczla7oOkrFp7/5ys/+aU3mqLpLRS///N/+acWjFK3py95oOcpHOLYkFK5qS9vVqDOUEpxWqLnFp7//akrKRai1pz5nOcvYuk9nuczZRqg2pKWlI5Mc0pQe4pzZSsOYsge2JKlGqDSiAxEEoIMUEg3qRzIFIQ1ZS0lGpS1ax7WuYx5r2Di6xKQVIpvc1irHOUczlKYvZB/96UatUxxYuki2pSSqQx/5SkxZSs//+9akFSg2JSENUQUkE5pGJqg1pzSkoxIHMQvZRi///Vc3NB5rSDg0pqrJRa/+as/7TNKeYYc2pBYnNKUkExc2JBtIOc9tWLpEpzc1JK7qyD7qSDe1pKUko5g7RB1axqi3NSzc1iSnspIEEYrKxaxbRi/8WDe9U5gzlaSt4p//+0xZRilFJzzWqDvYOcYkpBUlox/73F/96LKUoYi0pqc6w5pGJ7Ymo5nKxSMVoYrFJ7Yu4xnEpic0paEEoQCLQIc1pBKbQgIJQQ9tV77rSUGEoQYko5zYusrMVSSr05xYtz7t5zEEEQAAAAVrtq4gAAAOJ0Uk5T////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////AHAeuh8AAASySURBVHja7Jb1d9tmFIYFFtmWZMmyTDLKjh1DHCexk4ZpSZYtTRpek5Rx5XZMHTMzMzMzMzNz/pPdT7bTNE3Xbvttx+85PsfS8fvc917rfFfY7H8UVgaUAWXA/xBgbudWMdy/BXAB8lHy81UU82H7gl9wy82kOK6CRI6b5W76/fw7OW4hoJ1tHG/qPpYSBEpk9kvBcbYcOa5SCUEQEk3icS9ftnLZ9mXvn8vNB9hcDaLaLei6rGmC0NSk77Nva321gRRVSpC1tjZNTzyxcnvdtbe/Xjc4OMjNAaYsuVq6W9gVb2mJt8kjlKaX8Dt3rw80NIo0lZCTHaloqmWX8OOytWvvWbOmDsSVAHYXK6oJOd4T9ada2nRd0y9++83NHHfXxmuuYL+sFWloTfNE3c3N/pQmPH7mG7c980jdEaAiQMrbSNFBaB1+d7M7mmrTNP3mh9dvPvuXk3dvIxsZkVYpQuitcYfSS5qjcf2tc769/sq7fzgSVATgVhsLALnDHQkd0xdN7dH0psBXO0/b+DEjimO0qjooQk72DKSrMhF/XBsZe+ydJ5996Y/R0dESIO9iGZqQPSugxr3NS6MdcU0XRrop1ZDDAf+A7KkBfMjdE5cFNcf9fPyO54aHh4uAzqDFTNIOIemPLKnKpCN9S2FacVkXEgnKEEEIcrLG73b7O5KyQKmN7TeeuuOi1av7SwCJt0EECiIAoSoNfQBiT1yTBYJIJAiQT+7d4KnxeLI+gqJoseHBh178tb+/BMAxq8UUEFUiO70iBIRMJhTpg2nGk7IsCMhPCF1yNpuVfQTqS2xsOOH+T48GzQHsvM1MhmGOHncknQEEpBjwR6eTcpePKMjng28UVUnTIkPmnrrjgsnJybnnwCnlLfC8hyuB4B+ASWYy6fcibn+NBxUliK2xrTEQ5ahU6THws6ZbPnn6KBBXAmBBaIKFDDEfGhaMOxQyAHKXQMQoyoEExemwyNSSZINry7sfvTI0NLQPIHl5l4mtD1dSRNcGz9UwcLe/BwL4kN+wGm7DzrImy3UXPn/5F69dVQLMKphk51EGhnbEiK5sr8cz7Un2Qv4YqjwzEw4zSGAPsGzOxc/u/eyU8y496b4bHigAnBjmhUGazCQTpiGFMTPoHqobsRmmnkQCN2vOmS6Zmt30wVm3fv/dbyd+UzwPMKzCizKYAyQ8+3SlgzIaN2ZumJEVzKCcyWVFlk0v/PT1GX9uKQIURLDyluXtLCCYcNjoeabgDrCt5oJMSC7efuCRBj3AIO1WC7TRCgwSNVxbX3KbCrLZbC4X+KcWORMRoUKyQwibyWQ2G4EDhdJzTpcFxPN5adFDVUEZJrwIgRiIYjaVzGCsrq7mQda8/fTgogCnYmQIetchBEAKMsoiqxWUz9vtQQw7yLGuIAIgYBQQg+erkdNStFrtIK83KElO/KCLBTcIWAUwpKB9nbUow+kNTsBdDHPi+N9sJsxZQBg5oBlvEEmakDAJ3VQUHF/EP3+14fgcohhm3oUTquPYoZYrvpBRkKIgdyfGHcZ2RjFxp1NBM1XACV5kxjvxCu4w1zt+gDrhU81x/+T9YD+/Amau/I5UBpQBZcCh9ZcAAwAGseCjc7PZBQAAAABJRU5ErkJggg==";
-const chunkyIcon = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADcAAAA9CAMAAAA+ngESAAADAFBMVEUAAAD4sHD4oGj4uHD4qGj4wHg4IBj4kGBYMCBgMCD4yHj40ID4mGD4iFj42ID4gFj4qHD4uHgoGBBIKBj4+JD46IhQKCBAIBjoeFAwGBAgEBAYEAj4mGjYcEioKCBgIAC4YED48IiISDBYIASwWECgUDhoOChoIAaQSDBgIAj44IjQaEjIaEjAODD4+Pj4cFCoWDh4QCiwKCBwKAYAAAD40HjgcE/AYEBwOCdIGAAYCAD44ID4QDDAQDC4MCggEAjwgFDweFBYJx8QCAQgCAE4EAD4+Ij4wHD4iGD4eFKAQDCgKCBYGAb4sGj4oGCYUDj4QDj4QCCgICBQJhZQGAAQAAD4kFjwiFjgeFDQcEiAPib4OB4bGBh4KAhQGAgIAgIoCAD4+PD48OL46Njy4NLYyLrOwLLIuKjuqmh2cGj4cFjAYEj4VkT4TEC4OCpgOCg0LijwOBjYMBg4GBCIMAYwEAJAGAD4+Ojb1si2sKuwoJWjmJClk4X4yICLgHjww3BrY13wgFiQaFj4aFDIcEi7a0joWEhbTUWoWEDWTUCgWDi+UDj4SDjLRTXwQDX4ODCIQC3INS2wMChoOCCYICDoOB1IIBg4GBioKBCjMA2AKAhIGAhIEAgoEAP48PDo6Ojk3NTo2Mjg0MC4uLjIuLDQuKy4qKCooJC8fGTwmGDkkFzwkFiYcFjkiFTogFRcWFTggFDYgFDYaEi4WECkYDjcSDjASDiYSjWYSDCASDDgPCzAOCgsKCjQMCCwMCAgICC4KByAOBh4OBjcNBjIMBiIIBiUIBQoEBCsPAykOAiYOAhwIAgYCAhAEADQyLjYwLjYsJjomIC4kICYiIDw0Hj4oHj4mHiAeHDouGjYqGjwoGjwoGDgmGDwiGCIcGDYmFjoiFjweFjAcFh4YFjocFDoaEjgaEjIYEjwWEiwaEDQYEDIYEDgWEDQWECAUEDoSEBIQEC4QDCwQDDQODCYSCjAKCA4KCBwOBjAMBigKBC4QAiAMAhoKAhoGAhgGAiQMAA67x8DAAAAAXRSTlMAQObYZgAABilJREFUSMeV1QVUU1EYB3Df2+byMdyThTo312Oo4DacmAwQQUJFBFQEu7u7u7u7u7u7u7u7u+O7d5tPRDf9nwNnHPbj/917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";
+const chunkyKongIcon = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADcAAAA9CAMAAAA+ngESAAADAFBMVEUAAAD4sHD4oGj4uHD4qGj4wHg4IBj4kGBYMCBgMCD4yHj40ID4mGD4iFj42ID4gFj4qHD4uHgoGBBIKBj4+JD46IhQKCBAIBjoeFAwGBAgEBAYEAj4mGjYcEioKCBgIAC4YED48IiISDBYIASwWECgUDhoOChoIAaQSDBgIAj44IjQaEjIaEjAODD4+Pj4cFCoWDh4QCiwKCBwKAYAAAD40HjgcE/AYEBwOCdIGAAYCAD44ID4QDDAQDC4MCggEAjwgFDweFBYJx8QCAQgCAE4EAD4+Ij4wHD4iGD4eFKAQDCgKCBYGAb4sGj4oGCYUDj4QDj4QCCgICBQJhZQGAAQAAD4kFjwiFjgeFDQcEiAPib4OB4bGBh4KAhQGAgIAgIoCAD4+PD48OL46Njy4NLYyLrOwLLIuKjuqmh2cGj4cFjAYEj4VkT4TEC4OCpgOCg0LijwOBjYMBg4GBCIMAYwEAJAGAD4+Ojb1si2sKuwoJWjmJClk4X4yICLgHjww3BrY13wgFiQaFj4aFDIcEi7a0joWEhbTUWoWEDWTUCgWDi+UDj4SDjLRTXwQDX4ODCIQC3INS2wMChoOCCYICDoOB1IIBg4GBioKBCjMA2AKAhIGAhIEAgoEAP48PDo6Ojk3NTo2Mjg0MC4uLjIuLDQuKy4qKCooJC8fGTwmGDkkFzwkFiYcFjkiFTogFRcWFTggFDYgFDYaEi4WECkYDjcSDjASDiYSjWYSDCASDDgPCzAOCgsKCjQMCCwMCAgICC4KByAOBh4OBjcNBjIMBiIIBiUIBQoEBCsPAykOAiYOAhwIAgYCAhAEADQyLjYwLjYsJjomIC4kICYiIDw0Hj4oHj4mHiAeHDouGjYqGjwoGjwoGDgmGDwiGCIcGDYmFjoiFjweFjAcFh4YFjocFDoaEjgaEjIYEjwWEiwaEDQYEDIYEDgWEDQWECAUEDoSEBIQEC4QDCwQDDQODCYSCjAKCA4KCBwOBjAMBigKBC4QAiAMAhoKAhoGAhgGAiQMAA67x8DAAAAAXRSTlMAQObYZgAABilJREFUSMeV1QVUU1EYB3Df2+byMdyThTo312Oo4DacmAwQQUJFBFQEu7u7u7u7u7u7u7u7u+O7d5tPRDf9nwNnHPbj/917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";
 const chunkyGunIcon = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAiCAMAAABySOkBAAACK1BMVEUAAAAoGAAYEAAECAABEAAIQAAIOAAoEAAgEAAPWAAHMABoOAAAGAAQCABAIAA4IAABIABIMAJAKAA4KAAwIAA4GAAwGAAFAABYQApIOARoQALgaACAQAAIKAAAKABAGAAYYAWIUAVAMAP4mAD4eADwcADoaADAUAAQUACQSACgQAAQQACAOABwOABoMABYMABQMABYKABQKAC4oEDwmBQsiBSwbBRgUBQggBBYSBB8WAxsUAwYcAikYAhoSAhgSAhgQAj4iATggAQcgATYdASwbAS0YASQWAT4oAD4kAAUcADYaADQZADgYADIYAAQYADoWADAWAC4WAAYWADQUADIUAC4UACoUAAIUACkTACASAAQSAAISACYRABwRACoQACQPACYOABYOAB4NABgMAAgMAAQMABoKAAwKABQIABIIAAgIAAYIAAgGAAIGAAwEAAQEAAYCAD4+ID48ID48GDguFDguEDQuEDAmED48Dj4+DCgiDD4wCjYoCg4mCj4sCDwkCCYaCB4aCDQgBigcBj4uBD4mBDYmBDIiBC4eBCIYBAgYBAYWBB4UBBgSBAgSBD4kAj4gAjgeAj4uAD4sAD4qADwmADwkADwiACgiACAeADocADIcADwaAAwaAAQaADYYADYWADQWADIWACQUACAUAAYUADASAB4SACIQABYQACgOABQOAAQOABwMAA4MABgKABIKAAgKAAQKABYIAAoIAAQIAAQGAAgCADmKHBbAAAAAXRSTlMAQObYZgAAAhBJREFUKM91jnN/HFEUhufOHc/szNrI2oxtO43ttGFT27Zt2/p47S87XWTb97/7PPec9yCp2YD8N/S/8aw/F0GIFxn8K04gswSTOcDhQ36MWwc9WQhiYjCcI4gkHKI9TQW51e/7zRjD4Glnni05UFBCSwmckWLrtjNZWe00Rkg1mP+PXJZeFI2UZswPq7lhHJ4zL6fNmPoh3kTjhIk2m9IEnME4gm4f5qAG8yQxawO88efMndsPPsLU70Z23NB1RhepPzZaN5gqYtPOykPZsprjJ0vLa+uT/Acacj/aXhg+sWd3TvHBq1WJAoCiJKsonM/ZtmWfdaf9hsg3hvkgK1fKdBR7eFdeRVlNlyg2UXO+gbbnWrlMdyHfVi4T5H8FOfa4p7PUJh9ouVdbVPFGb30WF5tXJp50P7UqQs2OS5WXX2mrHK64wKi5iZG2sDJgaLjW4Bgsu9t4K94NNJD8NAVAwGC/bnfqI4bGm2tCSQnCkgQC1NLb6nI2Twotrro1sSBRf/Ce1wKAoiqV6rMcUKp4xRcNaYkezaYUk0V7j2iViuJ3ozrxql/z317rqVjfqf07TssUW690ImIkpCWgplTjPd29fWx+ntudEBoqhEosb1vvd4zwUV8HkhBqYQlCcmrspS+Kxox6JBGUDCohAIDnwfeIyESjBhI+6PUKwDgdJ0kFV8kV9SqJZGZxYTHt/RtttGT3J78D3QAAAABJRU5ErkJggg==";
 const chunkyMusicIcon = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAnCAMAAAC/iHE6AAAA9lBMVEUAAACMhHuEe3OUjIT///9rY2OclIxza2NaUlJ7c2tjWlpaWlJSUkqtpZxrY1q1raVjY1pza2tKSkJCQjq9ta2lnJRSSkpCOTm1rZxzc2uEe3tra2NKQkIhISEYGBgTEAv///f39+/v5969taW1pZx7c3NjWlIxMTEpKSkpISH37+re1s7OvbW9raWllIl7e3M5OTkxKSkpKSENCAX79/fn3tba1sbOxsLWyr3Gxr3GvbXGua2tpZStnJSUjIxaUkpKSko5OTE5MTExMSkxKSEpIRghHBQYGBDv7+fWzsatraWlnIyMe3uEc2NSUlJKQjFKOTE5MSkXlkyBAAAAAXRSTlMAQObYZgAAAc1JREFUOMuNk9d2ozAQQJEUNcCEXg24Jl632HHapm/q9t38/88EbCeBUOzLAxpxjzQjRkKRl2dhC75sIz3928Z6mILNEnv4c9TYJCnK4/9266BekgGNH8Hwe7NO2udIXMQ3162vtfshwJ4Xhn1et6cNEIbxItoXjztGpcUJ92fJO3JA262S9hDw8Or4b82hWi59gwiDw+UwvlNHFQUowPPZehw1UUcrk5rwAMOnt2ggdU/KLAoV5LxHkaOdkKLE+kHfy8SDWzKyi0txTO4zcTyTulbhFHiAcG4m1OH4Ji85VPNImJ+7k8mnxRQeWEzIE9piL5eZQSlExQ5hcJqNRU53iy0VySLKbKBTTEBZu2GK5h8Fatx0hBL+qn3l/d9g1YXlV9NT+2+NJgW/zXlFX3qKuC5QUc65UE6oUbzKRcakW3nrdaBJ6Xuu4lMqVBEGABqpjZF5KFQyAz5NPkvqBRRqwFaS9L1Cx0adNVimJ2pEFzZh73HzVNvkySLv7LTPJm6vcXllXTbc3SVuo5c8V78IXN3CawTIT3PSvRif/Rgdd4bto9ZOlvXRA2JNEQA+TPEBAAgRq5GQrjsxP8pwdJlJCYzJSxhLQzFBVVPhFT00JnWmyRwYAAAAAElFTkSuQmCC";
 const chunkyMoveIcon = "data:image/png;base64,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";
@@ -55587,7 +55587,7 @@ const MoveTable = () => {
           maxValue: 255
         }
       ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleIcon, { storeKey: "chunky", title: "Chunky Kong", imgUrl: chunkyIcon, prefix: "moves", updateItem: setMove }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleIcon, { storeKey: "chunky", title: "Chunky Kong", imgUrl: chunkyKongIcon, prefix: "moves", updateItem: setMove }),
       /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleIcon, { storeKey: "pineapple", title: "Pineapples", imgUrl: chunkyGunIcon, prefix: "moves", updateItem: setMove }),
       /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleIcon, { storeKey: "triangle", title: "Triangle", imgUrl: chunkyMusicIcon, prefix: "moves", updateItem: setMove }),
       /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleIcon, { storeKey: "punch", title: "Primate Punch", imgUrl: chunkyMoveIcon, prefix: "moves", updateItem: setMove }),
@@ -55689,7 +55689,7 @@ const MoveTable = () => {
   ] });
 };
 const dogadon1 = "" + new URL("dogadon-1-D9BQDcc1.png", import.meta.url).href;
-const kutOut = "" + new URL("kutout-CndUk1aJ.png", import.meta.url).href;
+const kutOutIcon = "" + new URL("kutout-CndUk1aJ.png", import.meta.url).href;
 const armyDillo2 = "" + new URL("army-dillo-2-DlW0W-ZC.png", import.meta.url).href;
 const madJack = "" + new URL("mad-jack-CWHOmyh7.png", import.meta.url).href;
 const dogadon2 = "" + new URL("dogadon-2-C3BHVicw.png", import.meta.url).href;
@@ -55716,7 +55716,7 @@ const bossToIcon = (boss) => {
     case "Army Dillo 2":
       return armyDillo2;
     case "Kutout":
-      return kutOut;
+      return kutOutIcon;
     case "DK Phase of K. Rool":
       return kroolDK;
     case "Diddy Phase of K. Rool":
@@ -55995,7 +55995,7 @@ const currImg = (val) => {
     case 4:
       return tinyKongIcon;
     default:
-      return chunkyIcon;
+      return chunkyKongIcon;
   }
 };
 const nextEnd = (val) => {
@@ -56070,7 +56070,7 @@ const currPhaseImg = (val) => {
     case 11:
       return armyDillo2;
     default:
-      return kutOut;
+      return kutOutIcon;
   }
 };
 const nextRool = (val) => {
@@ -56707,7 +56707,7 @@ const HelmDoorSelector2 = () => {
       {
         className: "simple-icon",
         height: 24,
-        title: helmItem2 == 1 ? "Golden Bananas" : helmItem2 == 2 ? "Blueprints" : helmItem2 == 3 ? "Company Coins" : helmItem2 == 4 ? "Keys" : helmItem2 == 5 ? "Banana Medals" : helmItem2 == 6 ? "Battle Arena Crowns" : helmItem2 == 7 ? "Banana Fairies" : helmItem2 == 8 ? "Rainbow Coins" : helmItem2 == 9 ? "THE BEAN" : helmItem2 == 10 ? "Pearls" : "Door already opened",
+        title: helmItem2 == 1 ? "Golden Bananas" : helmItem2 == 2 ? "Blueprints" : helmItem2 == 3 ? "Company Coins" : helmItem2 == 4 ? "Keys" : helmItem2 == 5 ? "Banana Medals" : helmItem2 == 6 ? "Battle Arena Crowns" : helmItem2 == 7 ? "Banana Fairies" : helmItem2 == 8 ? "Rainbow Coins" : helmItem2 == 9 ? "The Bean™" : helmItem2 == 10 ? "Pearls" : "Door already opened",
         src: itemToIcon(helmItem2),
         onClick: handleNextItem,
         onContextMenu: handlePrevItem,
@@ -57033,7 +57033,7 @@ const GeneratorSettings = () => {
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 SimpleIcon,
                 {
-                  imgUrl: chunkyIcon,
+                  imgUrl: chunkyKongIcon,
                   title: "Puts the various objects Chunky can lift with relative ease into the pool.",
                   storeKey: "poolBoulders",
                   prefix: "settings",
@@ -57066,7 +57066,7 @@ const GeneratorSettings = () => {
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 SimpleIcon,
                 {
-                  imgUrl: chunkyIcon,
+                  imgUrl: chunkyKongIcon,
                   title: "Puts breakable stuff in the pool that is neither a boulder or Melon Crate.",
                   storeKey: "poolBreakable",
                   prefix: "settings",
@@ -57573,7 +57573,7 @@ const GeneratorSettings = () => {
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 SimpleIcon,
                 {
-                  imgUrl: chunkyIcon,
+                  imgUrl: chunkyKongIcon,
                   title: "Turn this on if the ice walls in Caves have already been punched down. Else, you'll need Chunky and Primate Punch to do a few checks.",
                   storeKey: "cavesWalls",
                   prefix: "removeBarriers",
@@ -57606,7 +57606,7 @@ const GeneratorSettings = () => {
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 SimpleIcon,
                 {
-                  imgUrl: chunkyIcon,
+                  imgUrl: chunkyKongIcon,
                   title: "Turn this on if the Primate Punch gates are already down for Hideout Helm. Else, you'll need Primate Punch.",
                   storeKey: "helmPunchGates",
                   prefix: "removeBarriers",
@@ -60190,7 +60190,7 @@ const SwitchsanitySwitch = (props) => {
     }
   ) });
 };
-const allKong = [dkKongIcon, diddyKongIcon, lankyKongIcon, tinyKongIcon, chunkyIcon];
+const allKong = [dkKongIcon, diddyKongIcon, lankyKongIcon, tinyKongIcon, chunkyKongIcon];
 const allGun = [dkGunIcon, diddyGunIcon, lankyGunIcon, tinyGunIcon, chunkyGunIcon, anyGunIcon];
 const allMusic = [dkMusicIcon, diddyMusicIcon, lankyMusicIcon, tinyMusicIcon, chunkyMusicIcon, anyInstIcon];
 const freeTiny = [diddyMoveIcon, chunkyMoveIcon];
@@ -60454,8 +60454,6 @@ const mechfishIcon = "" + new URL("mechfish-agenda-DGuWF94W.png", import.meta.ur
 const taskToIcon = (task) => {
   switch (task) {
     case "Keys":
-    case "Bosses":
-    case "Get Key 8 only":
       return keyIcon;
     case "Kremling Kapture":
       return filmIcon;
@@ -60470,7 +60468,6 @@ const taskToIcon = (task) => {
     case "Crowns":
       return crownIcon;
     case "Fairies":
-    case "Get the Rareware Banana":
       return fairyIcon;
     case "Rainbow Coins":
       return rainbowCoinIcon;
@@ -60478,20 +60475,28 @@ const taskToIcon = (task) => {
       return theBean;
     case "Pearls":
       return pearlIcon;
+    case "Bosses":
+      return kutOutIcon;
     case "Bonus Levels":
       return bonusBarrelIcon;
     case "Barrel Blast Courses":
       return dkc2BarrelCannon;
+    case "Get Key 8 only":
+      return "Get Key 8 Only";
     case "Kill the Wabbit":
       return wabbit;
     case "Complete the DK Rap":
-    case "Round 2 of DK Arcade":
-    case "Jetpac":
       return crankyIcon;
     case "Take Down the Mechfish Agenda":
       return mechfishIcon;
+    case "Round 2 of DK Arcade":
+      return "Round 2 of DK Arcade";
+    case "Jetpac":
+      return "Jetpac";
     case "Defeat the Toy Monster":
-      return chunkyIcon;
+      return "Defeat the Toy Monster";
+    case "Get the Rareware Banana":
+      return "Get the Rareware Banana";
     default:
       return unknownIcon;
   }
@@ -60631,6 +60636,7 @@ const TaskSelector = ({ storeKey }) => {
 const Kontracts = () => {
   const isKontractSeed = useDonkStore(useShallow((state) => state.winCondition.kontracts));
   const setTaskCount = useDonkStore(useShallow((state) => state.setTaskCount));
+  const [task1, task2, task3, task4, task5, task6, task7, task8] = useDonkStore(useShallow((state) => [state.task1, state.task2, state.task3, state.task4, state.task5, state.task6, state.task7, state.task8]));
   if (isKontractSeed) {
     return /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "kontract-section", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "K. Rool's Kontracts" }),
@@ -60646,7 +60652,7 @@ const Kontracts = () => {
               imgUrl: t1,
               prefix: "taskCount",
               setCount: setTaskCount,
-              maxValue: 255
+              maxValue: task1 === "Golden Bananas" ? 255 : task1 === "Bosses" ? 7 : task1 === "Keys" ? 8 : task1 === "Kremling Kapture" ? 42 : task1 === "Blueprints" ? 40 : task1 === "Company Coins" ? 2 : task1 === "The Bean™" ? 1 : task1 === "Bonus Levels" ? 43 : 0
             }
           )
         ] }),
@@ -60661,7 +60667,7 @@ const Kontracts = () => {
               imgUrl: t2,
               prefix: "taskCount",
               setCount: setTaskCount,
-              maxValue: 255
+              maxValue: task2 === "Golden Bananas" ? 255 : task2 === "Bosses" ? 7 : task2 === "Keys" ? 8 : task2 === "Kremling Kapture" ? 42 : task2 === "Blueprints" ? 40 : task2 === "Company Coins" ? 2 : task2 === "The Bean™" ? 1 : task2 === "Bonus Levels" ? 43 : 0
             }
           )
         ] }),
@@ -60676,7 +60682,7 @@ const Kontracts = () => {
               imgUrl: t3,
               prefix: "taskCount",
               setCount: setTaskCount,
-              maxValue: 255
+              maxValue: task3 === "Golden Bananas" ? 255 : task3 === "Bosses" ? 7 : task3 === "Keys" ? 8 : task3 === "Kremling Kapture" ? 42 : task3 === "Blueprints" ? 40 : task3 === "Company Coins" ? 2 : task3 === "The Bean™" ? 1 : task3 === "Bonus Levels" ? 43 : 0
             }
           )
         ] }),
@@ -60691,7 +60697,7 @@ const Kontracts = () => {
               imgUrl: t4,
               prefix: "taskCount",
               setCount: setTaskCount,
-              maxValue: 255
+              maxValue: task4 === "Golden Bananas" ? 255 : task4 === "Bosses" ? 7 : task4 === "Keys" ? 8 : task4 === "Kremling Kapture" ? 42 : task4 === "Blueprints" ? 40 : task4 === "Company Coins" ? 2 : task4 === "The Bean™" ? 1 : task4 === "Bonus Levels" ? 43 : 0
             }
           )
         ] }),
@@ -60706,7 +60712,7 @@ const Kontracts = () => {
               imgUrl: t5,
               prefix: "taskCount",
               setCount: setTaskCount,
-              maxValue: 255
+              maxValue: task5 === "Golden Bananas" ? 255 : task5 === "Bosses" ? 7 : task5 === "Keys" ? 8 : task5 === "Kremling Kapture" ? 42 : task5 === "Blueprints" ? 40 : task5 === "Company Coins" ? 2 : task5 === "The Bean™" ? 1 : task5 === "Bonus Levels" ? 43 : 0
             }
           )
         ] }),
@@ -60721,7 +60727,7 @@ const Kontracts = () => {
               imgUrl: t6,
               prefix: "taskCount",
               setCount: setTaskCount,
-              maxValue: 255
+              maxValue: task6 === "Golden Bananas" ? 255 : task6 === "Bosses" ? 7 : task6 === "Keys" ? 8 : task6 === "Kremling Kapture" ? 42 : task6 === "Blueprints" ? 40 : task6 === "Company Coins" ? 2 : task6 === "The Bean™" ? 1 : task6 === "Bonus Levels" ? 43 : 0
             }
           )
         ] }),
@@ -60736,7 +60742,7 @@ const Kontracts = () => {
               imgUrl: t7,
               prefix: "taskCount",
               setCount: setTaskCount,
-              maxValue: 255
+              maxValue: task7 === "Golden Bananas" ? 255 : task7 === "Bosses" ? 7 : task7 === "Keys" ? 8 : task7 === "Kremling Kapture" ? 42 : task7 === "Blueprints" ? 40 : task7 === "Company Coins" ? 2 : task7 === "The Bean™" ? 1 : task7 === "Bonus Levels" ? 43 : 0
             }
           )
         ] }),
@@ -60751,7 +60757,7 @@ const Kontracts = () => {
               imgUrl: t8,
               prefix: "taskCount",
               setCount: setTaskCount,
-              maxValue: 255
+              maxValue: task8 === "Golden Bananas" ? 255 : task8 === "Bosses" ? 7 : task8 === "Keys" ? 8 : task8 === "Kremling Kapture" ? 42 : task8 === "Blueprints" ? 40 : task8 === "Company Coins" ? 2 : task8 === "The Bean™" ? 1 : task8 === "Bonus Levels" ? 43 : 0
             }
           )
         ] })
