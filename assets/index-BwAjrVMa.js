@@ -60506,91 +60506,6 @@ const taskToIcon = (task) => {
       return unknownIcon;
   }
 };
-const taskState = (task) => {
-  const hasKey8 = useDonkStore(useShallow((state) => state.key8));
-  const tookItToTheFridge = useTheFridge();
-  const [didCheck] = useDonkStore(useShallow((state) => [state.checks]));
-  switch (task) {
-    case "Keys":
-      return "not-available";
-    case "Kremling Kapture":
-      return "not-available";
-    case "Golden Bananas":
-      return "not-available";
-    case "Blueprints":
-      return "not-available";
-    case "Company Coins":
-      return "not-available";
-    case "Medals":
-      return "not-available";
-    case "Crowns":
-      return "not-available";
-    case "Fairies":
-      return "not-available";
-    case "Rainbow Coins":
-      return "not-available";
-    case "The Bean™":
-      return "not-available";
-    case "Pearls":
-      return "not-available";
-    case "Bosses":
-      return "not-available";
-    case "Bonus Levels":
-      return "not-available";
-    case "Barrel Blast Courses":
-      return "not-available";
-    case "Get Key 8 only":
-      if (hasKey8) {
-        return "available";
-      } else {
-        return "not-available";
-      }
-    case "Kill the Wabbit":
-      if (didCheck[6042]) {
-        return "available";
-      } else {
-        return "not-available";
-      }
-    case "Complete the DK Rap":
-      if (tookItToTheFridge) {
-        return "available";
-      } else {
-        return "not-available";
-      }
-    case "Take Down the Mechfish Agenda":
-      if (didCheck[4012]) {
-        return "available";
-      } else {
-        return "not-available";
-      }
-    case "Round 2 of DK Arcade":
-      if (didCheck[3005]) {
-        return "available";
-      } else {
-        return "not-available";
-      }
-    case "Jetpac":
-      if (didCheck[105]) {
-        return "available";
-      } else {
-        return "not-available";
-      }
-    case "Defeat the Toy Monster":
-      if (didCheck[3040]) {
-        return "available";
-      } else {
-        return "not-available";
-      }
-    case "Get the Rareware Banana":
-      if (didCheck[47]) {
-        return "available";
-      } else {
-        return "not-available";
-      }
-    default:
-      return "not-available";
-  }
-};
 const nextTask = (task) => {
   switch (task) {
     case "Keys":
@@ -60710,26 +60625,31 @@ const TaskSelector = ({ storeKey }) => {
     }
   };
   const taskTitle = task !== "" ? task : "None";
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx(
-      "img",
-      {
-        alt: taskTitle,
-        title: taskTitle,
-        height: 24,
-        src: taskToIcon(task),
-        onClick: handleNextTask,
-        onContextMenu: handlePrevTask,
-        onWheel: handleWheel
-      }
-    ),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: taskState(task), children: "⬤" })
-  ] });
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+    "img",
+    {
+      alt: taskTitle,
+      title: taskTitle,
+      height: 24,
+      src: taskToIcon(task),
+      onClick: handleNextTask,
+      onContextMenu: handlePrevTask,
+      onWheel: handleWheel
+    }
+  ) });
 };
 const Kontracts = () => {
   const isKontractSeed = useDonkStore(useShallow((state) => state.winCondition.kontracts));
   const setTaskCount = useDonkStore(useShallow((state) => state.setTaskCount));
   const [task1, task2, task3, task4, task5, task6, task7, task8] = useDonkStore(useShallow((state) => [state.task1, state.task2, state.task3, state.task4, state.task5, state.task6, state.task7, state.task8]));
+  const task1State = "logic-break";
+  const task2State = "logic-break";
+  const task3State = "logic-break";
+  const task4State = "logic-break";
+  const task5State = "logic-break";
+  const task6State = "logic-break";
+  const task7State = "logic-break";
+  const task8State = "logic-break";
   if (isKontractSeed) {
     return /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "kontract-section", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "K. Rool's Kontracts" }),
@@ -60747,7 +60667,8 @@ const Kontracts = () => {
               setCount: setTaskCount,
               maxValue: task1 === "Golden Bananas" || task1 === "Medals" || task1 === "Crowns" || task1 === "Fairies" || task1 === "Rainbow Coins" || task1 === "Pearls" ? 255 : task1 === "Bosses" || task1 === "Barrel Blast Courses" ? 7 : task1 === "Keys" ? 8 : task1 === "Kremling Kapture" ? 42 : task1 === "Blueprints" ? 40 : task1 === "Company Coins" ? 2 : task1 === "The Bean™" ? 1 : task1 === "Bonus Levels" ? 43 : 0
             }
-          )
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: task1State, children: "⬤" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task2", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t2, height: 24 }),
@@ -60762,7 +60683,8 @@ const Kontracts = () => {
               setCount: setTaskCount,
               maxValue: task2 === "Golden Bananas" || task2 === "Medals" || task2 === "Crowns" || task2 === "Fairies" || task2 === "Rainbow Coins" || task2 === "Pearls" ? 255 : task2 === "Bosses" || task2 === "Barrel Blast Courses" ? 7 : task2 === "Keys" ? 8 : task2 === "Kremling Kapture" ? 42 : task2 === "Blueprints" ? 40 : task2 === "Company Coins" ? 2 : task2 === "The Bean™" ? 1 : task2 === "Bonus Levels" ? 43 : 0
             }
-          )
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: task2State, children: "⬤" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task3", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t3, height: 24 }),
@@ -60777,7 +60699,8 @@ const Kontracts = () => {
               setCount: setTaskCount,
               maxValue: task3 === "Golden Bananas" || task3 === "Medals" || task3 === "Crowns" || task3 === "Fairies" || task3 === "Rainbow Coins" || task3 === "Pearls" ? 255 : task3 === "Bosses" || task3 === "Barrel Blast Courses" ? 7 : task3 === "Keys" ? 8 : task3 === "Kremling Kapture" ? 42 : task3 === "Blueprints" ? 40 : task3 === "Company Coins" ? 2 : task3 === "The Bean™" ? 1 : task3 === "Bonus Levels" ? 43 : 0
             }
-          )
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: task3State, children: "⬤" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task4", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t4, height: 24 }),
@@ -60792,7 +60715,8 @@ const Kontracts = () => {
               setCount: setTaskCount,
               maxValue: task4 === "Golden Bananas" || task4 === "Medals" || task4 === "Crowns" || task4 === "Fairies" || task4 === "Rainbow Coins" || task4 === "Pearls" ? 255 : task4 === "Bosses" || task4 === "Barrel Blast Courses" ? 7 : task4 === "Keys" ? 8 : task4 === "Kremling Kapture" ? 42 : task4 === "Blueprints" ? 40 : task4 === "Company Coins" ? 2 : task4 === "The Bean™" ? 1 : task4 === "Bonus Levels" ? 43 : 0
             }
-          )
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: task4State, children: "⬤" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task5", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t5, height: 24 }),
@@ -60807,7 +60731,8 @@ const Kontracts = () => {
               setCount: setTaskCount,
               maxValue: task5 === "Golden Bananas" || task5 === "Medals" || task5 === "Crowns" || task5 === "Fairies" || task5 === "Rainbow Coins" || task5 === "Pearls" ? 255 : task5 === "Bosses" || task5 === "Barrel Blast Courses" ? 7 : task5 === "Keys" ? 8 : task5 === "Kremling Kapture" ? 42 : task5 === "Blueprints" ? 40 : task5 === "Company Coins" ? 2 : task5 === "The Bean™" ? 1 : task5 === "Bonus Levels" ? 43 : 0
             }
-          )
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: task5State, children: "⬤" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task6", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t6, height: 24 }),
@@ -60822,7 +60747,8 @@ const Kontracts = () => {
               setCount: setTaskCount,
               maxValue: task6 === "Golden Bananas" || task6 === "Medals" || task6 === "Crowns" || task6 === "Fairies" || task6 === "Rainbow Coins" || task6 === "Pearls" ? 255 : task6 === "Bosses" || task6 === "Barrel Blast Courses" ? 7 : task6 === "Keys" ? 8 : task6 === "Kremling Kapture" ? 42 : task6 === "Blueprints" ? 40 : task6 === "Company Coins" ? 2 : task6 === "The Bean™" ? 1 : task6 === "Bonus Levels" ? 43 : 0
             }
-          )
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: task6State, children: "⬤" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task7", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t7, height: 24 }),
@@ -60837,7 +60763,8 @@ const Kontracts = () => {
               setCount: setTaskCount,
               maxValue: task7 === "Golden Bananas" || task7 === "Medals" || task7 === "Crowns" || task7 === "Fairies" || task7 === "Rainbow Coins" || task7 === "Pearls" ? 255 : task7 === "Bosses" || task7 === "Barrel Blast Courses" ? 7 : task7 === "Keys" ? 8 : task7 === "Kremling Kapture" ? 42 : task7 === "Blueprints" ? 40 : task7 === "Company Coins" ? 2 : task7 === "The Bean™" ? 1 : task7 === "Bonus Levels" ? 43 : 0
             }
-          )
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: task7State, children: "⬤" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task8", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t8, height: 24 }),
@@ -60852,7 +60779,8 @@ const Kontracts = () => {
               setCount: setTaskCount,
               maxValue: task8 === "Golden Bananas" || task8 === "Medals" || task8 === "Crowns" || task8 === "Fairies" || task8 === "Rainbow Coins" || task8 === "Pearls" ? 255 : task8 === "Bosses" || task8 === "Barrel Blast Courses" ? 7 : task8 === "Keys" ? 8 : task8 === "Kremling Kapture" ? 42 : task8 === "Blueprints" ? 40 : task8 === "Company Coins" ? 2 : task8 === "The Bean™" ? 1 : task8 === "Bonus Levels" ? 43 : 0
             }
-          )
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: task8State, children: "⬤" })
         ] })
       ] })
     ] });
