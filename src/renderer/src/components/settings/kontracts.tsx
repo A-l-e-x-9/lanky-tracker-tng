@@ -66,7 +66,7 @@ const Kontracts = (): JSX.Element => {
             imgUrl={t4}
             prefix="taskCount"
             setCount={setTaskCount}
-            maxValue={255}
+            maxValue={task4 === ('Golden Bananas' || 'Medals' || 'Crowns' || 'Fairies' || 'Rainbow Coins' || 'Pearls') ? 255 : task4 === ('Bosses' || 'Barrel Blast Courses') ? 7 : task4 === 'Keys' ? 8 : task4 === 'Kremling Kapture' ? 42 : task4 === 'Blueprints' ? 40 : task4 === 'Company Coins' ? 2 : task4 === 'The Bean™' ? 1 : task4 === 'Bonus Levels' ? 43 : 0}
           />
         </section>
         <section className="task5">
@@ -90,7 +90,7 @@ const Kontracts = (): JSX.Element => {
             imgUrl={t6}
             prefix="taskCount"
             setCount={setTaskCount}
-            maxValue={255}
+            maxValue={task6 === ('Golden Bananas' || 'Medals' || 'Crowns' || 'Fairies' || 'Rainbow Coins' || 'Pearls') ? 255 : task6 === ('Bosses' || 'Barrel Blast Courses') ? 7 : task6 === 'Keys' ? 8 : task6 === 'Kremling Kapture' ? 42 : task6 === 'Blueprints' ? 40 : task6 === 'Company Coins' ? 2 : task6 === 'The Bean™' ? 1 : task6 === 'Bonus Levels' ? 43 : 0}
           />
         </section>
         <section className="task7">
@@ -114,7 +114,7 @@ const Kontracts = (): JSX.Element => {
             imgUrl={t8}
             prefix="taskCount"
             setCount={setTaskCount}
-            maxValue={255}
+            maxValue={task8 === ('Golden Bananas' || 'Medals' || 'Crowns' || 'Fairies' || 'Rainbow Coins' || 'Pearls') ? 255 : task8 === ('Bosses' || 'Barrel Blast Courses') ? 7 : task8 === 'Keys' ? 8 : task8 === 'Kremling Kapture' ? 42 : task8 === 'Blueprints' ? 40 : task8 === 'Company Coins' ? 2 : task8 === 'The Bean™' ? 1 : task8 === 'Bonus Levels' ? 43 : 0}
           />
         </section>
       </section>
