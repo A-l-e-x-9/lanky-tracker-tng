@@ -60452,6 +60452,11 @@ const SwitchsanitySelector = () => {
 const dkc2BarrelCannon = "" + new URL("dkc2-arrow-cannon-CSSfSnfG.png", import.meta.url).href;
 const mechfishIcon = "" + new URL("mechfish-agenda-DGuWF94W.png", import.meta.url).href;
 const taskToIcon = (task) => {
+  const key8 = unknownIcon;
+  const DKAIcon = unknownIcon;
+  const jetpacIcon = unknownIcon;
+  const toyMonsterIcon = unknownIcon;
+  const RWGBIcon = unknownIcon;
   switch (task) {
     case "Keys":
       return keyIcon;
@@ -60482,7 +60487,7 @@ const taskToIcon = (task) => {
     case "Barrel Blast Courses":
       return dkc2BarrelCannon;
     case "Get Key 8 only":
-      return "Get Key 8 Only";
+      return key8;
     case "Kill the Wabbit":
       return wabbit;
     case "Complete the DK Rap":
@@ -60490,18 +60495,19 @@ const taskToIcon = (task) => {
     case "Take Down the Mechfish Agenda":
       return mechfishIcon;
     case "Round 2 of DK Arcade":
-      return "Round 2 of DK Arcade";
+      return DKAIcon;
     case "Jetpac":
-      return "Jetpac";
+      return jetpacIcon;
     case "Defeat the Toy Monster":
-      return "Defeat the Toy Monster";
+      return toyMonsterIcon;
     case "Get the Rareware Banana":
-      return "Get the Rareware Banana";
+      return RWGBIcon;
     default:
       return unknownIcon;
   }
 };
 const taskState = (task) => {
+  const [didCheck] = useDonkStore(useShallow((state) => [state.checks]));
   switch (task) {
     case "Keys":
       return "not-available";
@@ -60546,7 +60552,11 @@ const taskState = (task) => {
     case "Defeat the Toy Monster":
       return "not-available";
     case "Get the Rareware Banana":
-      return "not-available";
+      if (didCheck[47]) {
+        return "available";
+      } else {
+        return "not-available";
+      }
     default:
       return "not-available";
   }
