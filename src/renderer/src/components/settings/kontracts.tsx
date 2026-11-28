@@ -92,7 +92,7 @@ const Kontracts = (): JSX.Element => {
             setCount={setTaskCount}
             maxValue={(task5 === 'Golden Bananas' || task5 === 'Medals' || task5 === 'Crowns' || task5 === 'Fairies' || task5 === 'Rainbow Coins' || task5 === 'Pearls') ? 255 : (task5 === 'Bosses' || task5 === 'Barrel Blast Courses') ? 7 : task5 === 'Keys' ? 8 : task5 === 'Kremling Kapture' ? 42 : task5 === 'Blueprints' ? 40 : task5 === 'Company Coins' ? 2 : task5 === 'The Bean™' ? 1 : task5 === 'Bonus Levels' ? 43 : 0}
           />
-        <span className={task6State}>⬤</span>
+        <span className={task5State}>⬤</span>
         </section>
         <section className="task6">
           <img src={t6} height={24} />
