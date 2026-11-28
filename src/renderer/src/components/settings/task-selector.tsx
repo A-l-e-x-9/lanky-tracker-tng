@@ -27,6 +27,11 @@ type TaskSelectorProps = {
 }
 
 export const taskToIcon = (task: Task): string => {
+const key8 = unknownIcon
+const DKAIcon = unknownIcon
+const jetpacIcon = unknownIcon
+const toyMonsterIcon = unknownIcon
+const RWGBIcon = unknownIcon
   switch (task) {
     case 'Keys':
       return keyIcon
@@ -57,7 +62,7 @@ export const taskToIcon = (task: Task): string => {
     case 'Barrel Blast Courses':
       return dkc2BarrelCannon
     case 'Get Key 8 only':
-      return "Get Key 8 Only"
+      return key8
     case 'Kill the Wabbit':
       return wabbit
     case 'Complete the DK Rap':
@@ -65,19 +70,20 @@ export const taskToIcon = (task: Task): string => {
     case 'Take Down the Mechfish Agenda':
       return mechfishIcon
     case 'Round 2 of DK Arcade':
-      return "Round 2 of DK Arcade"
+      return DKAIcon
     case 'Jetpac':
-      return "Jetpac"
+      return jetpacIcon
     case 'Defeat the Toy Monster':
-      return "Defeat the Toy Monster"
+      return toyMonsterIcon
     case 'Get the Rareware Banana':
-      return "Get the Rareware Banana"
+      return RWGBIcon
     default:
       return unknownIcon
   }
 }
 
 export const taskState = (task: Task): string => {
+const [didCheck] = useDonkStore(useShallow((state) => [state.checks]))
   switch (task) {
     case 'Keys':
       return 'not-available'
@@ -122,7 +128,11 @@ export const taskState = (task: Task): string => {
     case 'Defeat the Toy Monster':
       return 'not-available'
     case 'Get the Rareware Banana':
-      return 'not-available'
+      if (didCheck[47]) {
+        return 'available'
+      } else {
+        return 'not-available'
+      }
     default:
       return 'not-available'
   }
