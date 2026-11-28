@@ -1,6 +1,5 @@
 import useDonkStore from '@renderer/store'
 import { useShallow } from 'zustand/react/shallow'
-import { Task } from '@renderer/store/common'
 import TaskSelector from './task-selector'
 import CountSelector from './CountSelector'
 
@@ -13,7 +12,7 @@ import t6 from '../../assets/images/6.png'
 import t7 from '../../assets/images/7.png'
 import t8 from '../../assets/images/8.png'
 
-const Kontracts = (task: Task): JSX.Element => {
+const Kontracts = (): JSX.Element => {
   const isKontractSeed = useDonkStore(useShallow((state) => state.winCondition.kontracts))
   const setTaskCount = useDonkStore(useShallow((state) => state.setTaskCount))
   const [task1, task2, task3, task4, task5, task6, task7, task8] = useDonkStore(useShallow((state) => [state.task1, state.task2, state.task3, state.task4, state.task5, state.task6, state.task7, state.task8]))
@@ -43,7 +42,7 @@ const Kontracts = (task: Task): JSX.Element => {
             imgUrl={t2}
             prefix="taskCount"
             setCount={setTaskCount}
-            maxValue={255}
+            maxValue={task2 === ('Golden Bananas' || 'Medals' || 'Crowns' || 'Fairies' || 'Rainbow Coins' || 'Pearls') ? 255 : task2 === ('Bosses' || 'Barrel Blast Courses') ? 7 : task2 === 'Keys' ? 8 : task2 === 'Kremling Kapture' ? 42 : task2 === 'Blueprints' ? 40 : task2 === 'Company Coins' ? 2 : task2 === 'The Bean™' ? 1 : task2 === 'Bonus Levels' ? 43 : 0}
           />
         </section>
         <section className="task3">
@@ -55,7 +54,7 @@ const Kontracts = (task: Task): JSX.Element => {
             imgUrl={t3}
             prefix="taskCount"
             setCount={setTaskCount}
-            maxValue={255}
+            maxValue={task3 === ('Golden Bananas' || 'Medals' || 'Crowns' || 'Fairies' || 'Rainbow Coins' || 'Pearls') ? 255 : task3 === ('Bosses' || 'Barrel Blast Courses') ? 7 : task3 === 'Keys' ? 8 : task3 === 'Kremling Kapture' ? 42 : task3 === 'Blueprints' ? 40 : task3 === 'Company Coins' ? 2 : task3 === 'The Bean™' ? 1 : task3 === 'Bonus Levels' ? 43 : 0}
           />
         </section>
         <section className="task4">
@@ -79,7 +78,7 @@ const Kontracts = (task: Task): JSX.Element => {
             imgUrl={t5}
             prefix="taskCount"
             setCount={setTaskCount}
-            maxValue={255}
+            maxValue={task5 === ('Golden Bananas' || 'Medals' || 'Crowns' || 'Fairies' || 'Rainbow Coins' || 'Pearls') ? 255 : task5 === ('Bosses' || 'Barrel Blast Courses') ? 7 : task5 === 'Keys' ? 8 : task5 === 'Kremling Kapture' ? 42 : task5 === 'Blueprints' ? 40 : task5 === 'Company Coins' ? 2 : task5 === 'The Bean™' ? 1 : task5 === 'Bonus Levels' ? 43 : 0}
           />
         </section>
         <section className="task6">
@@ -103,7 +102,7 @@ const Kontracts = (task: Task): JSX.Element => {
             imgUrl={t7}
             prefix="taskCount"
             setCount={setTaskCount}
-            maxValue={255}
+            maxValue={task7 === ('Golden Bananas' || 'Medals' || 'Crowns' || 'Fairies' || 'Rainbow Coins' || 'Pearls') ? 255 : task7 === ('Bosses' || 'Barrel Blast Courses') ? 7 : task7 === 'Keys' ? 8 : task7 === 'Kremling Kapture' ? 42 : task7 === 'Blueprints' ? 40 : task7 === 'Company Coins' ? 2 : task7 === 'The Bean™' ? 1 : task7 === 'Bonus Levels' ? 43 : 0}
           />
         </section>
         <section className="task8">

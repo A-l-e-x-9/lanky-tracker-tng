@@ -21,7 +21,6 @@ import dkc2BarrelCannon from '../../assets/images/dkc2-arrow-cannon.png'
 import wabbit from '../../assets/images/rabbit.png'
 import crankyIcon from '../../assets/images/cranky.png'
 import mechfishIcon from '../../assets/images/mechfish-agenda.png'
-import chunkyIcon from '../../assets/images/chunky.png'
 import kutOutIcon from '../../assets/images/kutout.png'
 
 type TaskSelectorProps = {
