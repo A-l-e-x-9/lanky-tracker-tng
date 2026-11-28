@@ -30,7 +30,7 @@ const Kontracts = (): JSX.Element => {
             imgUrl={t1}
             prefix="taskCount"
             setCount={setTaskCount}
-            maxValue={task1 === ('Golden Bananas' || 'Medals' || 'Crowns' || 'Fairies' || 'Rainbow Coins' || 'Pearls') ? 255 : task1 === ('Bosses' || 'Barrel Blast Courses') ? 7 : task1 === 'Keys' ? 8 : task1 === 'Kremling Kapture' ? 42 : task1 === 'Blueprints' ? 40 : task1 === 'Company Coins' ? 2 : task1 === 'The Bean™' ? 1 : task1 === 'Bonus Levels' ? 43 : 0} //The 43 count for Bonus Levels does not include the oil drum challenges in Helm (rendered in the tracker as "Shutting Down the Blast-O-Matic: [Kong name]"), which a seed WILL include if you have a sufficiently high number of bonuses as the goal, making the max 53 if you set Helm to require two bonuses and all five phases. Beware of this!
+            maxValue={(task1 === 'Golden Bananas' || task1 === 'Medals' || task1 === 'Crowns' || task1 === 'Fairies' || task1 === 'Rainbow Coins' || task1 === 'Pearls') ? 255 : (task1 === 'Bosses' || task1 === 'Barrel Blast Courses') ? 7 : task1 === 'Keys' ? 8 : task1 === 'Kremling Kapture' ? 42 : task1 === 'Blueprints' ? 40 : task1 === 'Company Coins' ? 2 : task1 === 'The Bean™' ? 1 : task1 === 'Bonus Levels' ? 43 : 0} //The 43 count for Bonus Levels does not include the oil drum challenges in Helm (rendered in the tracker as "Shutting Down the Blast-O-Matic: [Kong name]"), which a seed WILL include if you have a sufficiently high number of bonuses as the goal, making the max 53 if you set Helm to require two bonuses and all five phases. Beware of this!
           />
         </section>
         <section className="task2">
