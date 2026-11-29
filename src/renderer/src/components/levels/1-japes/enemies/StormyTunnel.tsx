@@ -10,6 +10,7 @@ const StormyTunnelEnemies: React.FC = () => {
     <DropPool>
       <JapesCheck
         id={1304}
+        checkType="Enemy"
         name="Stormy Area Enemy 0"
         region="Stormy Area"
         canGetLogic={kongGates.in && anyKong}
@@ -17,6 +18,7 @@ const StormyTunnelEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1305}
+        checkType="Enemy"
         name="Stormy Area Enemy 1"
         region="Stormy Area"
         canGetLogic={kongGates.in && anyKong}
@@ -24,6 +26,7 @@ const StormyTunnelEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1306}
+        checkType="Enemy"
         name="Stormy Area Enemy 2"
         region="Stormy Area"
         canGetLogic={kongGates.in && anyKong}
@@ -31,6 +34,7 @@ const StormyTunnelEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1319}
+        checkType="Enemy"
         name="Middle Tunnel Enemy"
         region="Stormy Area"
         canGetLogic={kongGates.in && anyKong}

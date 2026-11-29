@@ -13,6 +13,7 @@ const JapesMainEnemies: React.FC = () => {
     <DropPool>
       <JapesCheck
         id={1314}
+        checkType="Enemy"
         name="Enemy Near Painting 0"
         region="Japes Hillside"
         canGetLogic={inStage.in && anyKong}
@@ -20,6 +21,7 @@ const JapesMainEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1315}
+        checkType="Enemy"
         name="Enemy Near Painting 1"
         region="Japes Hillside"
         canGetLogic={inStage.in && anyKong}
@@ -27,6 +29,7 @@ const JapesMainEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1316}
+        checkType="Enemy"
         name="Enemy Near Painting 2"
         region="Japes Hillside"
         canGetLogic={inStage.in && anyKong && zinger.in}
@@ -34,6 +37,7 @@ const JapesMainEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1317}
+        checkType="Enemy"
         name="Enemy at Diddy's Mountain"
         region="Japes Hillside"
         canGetLogic={inStage.in && canReachMtn.in && zinger.in}

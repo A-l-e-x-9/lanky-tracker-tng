@@ -10,6 +10,7 @@ const PeanutGateEnemies: React.FC = () => {
     <DropPool>
       <JapesCheck
         id={1301}
+        checkType="Enemy"
         name="Enemy Inside Diddy's Cavern"
         region="Japes Lowlands"
         canGetLogic={japesSide.in && anyKong}

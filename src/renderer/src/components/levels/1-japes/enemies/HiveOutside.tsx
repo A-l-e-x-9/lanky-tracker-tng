@@ -12,6 +12,7 @@ const HiveOutsideEnemies: React.FC = () => {
     <DropPool>
       <JapesCheck
         id={1307}
+        checkType="Enemy"
         name="Enemy 0 Outside the Hive"
         region="Hive Area"
         canGetLogic={hiveOut.in && zinger.in}
@@ -19,6 +20,7 @@ const HiveOutsideEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1308}
+        checkType="Enemy"
         name="Enemy 1 Outside the Hive"
         region="Hive Area"
         canGetLogic={hiveOut.in && zinger.in}
@@ -26,6 +28,7 @@ const HiveOutsideEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1309}
+        checkType="Enemy"
         name="Enemy 2 Outside the Hive"
         region="Hive Area"
         canGetLogic={hiveOut.in && zinger.in}
@@ -33,6 +36,7 @@ const HiveOutsideEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1310}
+        checkType="Enemy"
         name="Enemy 3 Outside the Hive"
         region="Hive Area"
         canGetLogic={hiveOut.in && anyKong}
@@ -40,6 +44,7 @@ const HiveOutsideEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1311}
+        checkType="Enemy"
         name="Enemy 4 Outside the Hive"
         region="Hive Area"
         canGetLogic={hiveOut.in && anyKong}

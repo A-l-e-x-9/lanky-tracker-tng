@@ -12,6 +12,7 @@ const JapesStartEnemies: React.FC = () => {
     <DropPool>
       <JapesCheck
         id={1300}
+        checkType="Enemy"
         name="Enemy at Start"
         region="Japes Lowlands"
         canGetLogic={inStage.in && anyKong}
@@ -19,6 +20,7 @@ const JapesStartEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1302}
+        checkType="Enemy"
         name="Enemy 0 in Early Tunnel"
         region="Japes Lowlands"
         canGetLogic={inStage.in && anyKong}
@@ -26,6 +28,7 @@ const JapesStartEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1303}
+        checkType="Enemy"
         name="Enemy 1 in Early Tunnel"
         region="Japes Lowlands"
         canGetLogic={inStage.in && anyKong}
@@ -33,6 +36,7 @@ const JapesStartEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1312}
+        checkType="Enemy"
         name="Enemy Killed in the Title Screen's Demo"
         region="Japes Lowlands"
         canGetLogic={inStage.in && anyKong}
@@ -40,6 +44,7 @@ const JapesStartEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1313}
+        checkType="Enemy"
         name="Zinger Near Enemy Killed in the Demo"
         region="Japes Lowlands"
         canGetLogic={inStage.in && zinger.in}

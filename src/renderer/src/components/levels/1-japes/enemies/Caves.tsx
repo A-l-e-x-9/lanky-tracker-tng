@@ -14,6 +14,7 @@ const CaveEnemies: React.FC = () => {
     <DropPool>
       <JapesCheck
         id={1325}
+        checkType="Enemy"
         name="Diddy's Mountain Start Area Enemy 0"
         region="Japes Caves and Mines"
         canGetLogic={mine.in}
@@ -21,6 +22,7 @@ const CaveEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1326}
+        checkType="Enemy"
         name="Diddy's Mountain Start Area Enemy 1"
         region="Japes Caves and Mines"
         canGetLogic={mine.in}
@@ -28,6 +30,7 @@ const CaveEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1327}
+        checkType="Enemy"
         name="Diddy's Mountain Start Area Enemy 2"
         region="Japes Caves and Mines"
         canGetLogic={mine.in}
@@ -35,6 +38,7 @@ const CaveEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1328}
+        checkType="Enemy"
         name="Diddy's Mountain Start Area Enemy 3"
         region="Japes Caves and Mines"
         canGetLogic={mine.in && isZinger.in}
@@ -42,6 +46,7 @@ const CaveEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1329}
+        checkType="Enemy"
         name="Diddy's Mountain Start Area Enemy 4"
         region="Japes Caves and Mines"
         canGetLogic={mine.in && isZinger.in}
@@ -49,6 +54,7 @@ const CaveEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1330}
+        checkType="Enemy"
         name="Diddy's Mountain Enemy 0 at the Gate"
         region="Japes Caves and Mines"
         canGetLogic={mine.in && isZinger.in}
@@ -56,6 +62,7 @@ const CaveEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1331}
+        checkType="Enemy"
         name="Diddy's Mountain Enemy 1 at the Gate"
         region="Japes Caves and Mines"
         canGetLogic={mine.in && isZinger.in}
@@ -63,6 +70,7 @@ const CaveEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1332}
+        checkType="Enemy"
         name="Diddy's Mountain Enemy at the Conveyor Belt Controls"
         region="Japes Caves and Mines"
         canGetLogic={mine.in && charge && klump}
@@ -70,6 +78,7 @@ const CaveEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1333}
+        checkType="Enemy"
         name="Diddy's Mountain Enemy 0 in the Conveyor Area"
         region="Japes Caves and Mines"
         canGetLogic={mine.in && canSlam && klump}
@@ -77,6 +86,7 @@ const CaveEnemies: React.FC = () => {
       />
       <JapesCheck
         id={1334}
+        checkType="Enemy"
         name="Diddy's Mountain Enemy 1 in the Conveyor Area"
         region="Japes Caves and Mines"
         canGetLogic={mine.in && canSlam && klump}

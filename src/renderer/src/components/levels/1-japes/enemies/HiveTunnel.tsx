@@ -10,6 +10,7 @@ const HiveTunnelEnemies: React.FC = () => {
     <DropPool>
       <JapesCheck
         id={1318}
+        checkType="Enemy"
         name="Enemy in Feather Tunnel"
         region="Hive Area"
         canGetLogic={kongGates.in && zinger.in}
