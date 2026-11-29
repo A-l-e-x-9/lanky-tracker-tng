@@ -5,16 +5,16 @@ import FactoryCheck from './check'
 
 const DarkRoomCrate: React.FC = () => {
   const canReachDarkRoom = usePlayFactory()
-  const hasPunch = usePunch()
   const hasSlam = useSlam() //Unlike the Dark Room GB check, any Slam works on this crate
   return (
     <BreakablePool>
       <FactoryCheck
         id={36700}
+        checkType="Other Breakable"
         name="The ? crate in the Dark Room holding the switch to open the Dark Room GB"
         region="Storage and Arcade Area"
-        canGetLogic={canReachDarkRoom.in && hasPunch && hasSlam}
-        canGetBreak={canReachDarkRoom.out && hasPunch && hasSlam}
+        canGetLogic={canReachDarkRoom.in && hasSlam}
+        canGetBreak={canReachDarkRoom.out && hasSlam}
       />
     </BreakablePool>
   )
