@@ -37,7 +37,7 @@
 }
 
 ::selection {background-color: var(--ev-c-white-mute); color: var(--ev-c-black-mute);}
-input[type="checkbox"] {appearance: none; width: 16px; height: 16px; border: 2px solid var(--ev-c-white-mute); background-color: #ffffff; display: grid; place-content: center; cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease;}
+input[type="checkbox"] {appearance: none; width: 24px; height: 24px; border: 2px solid var(--ev-c-white-mute); background-color: #ffffff; display: grid; place-content: center; cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease;}
 input[type="checkbox"]:hover {border-color: #ffffff;}
 input:checked {background-color: var(--ev-c-white-mute); border-color: var(--ev-c-white-mute);}
 input[type="checkbox"]::before {content: ""; width: 5px; height: 10px; border: solid var(--ev-c-black); border-width: 0 2px 2px 0; transform: rotate(45deg) scale(0); margin-bottom: 2px; transition: transform 0.15s ease-in-out;}
@@ -95,7 +95,6 @@ code {
   font-size: 28px;
   color: var(--ev-c-text-1);
   font-weight: 700;
-  line-height: 32px;
   text-align: center;
   margin: 0 10px;
   padding: 16px 0;
@@ -166,9 +165,6 @@ main > article:last-child {
 .level-list > .level4, .boss-list > .boss4, .kontract-list > .task4 {
   grid-row: 4;
 }
-.level-list img, .boss-list img, .kontract-list img {
-  height: 24px;
-}
 
 .ending {
   display: grid;
@@ -207,7 +203,6 @@ main > article:last-child {
   background-color: black;
   font-weight: bold;
   font-size: 12px;
-  line-height: 1;
 }
 
 .simple-icon > span {
@@ -217,7 +212,6 @@ main > article:last-child {
   background-color: black;
   font-weight: bold;
   font-size: 12px;
-  line-height: 1;
 }
 .simple-icon.have > span {
   color: green;
@@ -235,10 +229,6 @@ main > article:last-child {
 .hint-section h3 {
   margin: 0 auto;
   text-align: center;
-}
-
-.hint-drops {
-  height: 18vh;
 }
 
 .hint-drops > *:nth-child(even) {

@@ -43,7 +43,7 @@ const HelmSelector: React.FC = () => {
     <div>
       <img
         className="simple-icon"
-        height={24}
+        width={32}
         title={helmAccess == 0 ? 'Vanilla' : helmAccess == 1 ? 'Skip Start' : 'Skip All'}
         src={portToIcon(helmAccess)}
         onClick={handleNextLevel}
