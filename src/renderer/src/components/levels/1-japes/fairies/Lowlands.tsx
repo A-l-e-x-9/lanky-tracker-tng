@@ -9,6 +9,7 @@ const isBreathing = useGeneralFairy()
     <FairyPool>
       <JapesCheck
         id={41004}
+        checkType="Fairy"
         name="Shuffled Fairy: Over Chunky's cave entrance"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}

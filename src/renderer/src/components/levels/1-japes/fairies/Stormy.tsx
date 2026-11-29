@@ -12,6 +12,7 @@ const Shuffled: React.FC = () => {
     <FairyPool>
       <JapesCheck
         id={41000}
+        checkType="Fairy"
         name="Shuffled Fairy: Vanilla Location #1 (pool after Rambi door)"
         region="Stormy Area"
         canGetLogic={vanillaFairy1.in}
@@ -19,6 +20,7 @@ const Shuffled: React.FC = () => {
       />
       <JapesCheck
         id={41007}
+        checkType="Fairy"
         name="Shuffled Fairy: At Cranky's"
         region="Stormy Area"
         canGetLogic={canGoPastGates.in && hasCam}
