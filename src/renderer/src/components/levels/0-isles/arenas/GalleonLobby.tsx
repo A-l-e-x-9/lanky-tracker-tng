@@ -11,6 +11,7 @@ const canGetInGalleonLobby = usePlayLobby('Gloomy Galleon')
     <ArenaPool>
       <IslesCheck
         id={10052}
+        checkType="Crown"
         name="Shuffled Battle Arena: To the right of the Galleon DK Portal"
         region="Japes-Forest Lobbies"
         canGetLogic={isBreathing && canGetInGalleonLobby.in}
@@ -18,6 +19,7 @@ const canGetInGalleonLobby = usePlayLobby('Gloomy Galleon')
       />
       <IslesCheck
         id={10053}
+        checkType="Crown"
         name="Shuffled Battle Arena: To the left of the Galleon DK Portal"
         region="Japes-Forest Lobbies"
         canGetLogic={isBreathing && canGetInGalleonLobby.in}

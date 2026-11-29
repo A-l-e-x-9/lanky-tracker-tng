@@ -12,6 +12,7 @@ const canGetInFactoryUpper = useFactoryLobbyUpper()
     <ArenaPool>
       <IslesCheck
         id={10049}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near the Grab lever in Factory Lobby"
         region="Japes-Forest Lobbies"
         canGetLogic={isBreathing && canGetInFactoryLobby.in}
@@ -19,6 +20,7 @@ const canGetInFactoryUpper = useFactoryLobbyUpper()
       />
       <IslesCheck
         id={10050}
+        checkType="Crown"
         name="Shuffled Battle Arena: On a Factory Lobby high platform"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInFactoryUpper.in}
@@ -26,6 +28,7 @@ const canGetInFactoryUpper = useFactoryLobbyUpper()
       />
       <IslesCheck
         id={10051}
+        checkType="Crown"
         name="Shuffled Battle Arena: Over the Factory DK Portal"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInFactoryUpper.in}

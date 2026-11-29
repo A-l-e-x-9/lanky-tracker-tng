@@ -9,6 +9,7 @@ const canGetInJapesLobby = usePlayLobby('Jungle Japes')
     <ArenaPool>
       <IslesCheck
         id={10044}
+        checkType="Crown"
         name="Shuffled Battle Arena: At Japes Lobby Tag Barrel"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInJapesLobby.in}
@@ -16,6 +17,7 @@ const canGetInJapesLobby = usePlayLobby('Jungle Japes')
       />
       <IslesCheck
         id={10045}
+        checkType="Crown"
         name="Shuffled Battle Arena: At Japes Lobby DK Portal"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInJapesLobby.in}

@@ -13,6 +13,7 @@ const canGetInHelmDK = useHelmKasplat()
     <ArenaPool>
       <IslesCheck
         id={10063}
+        checkType="Crown"
         name="Shuffled Battle Arena: Next to the Helm Lobby Tag Barrel"
         region="Caves-Helm Lobbies"
         canGetLogic={isBreathing && canGetInHelmLobby.in}
@@ -20,6 +21,7 @@ const canGetInHelmDK = useHelmKasplat()
       />
       <IslesCheck
         id={10064}
+        checkType="Crown"
         name="Shuffled Battle Arena: Under Chunky's Bonus Barrel in Helm Lobby"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInHelmChunky.in}
@@ -27,6 +29,7 @@ const canGetInHelmDK = useHelmKasplat()
       />
       <IslesCheck
         id={10065}
+        checkType="Crown"
         name="Shuffled Battle Arena: On the island with DK's Kasplat in Helm Lobby"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInHelmDK.in}

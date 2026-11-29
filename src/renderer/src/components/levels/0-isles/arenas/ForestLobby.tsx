@@ -10,6 +10,7 @@ const canGetInForestLobby = usePlayLobby('Fungi Forest')
     <ArenaPool>
       <IslesCheck
         id={10001}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Arena 2 (Check of Legends 2)"
         region="Japes-Forest Lobbies"
         canGetLogic={canDoIslesArena2.in}
@@ -17,6 +18,7 @@ const canGetInForestLobby = usePlayLobby('Fungi Forest')
       />
       <IslesCheck
         id={10055}
+        checkType="Crown"
         name="Shuffled Battle Arena: On the Tag Barrel crate in Forest Lobby"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInForestLobby.in}

@@ -8,6 +8,7 @@ const SnideArena: React.FC = () => (
     <VanillaArena>
       <IslesCheck
         id={90}
+        checkType="Crown"
         name="Battle Arena at Snide's"
         region="K. Rool's Island"
         canGetLogic={useSnideArena()}
