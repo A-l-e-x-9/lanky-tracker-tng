@@ -15,6 +15,7 @@ const hasAllBananaports = useBananaportAll()
     <ArenaPool>
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In Chunky's dark room"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in && hasPrimatePunch}
@@ -22,6 +23,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Corner of the Storage Room"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in}
@@ -29,6 +31,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In front of Cranky's"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in}
@@ -36,6 +39,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In front of Candy's"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in}
@@ -43,6 +47,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Corner of Chunky's dark room"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in && hasPrimatePunch}
@@ -50,6 +55,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Bench in the arcade room"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in && (hasClimbing || hasAllBananaports)}
@@ -57,6 +63,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Next to the arcade game"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in && (hasClimbing || hasAllBananaports)}
@@ -64,6 +71,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 1, in storage"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in}
@@ -71,6 +79,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 5, in the arcade"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in && (hasClimbing || hasAllBananaports)}
@@ -78,6 +87,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Inside DK's power hut"
         region="Storage and Arcade Area"
         canGetLogic={canReachHut.in && hasCoconuts}

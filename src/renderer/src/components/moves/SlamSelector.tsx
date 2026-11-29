@@ -98,7 +98,7 @@ export const KRoolSlamSelector: React.FC = () => {
     <div>
       <img
         className="simple-icon"
-        height={24}
+        width={32}
         alt={slamName(chunkySlamLevel)}
         title={slamName(chunkySlamLevel)}
         src={slamToIcon(chunkySlamLevel)}

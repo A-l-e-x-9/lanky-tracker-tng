@@ -9,6 +9,7 @@ const FactoryCheck: React.FC<LevelCheckProps> = (props) => {
     <>
       <ItemCheck
         id={props.id}
+        checkType={props.checkType}
         name={props.name}
         level="Frantic Factory"
         region={props.region}

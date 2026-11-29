@@ -145,8 +145,8 @@ export const WrinklyDoorSelector: React.FC = () => {
     <div>
       <img
         className="simple-icon"
-        height={24}
-        title={wrinklyDoorItem == 1 ? 'Blueprints' : wrinklyDoorItem == 2 ? 'Battle Arena Crowns' : wrinklyDoorItem == 3 ? 'Keys' : wrinklyDoorItem == 4 ? 'Banana Medals' : wrinklyDoorItem == 5 ? 'Banana Fairies' : wrinklyDoorItem == 6 ? 'Rainbow Coins' : wrinklyDoorItem == 7 ? 'Pearls' : wrinklyDoorItem == 8 ? 'Colored Bananas' : 'Golden Bananas'}
+        width={32}
+        title={wrinklyDoorItem == 1 ? 'Blueprints' : wrinklyDoorItem == 2 ? 'Crowns' : wrinklyDoorItem == 3 ? 'Keys' : wrinklyDoorItem == 4 ? 'Medals' : wrinklyDoorItem == 5 ? 'Fairies' : wrinklyDoorItem == 6 ? 'Rainbow Coins' : wrinklyDoorItem == 7 ? 'Pearls' : wrinklyDoorItem == 8 ? 'Colored Bananas' : 'Golden Bananas'}
         src={wrinklyDoorItemToIcon(wrinklyDoorItem)}
         onClick={handleNextItem}
         onContextMenu={handlePrevItem}

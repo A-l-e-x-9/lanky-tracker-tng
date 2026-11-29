@@ -13,6 +13,7 @@ const hasClimbing = useClimbing()
     <ArenaPool>
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Arena (in the R&D Room)"
         region="R&D Room"
         canGetLogic={canReachVanillaArena.in}
@@ -20,6 +21,7 @@ const hasClimbing = useClimbing()
       />
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In Tiny's car race room"
         region="R&D Room"
         canGetLogic={canReachCar.in}
@@ -27,6 +29,7 @@ const hasClimbing = useClimbing()
       />
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Also in Tiny's car race room"
         region="R&D Room"
         canGetLogic={canReachCar.in}
@@ -34,6 +37,7 @@ const hasClimbing = useClimbing()
       />
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In front of DK's R&D level"
         region="R&D Room"
         canGetLogic={canReachTesting.in}
@@ -41,6 +45,7 @@ const hasClimbing = useClimbing()
       />
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Under the grate that doesn't have the vanilla Arena"
         region="R&D Room"
         canGetLogic={canReachVanillaArena.in}
@@ -48,6 +53,7 @@ const hasClimbing = useClimbing()
       />
       <FactoryCheck
         id={13000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 2, R&D-side"
         region="R&D Room"
         canGetLogic={canReachTesting.in && hasClimbing}
