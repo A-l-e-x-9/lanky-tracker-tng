@@ -8,6 +8,7 @@ const SlopeBarrel: React.FC = () => {
   <GBPool>
     <JapesCheck
       id={1022}
+      checkType="Bonus Barrel"
       name="Lanky's Slope Barrel"
       region="Stormy Area"
       canGetLogic={slopeGb.in}

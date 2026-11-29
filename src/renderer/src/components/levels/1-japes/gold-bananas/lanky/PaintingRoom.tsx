@@ -15,6 +15,7 @@ const PaintingRoom: React.FC = () => {
   <GBPool>
     <JapesCheck
       id={1023}
+      checkType="Gauntlet/Miniboss"
       name="Lanky's Painting Room"
       region="Japes Caves and Mines"
       canGetLogic={paintingGb.in}
@@ -28,6 +29,7 @@ const PaintingRoom: React.FC = () => {
   <Miniboss>
     <JapesCheck
       id={1023}
+      checkType="Gauntlet/Miniboss"
       name="Lanky's Painting Room"
       region="Japes Caves and Mines"
       canGetLogic={paintingGb.in}
