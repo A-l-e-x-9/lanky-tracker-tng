@@ -8,6 +8,7 @@ const TinyDoorTemple: React.FC = () => {
   <GBPool>
     <AztecCheck
       id={2031}
+      checkType="Golden Banana"
       name="Tiny's 5 Door Temple"
       region="5 Door Temple"
       canGetLogic={doorGb.in}

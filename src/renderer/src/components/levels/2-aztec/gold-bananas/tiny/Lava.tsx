@@ -8,6 +8,7 @@ const LavaPedestal: React.FC = () => {
   <GBPool>
     <AztecCheck
       id={2033}
+      checkType="Golden Banana"
       name="Tiny's Lava Pedestals"
       region="Llama Temple"
       canGetLogic={lavaGb.in}
