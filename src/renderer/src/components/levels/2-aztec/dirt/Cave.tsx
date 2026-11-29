@@ -18,6 +18,7 @@ const hasAllBananaports = useBananaportAll()
     <RainbowCoinPool>
       <AztecCheck
         id={32008}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In front of DK's room in the first tunnel"
         region="Aztec Caves"
         canGetLogic={isBreathing.in}
@@ -25,6 +26,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={32009}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In DK's room in the first tunnel"
         region="Aztec Caves"
         canGetLogic={canReachDKKasplat.in && hasShockwave}
@@ -32,6 +34,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={32017}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near Chunky's barrel"
         region="Aztec Caves"
         canGetLogic={canReachArea2.in && hasShockwave}
@@ -39,6 +42,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={32018}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Left of the caged GB"
         region="Aztec Caves"
         canGetLogic={canReachArea2.in && hasShockwave}
@@ -46,6 +50,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={32019}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Right of the caged GB"
         region="Aztec Caves"
         canGetLogic={canReachArea2.in && hasShockwave}
@@ -53,6 +58,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={32020}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Behind the caged GB"
         region="Aztec Caves"
         canGetLogic={canReachArea2.in && hasShockwave}
@@ -60,6 +66,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={32035}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Inside DK's quicksand tunnel"
         region="Aztec Caves"
         canGetLogic={canReachQSTunnel.in && hasShockwave}
@@ -67,6 +74,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={32036}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 1, level start"
         region="Aztec Caves"
         canGetLogic={isBreathing.in}
@@ -74,6 +82,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={32039}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 2, end of the middle tunnel"
         region="Aztec Caves"
         canGetLogic={canReachArea2.in && hasShockwave}
@@ -81,6 +90,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={32040}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 3, at Cranky's"
         region="Aztec Caves"
         canGetLogic={canReachArea2.in && hasShockwave}
@@ -88,6 +98,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={32045}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 5, at DK's quicksand tunnel"
         region="Aztec Caves"
         canGetLogic={(didGB[2002] || hasAllBananaports) && isBreathing.in}

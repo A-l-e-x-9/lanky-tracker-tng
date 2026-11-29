@@ -14,6 +14,7 @@ const canReachLavaRoom = useAztecLlamaLava()
     <RainbowCoinPool>
       <AztecCheck
         id={32053}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Right of the Llama, lower"
         region="Llama Temple"
         canGetLogic={canReachLT.in && hasShockwave}
@@ -21,6 +22,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={32054}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Llama Temple entrance"
         region="Llama Temple"
         canGetLogic={canReachLT.in && hasShockwave}
@@ -28,6 +30,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={32055}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Right of the Llama, upper"
         region="Llama Temple"
         canGetLogic={canReachLT.in && hasShockwave}
@@ -35,6 +38,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={32056}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Left of the Llama, upper"
         region="Llama Temple"
         canGetLogic={canReachLT.in && hasShockwave}
@@ -42,6 +46,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={32057}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Left of the Llama, lower"
         region="Llama Temple"
         canGetLogic={canReachLT.in && hasShockwave}
@@ -49,6 +54,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={32058}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Fraternizing with Gene Rayburn"
         region="Llama Temple"
         canGetLogic={canReachLT.in && hasGrapes && hasShockwave}
@@ -56,6 +62,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={32059}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: LT Vanilla Warp 1, entrance left"
         region="Llama Temple"
         canGetLogic={canReachLT.in && hasShockwave}
@@ -63,6 +70,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={32060}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: LT Vanilla Warp 1, near the Match Game studio"
         region="Llama Temple"
         canGetLogic={canReachLT.in && hasShockwave}
@@ -70,6 +78,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={32061}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: LT Vanilla Warp 2, entrance right"
         region="Llama Temple"
         canGetLogic={canReachLT.in && hasShockwave}
@@ -77,6 +86,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={32062}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: LT Vanilla Warp 2, in Tiny's lava room"
         region="Llama Temple"
         canGetLogic={canReachLT.in && hasMiniMonkey && hasShockwave}
@@ -84,6 +94,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={32064}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: DK's quicksand tunnel switch"
         region="Llama Temple"
         canGetLogic={canReachLT.in && hasShockwave}
@@ -91,6 +102,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={32065}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Tiny's lava room"
         region="Llama Temple"
         canGetLogic={canReachLavaRoom.in && hasShockwave}
