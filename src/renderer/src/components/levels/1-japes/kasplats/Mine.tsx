@@ -10,6 +10,7 @@ return (
     <KasplatPool>
       <JapesCheck
         id={51004}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Chunky's Vanilla Location (end of his mine, to the right)"
         region="Japes Caves and Mines"
         canGetLogic={chunkyKasplat.in}
@@ -17,6 +18,7 @@ return (
       />
       <JapesCheck
         id={51015}
+        checkType="Kasplat"
         name="Shuffled Kasplat: In Diddy's mountain"
         region="Japes Caves and Mines"
         canGetLogic={canDoDiddyMtnGB.in}

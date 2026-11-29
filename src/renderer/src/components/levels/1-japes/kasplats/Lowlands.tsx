@@ -15,6 +15,7 @@ return (
     <KasplatPool>
       <JapesCheck
         id={51009}
+        checkType="Kasplat"
         name="Shuffled Kasplat: At the vanilla level start"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -22,6 +23,7 @@ return (
       />
       <JapesCheck
         id={51010}
+        checkType="Kasplat"
         name="Shuffled Kasplat: In Diddy's cave"
         region="Japes Lowlands"
         canGetLogic={canReachDiddyCave.in}
@@ -29,6 +31,7 @@ return (
       />
       <JapesCheck
         id={51011}
+        checkType="Kasplat"
         name="Shuffled Kasplat: In the river"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in && (hasAGun || hasAnInstrument) && hasDiving.in}

@@ -16,6 +16,7 @@ return (
     <KasplatPool>
       <JapesCheck
         id={51006}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Top of Diddy's Mountain"
         region="Japes Hillside"
         canGetLogic={canDoDiddyMtnGB.in}
@@ -23,6 +24,7 @@ return (
       />
       <JapesCheck
         id={51008}
+        checkType="Kasplat"
         name="Shuffled Kasplat: With Tiny's caged GB"
         region="Japes Hillside"
         canGetLogic={canDoTinyCageGB.in}
@@ -30,6 +32,7 @@ return (
       />
       <JapesCheck
         id={51014}
+        checkType="Kasplat"
         name="Shuffled Kasplat: The Troff 'n' Scoff door on the Hillside"
         region="Japes Hillside"
         canGetLogic={isBreathing.in && hasVines && hasClimbing}
@@ -37,6 +40,7 @@ return (
       />
       <JapesCheck
         id={51017}
+        checkType="Kasplat"
         name="Shuffled Kasplat: In front of Lanky's painting room entrance"
         region="Japes Hillside"
         canGetLogic={canReachPaintingRoom.in}
@@ -44,6 +48,7 @@ return (
       />
       <JapesCheck
         id={51018}
+        checkType="Kasplat"
         name="Shuffled Kasplat: The minecart game's exit"
         region="Japes Hillside"
         canGetLogic={isBreathing.in}
