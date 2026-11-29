@@ -116,7 +116,7 @@ const LevelSelector: React.FC<LevelSelectorProps> = ({ storeKey }) => {
       <img
         alt={levelTitle}
         title={levelTitle}
-        height={24}
+        height={32}
         src={levelToIcon(level)}
         onClick={handleNextLevel}
         onContextMenu={handlePrevLevel}

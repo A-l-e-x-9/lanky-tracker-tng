@@ -55,7 +55,7 @@ export const HelmDoorSelector1: React.FC = () => {
     <div>
       <img
         className="simple-icon"
-        height={24}
+        width={32}
         title={helmItem1 == 1 ? 'Golden Bananas' : helmItem1 == 2 ? 'Blueprints' : helmItem1 == 3 ? 'Company Coins' : helmItem1 == 4 ? 'Keys' : helmItem1 == 5 ? 'Banana Medals' : helmItem1 == 6 ? 'Battle Arena Crowns' : helmItem1 == 7 ? 'Banana Fairies' : helmItem1 == 8 ? 'Rainbow Coins' : helmItem1 == 9 ? 'The Bean™' : helmItem1 == 10 ? 'Pearls' : 'Door already opened'}
         src={itemToIcon(helmItem1)}
         onClick={handleNextItem}
@@ -100,7 +100,7 @@ export const HelmDoorSelector2: React.FC = () => {
     <div>
       <img
         className="simple-icon"
-        height={24}
+        width={32}
         title={helmItem2 == 1 ? 'Golden Bananas' : helmItem2 == 2 ? 'Blueprints' : helmItem2 == 3 ? 'Company Coins' : helmItem2 == 4 ? 'Keys' : helmItem2 == 5 ? 'Banana Medals' : helmItem2 == 6 ? 'Battle Arena Crowns' : helmItem2 == 7 ? 'Banana Fairies' : helmItem2 == 8 ? 'Rainbow Coins' : helmItem2 == 9 ? 'The Bean™' : helmItem2 == 10 ? 'Pearls' : 'Door already opened'}
         src={itemToIcon(helmItem2)}
         onClick={handleNextItem}

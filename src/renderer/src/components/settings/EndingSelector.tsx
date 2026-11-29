@@ -83,8 +83,7 @@ export const EndingSelector: React.FC<EndingSelectorProps> = (props) => {
   return (
     <>
       <img
-        height={24}
-        width={24}
+        width={32}
         className="simple-icon"
         src={currImg(endingChar)}
         onClick={handleNext}
@@ -171,8 +170,7 @@ export const RoolSelector: React.FC<RoolSelectorProps> = (props) => {
   return (
     <>
       <img
-        height={24}
-        width={24}
+        width={32}
         className="simple-icon"
         src={currPhaseImg(endingPhase)}
         onClick={handleNext}

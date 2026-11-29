@@ -60,7 +60,7 @@ export const SlamSelector: React.FC = () => {
   return (
     <div className="slam-icon moves-slam">
       <img
-        height={24}
+        width={32}
         alt={slamName(slam)}
         title={slamName(slam)}
         src={slamToIcon(slam)}

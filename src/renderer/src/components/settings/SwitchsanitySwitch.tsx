@@ -51,8 +51,7 @@ const SwitchsanitySwitch: React.FC<SwitchsanityProps> = (props) => {
   return (
     <>
       <img
-        height={24}
-        width={24}
+        width={32}
         className="simple-icon"
         src={props.images[setting]}
         onClick={handleNextLevel}

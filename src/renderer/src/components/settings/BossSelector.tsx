@@ -258,7 +258,7 @@ const BossSelector: React.FC<BossSelectorProps> = ({ storeKey }) => {
     <>
       <img
         title={bossTitle}
-        height={24}
+        width={32}
         src={bossToIcon(boss)}
         onClick={handleNextBoss}
         onContextMenu={handlePrevBoss}

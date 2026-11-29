@@ -153,7 +153,7 @@ const CountSelector: React.FC<CountSelectorProps> = (props) => {
         />
       ) : (
         <>
-          <img height={24} alt={props.title} title={props.title} src={imgUrl} style={{ filter: `grayscale(${num != 0 ? '0' : '1'})` }} />
+          <img width={32} alt={props.title} title={props.title} src={imgUrl} style={{ filter: `grayscale(${num != 0 ? '0' : '1'})` }} />
           <span>{num}</span>
         </>
       )}

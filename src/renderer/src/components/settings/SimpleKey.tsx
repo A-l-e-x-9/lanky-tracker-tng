@@ -14,7 +14,7 @@ const SimpleKey: React.FC<SimpleIconProps> = (props) => {
   return (
     <>
       <img
-        height={24}
+        width={32}
         src={keyIcon}
         style={{ filter: `grayscale(${value ? '0' : '1'})`, background: `${keysRequired ? '#800000' : kRoolsChallenge ? '#800000' : 'none'}` }}
         onClick={() => setKey(props.keyNum, !value)}

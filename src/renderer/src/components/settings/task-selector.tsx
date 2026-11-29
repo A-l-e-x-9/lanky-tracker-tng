@@ -214,7 +214,7 @@ const TaskSelector: React.FC<TaskSelectorProps> = ({ storeKey }) => {
       <img
         alt={taskTitle}
         title={taskTitle}
-        height={24}
+        width={32}
         src={taskToIcon(task)}
         onClick={handleNextTask}
         onContextMenu={handlePrevTask}

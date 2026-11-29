@@ -43,7 +43,7 @@ const BananaportSelector: React.FC = () => {
     <div>
       <img
         className="simple-icon"
-        height={24}
+        width={32}
         title={bananaport == 0 ? 'None' : bananaport == 1 ? 'DK Isles only' : 'All'}
         src={portToIcon(bananaport)}
         onClick={handleNextLevel}

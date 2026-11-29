@@ -120,7 +120,7 @@
           "TIP: The official Nintendo Player's Guide claims that you need Primate Punch for the cancer that is Dogadon 2. Doing that will likely give Chunky a 2,300°F lava bath. The game seems to want to track raw number of hits, so Chunky's ordinary standing B move will do the job.",
           "TIP: The original game only expects you to get Keys 3 and 8 to complete it.",
           "TIP: If a Kong died in a seed with &quot;Irondonk&quot; on, you were never able to use that Kong again except in some specific circumstances. In Season 6, it was replaced with the &quot;Kong Death Wipes File&quot; option.",
-          "TIP: Taking down the Blast-O-Matic in Helm causes the timer to freeze on a Helm Hurry seed, essentially making it a win condition.",
+          "TIP: Taking down the Blast-O-Matic in Helm causes the timer to freeze on a Helm Hurry seed, essentially making it a win condition. If you set the Helm start to &quot;Skip All&quot;, you will start the seed with the timer at zero, causing you to have essentially beaten the seed by doing nothing.",
           "TIP: ~kill the wabbit, kill the wabbit, kill the wabbit!~~~",
           "TIP: One of the four DK Coins you need to win &quot;Stash Snoop&quot; is right behind you.",
           "TIP: Setting a check to &quot;No Item&quot; in the Plandomizer can pre-open anything that check would make available. For example, setting &quot;Free the Seal&quot; to &quot;No Item&quot; makes the Seal Race available to you immediately.",

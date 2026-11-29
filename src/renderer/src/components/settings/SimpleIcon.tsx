@@ -22,7 +22,7 @@ const SimpleIcon: React.FC<SimpleIconProps> = (props) => {
       <img
         alt={props.title}
         title={props.title}
-        width={24}
+        width={32}
         src={props.imgUrl}
         style={{ filter: `grayscale(${value ? '0' : '1'})` }}
       />
