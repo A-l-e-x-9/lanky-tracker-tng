@@ -56583,7 +56583,7 @@ const BananaportSelector = () => {
 const CheckIcon = (props) => {
   const value = useDonkStore((state) => state[props.prefix][props.storeKey]);
   const classes = `check-icon ${props.prefix}-${props.storeKey} ${value ? "have" : "have-not"} ${props.className}`;
-  return /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: classes, onClick: () => props.updateItem(props.storeKey, !value), children: /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: value ? "✓" : "✗" }) });
+  return /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: classes, onClick: () => props.updateItem(props.storeKey, !value), children: /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: value ? "available" : "not-available", children: value ? "✓" : "✗" }) });
 };
 const helmFullIcon = "" + new URL("krem_isle-CDUh-hsl.png", import.meta.url).href;
 const helmHalfIcon = "" + new URL("krem_isle_half-wrEzwUWq.png", import.meta.url).href;
@@ -56803,7 +56803,7 @@ const GeneratorSettings = () => {
   const openModal = () => setOpen(true);
   const closeModal = () => setOpen(false);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { onClick: openModal, title: "Generator Settings", children: "⚙️" }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "check-icon", onClick: openModal, title: "Generator Settings", children: "⚙️" }),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
       Modal,
       {
@@ -57666,7 +57666,7 @@ const ShuffledShops = () => {
   const closeModal = () => setOpen(false);
   const shopShuffler = useDonkStore(useShallow((state) => state.settings.shuffleShops)) ? "" : "shop-shuffler";
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: `${shopShuffler}`, onClick: openModal, title: "Click to open the Shop Shuffler.", children: "⚙️" }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: `check-icon ${shopShuffler}`, onClick: openModal, title: "Click to open the Shop Shuffler.", children: "⚙️" }),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
       Modal,
       {
@@ -58760,7 +58760,7 @@ const SlamShuffler$1 = () => {
   const closeModal = () => setOpen(false);
   const slamShuffler = useDonkStore(useShallow((state) => state.settings.progressiveSlams)) ? "" : "slam-shuffler";
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: `${slamShuffler}`, children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { onClick: openModal, title: "Click to open the Progressive Slam Shuffler.", children: "⚙️" }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "check-icon", onClick: openModal, title: "Click to open the Progressive Slam Shuffler.", children: "⚙️" }),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
       Modal,
       {
@@ -59089,7 +59089,7 @@ const ShuffledDKPortals = () => {
   const [setJapesPortal, setAztecPortal, setFactoryPortal, setGalleonPortal, setForestPortal, setCavesPortal, setCastlePortal] = useDonkStore(useShallow((state) => [state.setJapesPortal, state.setAztecPortal, state.setFactoryPortal, state.setGalleonPortal, state.setForestPortal, state.setCavesPortal, state.setCastlePortal]));
   const portalShuffler = useDonkStore(useShallow((state) => state.settings.shuffleDKPortals)) ? "" : "portal-shuffler";
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: `${portalShuffler}`, onClick: openModal, title: "Click to open the DK Portal Shuffler.", children: "⚙️" }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: `check-icon ${portalShuffler}`, onClick: openModal, title: "Click to open the DK Portal Shuffler.", children: "⚙️" }),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
       Modal,
       {
@@ -59897,7 +59897,7 @@ const LoadingZoneRandomizer = () => {
   const openModal = () => setOpen(true);
   const closeModal = () => setOpen(false);
   const lzrShuffler = useDonkStore(useShallow((state) => state.settings.shuffleLoadingZones)) ? "" : "lzr-shuffler";
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: `${lzrShuffler}`, children: [
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: `check-icon ${lzrShuffler}`, children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx("span", { onClick: openModal, title: "Click to open the Loading Zone Randomizer.", children: "⚙️" }),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
       Modal,
@@ -59934,7 +59934,7 @@ const SlamShuffler = () => {
     return num == 1 ? bpIcon : num == 2 ? crownIcon : num == 3 ? keyIcon : num == 4 ? medalIcon : num == 5 ? fairyIcon : num == 6 ? rainbowCoinIcon : num == 7 ? pearlIcon : num == 8 ? cbIcon : gbIcon;
   };
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: `${wrinklyDoorShuffler}`, onClick: openModal, title: "Click to open Wrinkly door settings.", children: "⚙️" }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: `check-icon ${wrinklyDoorShuffler}`, onClick: openModal, title: "Click to open Wrinkly door settings.", children: "⚙️" }),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
       Modal,
       {
@@ -60125,9 +60125,9 @@ const RuntimeSettings = () => {
     /* @__PURE__ */ jsxRuntimeExports.jsx("h4", { children: "Settings" }),
     /* @__PURE__ */ jsxRuntimeExports.jsx(GeneratorSettings, {}),
     /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Current Galleon Tide:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { onClick: () => setSetting("galleonHighTide", !galleonHighTide), title: galleonHighTide ? "High: The Cannon Game, Lighthouse, Seal Race, and Gold Towers are available, as is Snide's" : "Low: Diddy's, Lanky's, and Chunky's 5DS rooms can be reached, as can Kevin", children: galleonHighTide ? "🠱" : "🠳" }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "check-icon", onClick: () => setSetting("galleonHighTide", !galleonHighTide), title: galleonHighTide ? "High: The Cannon Game, Lighthouse, Seal Race, and Gold Towers are available, as is Snide's" : "Low: Diddy's, Lanky's, and Chunky's 5DS rooms can be reached, as can Kevin", children: galleonHighTide ? "🠱" : "🠳" }),
     /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Current Forest Time:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { onClick: handleClick, onContextMenu: handleContextClick, onWheel: handleWheel, title: forestTime === 0 ? "Day: The Main Mill of Area 1 is available, as are Snide's and the Rabbit" : forestTime === 1 ? "Night: Area 1's smaller mill rooms and Thornvine Barn are open, as are Chunky's Kasplat and the Owl Race" : "Dusk: No time-specific barriers even exist", children: timeToString(forestTime) }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "check-icon", onClick: handleClick, onContextMenu: handleContextClick, onWheel: handleWheel, title: forestTime === 0 ? "Day: The Main Mill of Area 1 is available, as are Snide's and the Rabbit" : forestTime === 1 ? "Night: Area 1's smaller mill rooms and Thornvine Barn are open, as are Chunky's Kasplat and the Owl Race" : "Dusk: No time-specific barriers even exist", children: timeToString(forestTime) }),
     /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: `${shopShuffler}`, children: "Shuffled Shops:" }),
     /* @__PURE__ */ jsxRuntimeExports.jsx(ShuffledShops, {}),
     /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: `${slamShuffler}`, children: "Progressive Slams:" }),
