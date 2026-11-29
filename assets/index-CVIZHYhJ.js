@@ -55651,7 +55651,7 @@ const MoveTable = () => {
       ),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: `count-icon ${bpSeed}`, style: { cursor: `not-allowed` }, children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("img", { width: 32, alt: "Total number of Blueprints", title: "Total number of Blueprints", src: bpIcon, style: { filter: `grayscale(${bpTotal != 0 ? "0" : "1"})` } }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { style: { color: `#ff0000`, fontSize: `18px` }, children: bpTotal })
+        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { style: { color: `#ff0000` }, children: bpTotal })
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsx(
         SimpleIcon,
