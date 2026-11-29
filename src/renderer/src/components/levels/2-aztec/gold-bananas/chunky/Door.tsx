@@ -8,6 +8,7 @@ const ChunkyDoorTemple: React.FC = () => {
   <GBPool>
     <AztecCheck
       id={2043}
+      checkType="Bonus Barrel"
       name="Chunky's 5 Door Temple"
       region="5 Door Temple"
       canGetLogic={doorGb.in}
