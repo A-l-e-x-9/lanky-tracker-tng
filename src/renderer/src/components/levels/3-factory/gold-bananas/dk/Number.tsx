@@ -8,6 +8,7 @@ return (
 <GBPool>
   <FactoryCheck
     id={3001}
+    checkType="Golden Banana"
     name="DK's Number Game"
     region="Testing Room"
     canGetLogic={canDo.in}

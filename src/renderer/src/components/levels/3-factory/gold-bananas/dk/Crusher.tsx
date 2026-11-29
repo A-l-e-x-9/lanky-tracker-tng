@@ -8,6 +8,7 @@ const CrusherRoom: React.FC = () => {
   <GBPool>
     <FactoryCheck
       id={3004}
+      checkType="Golden Banana"
       name="DK's Crusher Room"
       region="Prod Room"
       canGetLogic={prodGb.in}

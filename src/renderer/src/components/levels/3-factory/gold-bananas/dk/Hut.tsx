@@ -8,6 +8,7 @@ const PowerHut: React.FC = () => {
   <GBPool>
     <FactoryCheck
       id={3002}
+      checkType="Golden Banana"
       name="DK's Prod Room Power Hut"
       region="Storage and Arcade Area"
       canGetLogic={hutGb.in}
