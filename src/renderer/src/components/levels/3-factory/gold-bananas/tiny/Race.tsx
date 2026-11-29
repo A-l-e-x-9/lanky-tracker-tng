@@ -10,6 +10,7 @@ return (
 <ToughGoldenBanana>
   <FactoryCheck
     id={3031}
+    checkType="Minecart/Race"
     name="Tiny's Car Race"
     region="R&D Room"
     canGetLogic={canDo.in}

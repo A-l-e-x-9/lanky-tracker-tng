@@ -8,6 +8,7 @@ const TinyProduction: React.FC = () => {
   <GBPool>
     <FactoryCheck
       id={3033}
+      checkType="Bonus Barrel"
       name="Tiny's Twirling Bonus Barrel"
       region="Prod Room"
       canGetLogic={prodGb.in}
