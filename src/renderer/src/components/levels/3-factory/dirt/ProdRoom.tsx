@@ -18,6 +18,7 @@ const canDoCrusher = useDkProdGb()
     <RainbowCoinPool>
       <FactoryCheck
         id={33007}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Center of the hatch"
         region="Prod Room"
         canGetLogic={isBreathing.in && hasClimbing}
@@ -25,6 +26,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={33008}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Bottom of the hatch"
         region="Prod Room"
         canGetLogic={isBreathing.in}
@@ -32,6 +34,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={33009}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In the tunnel to the Prod Room"
         region="Prod Room"
         canGetLogic={isBreathing.in}
@@ -39,6 +42,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={33010}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Prod Room lower area"
         region="Prod Room"
         canGetLogic={isBreathing.in && (prodRoomOn.in || hasAllBananaports)}
@@ -46,6 +50,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={33011}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Under conveyors to Tiny's Prod Room GB"
         region="Prod Room"
         canGetLogic={upperProd.in && hasShockwave}
@@ -53,6 +58,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={33012}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: The platform past Tiny's Prod Room GB"
         region="Prod Room"
         canGetLogic={canDoTinyProd.in && hasShockwave}
@@ -60,6 +66,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={33013}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: On a vent platform near the elevators"
         region="Prod Room"
         canGetLogic={upperProd.in && isHinaKagiyama && hasShockwave}
@@ -67,6 +74,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={33047}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 4, bottom of the Prod Room"
         region="Prod Room"
         canGetLogic={isBreathing.in}
@@ -74,6 +82,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={33048}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 4, top of the Prod Room"
         region="Prod Room"
         canGetLogic={upperProd.in && hasShockwave}
@@ -81,6 +90,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={33051}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: At the bend in the crusher's path"
         region="Prod Room"
         canGetLogic={canDoCrusher.in && hasShockwave}

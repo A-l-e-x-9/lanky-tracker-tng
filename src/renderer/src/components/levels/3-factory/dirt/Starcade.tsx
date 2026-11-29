@@ -17,6 +17,7 @@ const hasAllBananaports = useBananaportAll()
     <RainbowCoinPool>
       <FactoryCheck
         id={33001}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Dirt (in Chunky's dark room)"
         region="Storage and Arcade Area"
         canGetLogic={canDoVanillaDirt.in}
@@ -24,6 +25,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={33014}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Corner of the Storage Room"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in}
@@ -31,6 +33,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={33015}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In front of Cranky's"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in}
@@ -38,6 +41,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={33016}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In front of Candy's"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in}
@@ -45,6 +49,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={33017}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Corner of Chunky's dark room"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in && hasPrimatePunch}
@@ -52,6 +57,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={33018}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Bench in the arcade room"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in && (hasClimbing || hasAllBananaports)}
@@ -59,6 +65,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={33019}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Next to the arcade game"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in && (hasClimbing || hasAllBananaports)}
@@ -66,6 +73,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={33042}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 1, in storage"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in}
@@ -73,6 +81,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={33049}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 5, in the arcade"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in && (hasClimbing || hasAllBananaports)}
@@ -80,6 +89,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <FactoryCheck
         id={33052}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Inside DK's power hut"
         region="Storage and Arcade Area"
         canGetLogic={canReachHut.in && hasCoconuts && hasShockwave}

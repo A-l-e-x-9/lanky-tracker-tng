@@ -1,6 +1,6 @@
 import BreakablePool from '@renderer/components/pools/Breakable'
 import { usePlayFactory } from '@renderer/hooks/factory'
-import { usePunch, useSlam } from '@renderer/hooks/kongs'
+import { useSlam } from '@renderer/hooks/kongs'
 import FactoryCheck from './check'
 
 const DarkRoomCrate: React.FC = () => {
