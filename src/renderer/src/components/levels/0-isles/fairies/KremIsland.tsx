@@ -16,18 +16,21 @@ const hasJetbarrel = useRocket()
     <FairyPool>
       <IslesCheck
         id={40001}
+        checkType="Fairy"
         name="Shuffled Fairy: Vanilla Location #2 (top of K. Rool's Island)"
         region="K. Rool's Island"
         canGetLogic={vanillaFairy2}
       />
       <IslesCheck
         id={40007}
+        checkType="Fairy"
         name="Shuffled Fairy: Near Factory Lobby entrance"
         region="K. Rool's Island"
         canGetLogic={canReachFactoryLobby && hasCam}
       />
       <IslesCheck
         id={40008}
+        checkType="Fairy"
         name="Shuffled Fairy: Over K. Lumsy's Island"
         region="K. Rool's Island"
         canGetLogic={canReachForestLobby && canUseJetbarrel && hasJetbarrel && hasCam}
@@ -35,12 +38,14 @@ const hasJetbarrel = useRocket()
       />
       <IslesCheck
         id={40009}
+        checkType="Fairy"
         name="Shuffled Fairy: Bottom of K. Rool's Island"
         region="K. Rool's Island"
         canGetLogic={isBreathing}
       />
       <IslesCheck
         id={40014}
+        checkType="Fairy"
         name="Shuffled Fairy: In Snide's room"
         region="K. Rool's Island"
         canGetLogic={canReachFactoryLobby && hasCam}

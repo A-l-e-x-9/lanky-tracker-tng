@@ -13,6 +13,7 @@ const Shuffled: React.FC = () => {
     <FairyPool>
       <IslesCheck
         id={40004}
+        checkType="Fairy"
         name="Shuffled Fairy: Aztec Roof"
         region="DK Island"
         canGetLogic={canReachAztecLobby.in && hasCam}
@@ -20,12 +21,14 @@ const Shuffled: React.FC = () => {
       />
       <IslesCheck
         id={40015}
+        checkType="Fairy"
         name="Shuffled Fairy: At the exit to DK's Treehouse area"
         region="DK Island"
         canGetLogic={isBreathing}
       />
       <IslesCheck
         id={40016}
+        checkType="Fairy"
         name="Shuffled Fairy: 'Hidden mountain' in between Training Grounds and Cranky's"
         region="DK Island"
         canGetLogic={hasClimbing && hasCam}
@@ -33,6 +36,7 @@ const Shuffled: React.FC = () => {
       />
       <IslesCheck
         id={40017}
+        checkType="Fairy"
         name="Shuffled Fairy: Looking out the windows in DK's Treehouse"
         region="DK Island"
         canGetLogic={hasClimbing && hasCam}
