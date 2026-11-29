@@ -72,6 +72,7 @@ if (!locked && !kongLocked) {
     <WrinklyPool>
         <IslesCheck
           id={60}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon DK"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in}
@@ -79,6 +80,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={59}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Diddy"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in}
@@ -86,6 +88,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={61}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Lanky"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in}
@@ -93,6 +96,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={62}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Tiny"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in}
@@ -100,6 +104,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={58}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Chunky"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in}
@@ -111,6 +116,7 @@ if (!locked && !kongLocked) {
     <WrinklyPool>
         <IslesCheck
           id={60}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon DK"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && (currentItemCount >= doorItemCount)}
@@ -118,6 +124,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={59}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Diddy"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && (currentItemCount >= doorItemCount)}
@@ -125,6 +132,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={61}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Lanky"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && (currentItemCount >= doorItemCount)}
@@ -132,6 +140,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={62}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Tiny"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && (currentItemCount >= doorItemCount)}
@@ -139,6 +148,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={58}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Chunky"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && (currentItemCount >= doorItemCount)}
@@ -150,6 +160,7 @@ if (!locked && !kongLocked) {
     <WrinklyPool>
         <IslesCheck
           id={60}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon DK"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && hasDK}
@@ -157,6 +168,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={59}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Diddy"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && hasDiddy}
@@ -164,6 +176,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={61}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Lanky"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && hasLanky}
@@ -171,6 +184,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={62}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Tiny"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && hasTiny}
@@ -178,6 +192,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={58}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Chunky"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && hasChunky}
@@ -189,6 +204,7 @@ if (!locked && !kongLocked) {
     <WrinklyPool>
         <IslesCheck
           id={60}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon DK"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && hasDK && (currentItemCount >= doorItemCount)}
@@ -196,6 +212,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={59}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Diddy"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && hasDiddy && (currentItemCount >= doorItemCount)}
@@ -203,6 +220,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={61}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Lanky"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && hasLanky && (currentItemCount >= doorItemCount)}
@@ -210,6 +228,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={62}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Tiny"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && hasTiny && (currentItemCount >= doorItemCount)}
@@ -217,6 +236,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={58}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Galleon Chunky"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in && hasChunky && (currentItemCount >= doorItemCount)}

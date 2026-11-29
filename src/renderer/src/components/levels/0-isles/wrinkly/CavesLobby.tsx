@@ -73,6 +73,7 @@ if (!locked && !kongLocked) {
     <WrinklyPool>
         <IslesCheck
           id={34}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves DK"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in}
@@ -80,6 +81,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={29}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Diddy"
           region="Caves-Helm Lobbies"
           canGetLogic={check.in}
@@ -87,6 +89,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={35}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Lanky"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in}
@@ -94,6 +97,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={36}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Tiny"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in}
@@ -101,6 +105,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={28}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Chunky"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in}
@@ -112,6 +117,7 @@ if (!locked && !kongLocked) {
     <WrinklyPool>
         <IslesCheck
           id={34}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves DK"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in && (currentItemCount >= doorItemCount)}
@@ -119,6 +125,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={29}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Diddy"
           region="Caves-Helm Lobbies"
           canGetLogic={check.in && (currentItemCount >= doorItemCount)}
@@ -126,6 +133,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={35}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Lanky"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in && (currentItemCount >= doorItemCount)}
@@ -133,6 +141,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={36}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Tiny"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in && (currentItemCount >= doorItemCount)}
@@ -140,6 +149,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={28}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Chunky"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in && (currentItemCount >= doorItemCount)}
@@ -151,6 +161,7 @@ if (!locked && !kongLocked) {
     <WrinklyPool>
         <IslesCheck
           id={34}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves DK"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in && hasDK}
@@ -158,6 +169,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={29}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Diddy"
           region="Caves-Helm Lobbies"
           canGetLogic={check.in && hasDiddy}
@@ -165,6 +177,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={35}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Lanky"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in && hasLanky}
@@ -172,6 +185,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={36}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Tiny"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in && hasTiny}
@@ -179,6 +193,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={28}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Chunky"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in && hasChunky}
@@ -190,6 +205,7 @@ if (!locked && !kongLocked) {
     <WrinklyPool>
         <IslesCheck
           id={34}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves DK"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in && hasDK && (currentItemCount >= doorItemCount)}
@@ -197,6 +213,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={29}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Diddy"
           region="Caves-Helm Lobbies"
           canGetLogic={check.in && hasDiddy && (currentItemCount >= doorItemCount)}
@@ -204,6 +221,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={35}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Lanky"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in && hasLanky && (currentItemCount >= doorItemCount)}
@@ -211,6 +229,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={36}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Tiny"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in && hasTiny && (currentItemCount >= doorItemCount)}
@@ -218,6 +237,7 @@ if (!locked && !kongLocked) {
         />
         <IslesCheck
           id={28}
+          checkType="Wrinkly Door"
           name="Wrinkly Door: Caves Chunky"
           region="Caves-Helm Lobbies"
           canGetLogic={canDo.in && hasChunky && (currentItemCount >= doorItemCount)}
