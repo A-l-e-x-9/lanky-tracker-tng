@@ -10,6 +10,7 @@ return (
 <Miniboss>
   <FactoryCheck
     id={3011}
+    checkType="Gauntlet/Miniboss"
     name="Diddy's Pincode Room"
     region="R&D Room"
     canGetLogic={canDo.in}

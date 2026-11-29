@@ -8,6 +8,7 @@ const StorageBarrel: React.FC = () => {
   <GBPool>
     <FactoryCheck
       id={3012}
+      checkType="Bonus Barrel"
       name="Diddy's Storage Room Barrel"
       region="Storage and Arcade Area"
       canGetLogic={storageGb.in}

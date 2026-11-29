@@ -8,6 +8,7 @@ const DiddyProduction: React.FC = () => {
   <GBPool>
     <FactoryCheck
       id={3013}
+      checkType="Golden Banana"
       name="Diddy's Prod Room Bounce"
       region="Prod Room"
       canGetLogic={prodGb.in}
