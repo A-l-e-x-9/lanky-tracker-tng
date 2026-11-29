@@ -13,6 +13,7 @@ const JetpacCheck: React.FC = () => {
     <RarewareCoinPool>
       <IslesCheck
         id={105}
+        checkType="Company Coin"
         name="Jetpac"
         region=""
         canGetLogic={cranky && anyKong && medals >= jetpacCount}
