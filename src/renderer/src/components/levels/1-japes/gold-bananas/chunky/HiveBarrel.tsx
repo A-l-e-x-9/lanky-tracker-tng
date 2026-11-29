@@ -8,6 +8,7 @@ const HiveBarrel: React.FC = () => {
   <GBPool>
     <JapesCheck
       id={1042}
+      checkType="Bonus Barrel"
       name="Chunky's Giant Bonus Barrel"
       region="Hive Area"
       canGetLogic={chunkyHiveGb.in}

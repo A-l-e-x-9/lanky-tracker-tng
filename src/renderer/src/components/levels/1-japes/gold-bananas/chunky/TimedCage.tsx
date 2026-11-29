@@ -8,6 +8,7 @@ const ChunkyTimedCage: React.FC = () => {
   <GBPool>
     <JapesCheck
       id={1041}
+      checkType="Golden Banana"
       name="Chunky's Timed Caged Banana"
       region="Japes Hillside"
       canGetLogic={cage.in}
