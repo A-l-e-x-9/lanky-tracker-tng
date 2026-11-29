@@ -12,6 +12,7 @@ const canReachDiddyTunnel = useJapesSideArea()
     <ArenaPool>
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near vanilla level entrance"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -19,6 +20,7 @@ const canReachDiddyTunnel = useJapesSideArea()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: On a tree in the starting area"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in && hasClimbing}
@@ -26,6 +28,7 @@ const canReachDiddyTunnel = useJapesSideArea()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Next to first tunnel entrance"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -33,6 +36,7 @@ const canReachDiddyTunnel = useJapesSideArea()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In the first tunnel"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -40,6 +44,7 @@ const canReachDiddyTunnel = useJapesSideArea()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In Diddy's sub-tunnel"
         region="Japes Lowlands"
         canGetLogic={canReachDiddyTunnel.in}
@@ -47,6 +52,7 @@ const canReachDiddyTunnel = useJapesSideArea()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In the first tunnel, main area-side"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -54,6 +60,7 @@ const canReachDiddyTunnel = useJapesSideArea()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In front of the river"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -61,6 +68,7 @@ const canReachDiddyTunnel = useJapesSideArea()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 1, level start"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -68,6 +76,7 @@ const canReachDiddyTunnel = useJapesSideArea()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 1, after the early cave"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -75,6 +84,7 @@ const canReachDiddyTunnel = useJapesSideArea()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 2, main area"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -82,6 +92,7 @@ const canReachDiddyTunnel = useJapesSideArea()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 3, at the hive tunnel"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -89,6 +100,7 @@ const canReachDiddyTunnel = useJapesSideArea()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Behind the boulder leading to Chunky's underground"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}

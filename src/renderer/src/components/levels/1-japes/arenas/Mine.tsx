@@ -10,6 +10,7 @@ const canReachChunkyCave = useJapesUnderground()
     <ArenaPool>
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Chunky's underground, behind exit cannon"
         region="Japes Caves and Mines"
         canGetLogic={canReachChunkyCave.in}
@@ -17,6 +18,7 @@ const canReachChunkyCave = useJapesUnderground()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Chunky's underground, at vines"
         region="Japes Caves and Mines"
         canGetLogic={canReachChunkyCave.in}
@@ -24,6 +26,7 @@ const canReachChunkyCave = useJapesUnderground()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near entrance to Diddy's mountain"
         region="Japes Caves and Mines"
         canGetLogic={canReachMtn.in}
@@ -31,6 +34,7 @@ const canReachChunkyCave = useJapesUnderground()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: On platform opposide Diddy's mountain switch"
         region="Japes Caves and Mines"
         canGetLogic={canReachMtn.in}
@@ -38,6 +42,7 @@ const canReachChunkyCave = useJapesUnderground()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: On the barrel with Diddy's mountain switch"
         region="Japes Caves and Mines"
         canGetLogic={canReachMtn.in}
@@ -45,6 +50,7 @@ const canReachChunkyCave = useJapesUnderground()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near the hi-lo machine"
         region="Japes Caves and Mines"
         canGetLogic={canReachMtn.in}

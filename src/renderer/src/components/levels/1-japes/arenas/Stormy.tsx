@@ -12,6 +12,7 @@ const hasRambi = useJapesRambi()
     <ArenaPool>
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near the vine pit"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in}
@@ -19,6 +20,7 @@ const hasRambi = useJapesRambi()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In the vine pit"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in}
@@ -26,6 +28,7 @@ const hasRambi = useJapesRambi()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: On Lanky's &quot;useless&quot; slope"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in && hasOStand}
@@ -33,6 +36,7 @@ const hasRambi = useJapesRambi()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: On the left of Lanky's &quot;useless&quot; slope"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in && hasOStand}
@@ -40,6 +44,7 @@ const hasRambi = useJapesRambi()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: The Stormy Tunnel's 4-way intersection"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in}
@@ -47,6 +52,7 @@ const hasRambi = useJapesRambi()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: The Banana Fairy's pool"
         region="Stormy Area"
         canGetLogic={hasRambi.in}
@@ -54,6 +60,7 @@ const hasRambi = useJapesRambi()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Behind Lanky's Hut"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in}
@@ -61,6 +68,7 @@ const hasRambi = useJapesRambi()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Behind DK's hut"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in}
@@ -68,6 +76,7 @@ const hasRambi = useJapesRambi()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near Rambi's cage"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in}
@@ -75,6 +84,7 @@ const hasRambi = useJapesRambi()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Behind Cranky's"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in}
@@ -82,6 +92,7 @@ const hasRambi = useJapesRambi()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 4, Stormy Tunnel entrance"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in}
@@ -89,6 +100,7 @@ const hasRambi = useJapesRambi()
       />
       <JapesCheck
         id={11000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 4, in front of Cranky's"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in}

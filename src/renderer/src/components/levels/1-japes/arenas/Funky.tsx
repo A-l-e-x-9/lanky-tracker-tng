@@ -1,5 +1,4 @@
 import ArenaPool from '@renderer/components/pools/Arenas'
-import VanillaArena from '@renderer/components/pools/VanillaArena'
 import { useArena } from '@renderer/hooks/japes'
 import JapesCheck from '../check'
 
@@ -7,15 +6,14 @@ const FunkyArena: React.FC = () => {
 const canDo = useArena()
 return (
   <ArenaPool>
-    <VanillaArena>
       <JapesCheck
         id={1090}
+        checkType="Crown"
         name="Japes Arena (Near Funky)"
         region="Japes Hillside"
         canGetLogic={canDo.in}
         canGetBreak={canDo.out}
       />
-    </VanillaArena>
   </ArenaPool>
 )
 }
