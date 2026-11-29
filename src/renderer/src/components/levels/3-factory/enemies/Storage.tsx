@@ -13,6 +13,7 @@ const StorageEnemies: React.FC = () => {
     <DropPool>
       <FactoryCheck
         id={3300}
+        checkType="Enemy"
         name="Enemy 0 in front of Cranky/Candy"
         region="Storage and Arcade Area"
         canGetLogic={inStage.in && anyKong}
@@ -20,6 +21,7 @@ const StorageEnemies: React.FC = () => {
       />
       <FactoryCheck
         id={3301}
+        checkType="Enemy"
         name="Enemy 1 in front of Cranky/Candy"
         region="Storage and Arcade Area"
         canGetLogic={inStage.in && anyKong}
@@ -27,6 +29,7 @@ const StorageEnemies: React.FC = () => {
       />
       <FactoryCheck
         id={3304}
+        checkType="Enemy"
         name="Enemy patrolling Chunky's Cage"
         region="Storage and Arcade Area"
         canGetLogic={inStage.in && zinger.in}
@@ -34,6 +37,7 @@ const StorageEnemies: React.FC = () => {
       />
       <FactoryCheck
         id={3317}
+        checkType="Enemy"
         name="Dark Room Enemy 0"
         region="Storage and Arcade Area"
         canGetLogic={inStage.in && punch && zinger.in}
@@ -41,6 +45,7 @@ const StorageEnemies: React.FC = () => {
       />
       <FactoryCheck
         id={3318}
+        checkType="Enemy"
         name="Dark Room Enemy 1"
         region="Storage and Arcade Area"
         canGetLogic={inStage.in && punch && zinger.in}

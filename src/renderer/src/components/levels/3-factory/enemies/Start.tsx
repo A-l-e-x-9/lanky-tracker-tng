@@ -11,6 +11,7 @@ const StartEnemies: React.FC = () => {
     <DropPool>
       <FactoryCheck
         id={3302}
+        checkType="Enemy"
         name="Enemy at Lobby Left"
         region="Factory Start Area"
         canGetLogic={inStage.in && robo && canReach.in}
@@ -18,6 +19,7 @@ const StartEnemies: React.FC = () => {
       />
       <FactoryCheck
         id={3303}
+        checkType="Enemy"
         name="Enemy at Lobby Right"
         region="Factory Start Area"
         canGetLogic={inStage.in && robo && canReach.in}
@@ -25,6 +27,7 @@ const StartEnemies: React.FC = () => {
       />
       <FactoryCheck
         id={3308}
+        checkType="Enemy"
         name="Enemy in the Tunnel to Hatch"
         region="Factory Start Area"
         canGetLogic={inStage.in && robo && canReach.in}

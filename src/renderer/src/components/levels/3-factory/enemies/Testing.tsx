@@ -13,6 +13,7 @@ const TestingEnemies: React.FC = () => {
     <DropPool>
       <FactoryCheck
         id={3305}
+        checkType="Enemy"
         name="Block Tower Enemy 0"
         region="Testing Room"
         canGetLogic={testing.in && anyKong}
@@ -20,6 +21,7 @@ const TestingEnemies: React.FC = () => {
       />
       <FactoryCheck
         id={3306}
+        checkType="Enemy"
         name="Block Tower Enemy 1"
         region="Testing Room"
         canGetLogic={testing.in && anyKong}
@@ -27,6 +29,7 @@ const TestingEnemies: React.FC = () => {
       />
       <FactoryCheck
         id={3307}
+        checkType="Enemy"
         name="Block Tower Enemy 2"
         region="Testing Room"
         canGetLogic={testing.in && anyKong}
@@ -34,6 +37,7 @@ const TestingEnemies: React.FC = () => {
       />
       <FactoryCheck
         id={3311}
+        checkType="Enemy"
         name="Enemy at T-intersection between Snide's and block tower"
         region="Testing Room"
         canGetLogic={testing.in && robo}
@@ -41,6 +45,7 @@ const TestingEnemies: React.FC = () => {
       />
       <FactoryCheck
         id={3316}
+        checkType="Enemy"
         name="Enemy at pole to block tower"
         region="Testing Room"
         canGetLogic={testing.in && zinger.in}

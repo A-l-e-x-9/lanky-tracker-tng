@@ -14,6 +14,7 @@ const ProductionEnemies: React.FC = () => {
     <DropPool>
       <FactoryCheck
         id={3309}
+        checkType="Enemy"
         name="Enemy 0 Down the Hatch"
         region="Prod Room"
         canGetLogic={testing.in && anyKong}
@@ -21,6 +22,7 @@ const ProductionEnemies: React.FC = () => {
       />
       <FactoryCheck
         id={3310}
+        checkType="Enemy"
         name="Enemy 1 Down the Hatch"
         region="Prod Room"
         canGetLogic={testing.in && robo}
@@ -28,6 +30,7 @@ const ProductionEnemies: React.FC = () => {
       />
       <FactoryCheck
         id={3314}
+        checkType="Enemy"
         name="Enemy at Low Warp 4"
         region="Prod Room"
         canGetLogic={inStage.in && robo}
@@ -35,6 +38,7 @@ const ProductionEnemies: React.FC = () => {
       />
       <FactoryCheck
         id={3315}
+        checkType="Enemy"
         name="Enemy at Diddy's Prod Room Switch"
         region="Prod Room"
         canGetLogic={inStage.in && zinger.in}

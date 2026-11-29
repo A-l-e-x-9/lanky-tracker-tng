@@ -11,6 +11,7 @@ const RNDEnemies: React.FC = () => {
     <DropPool>
       <FactoryCheck
         id={3312}
+        checkType="Enemy"
         name="Tunnel to Race Enemy 0"
         region="R&D Room"
         canGetLogic={testing.in && robo}
@@ -18,6 +19,7 @@ const RNDEnemies: React.FC = () => {
       />
       <FactoryCheck
         id={3313}
+        checkType="Enemy"
         name="Tunnel to Race Enemy 1"
         region="R&D Room"
         canGetLogic={testing.in && zinger.in}
