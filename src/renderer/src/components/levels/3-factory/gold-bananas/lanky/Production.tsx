@@ -8,6 +8,7 @@ const LankyProduction: React.FC = () => {
   <GBPool>
     <FactoryCheck
       id={3023}
+      checkType="Golden Banana"
       name="Lanky's Prod Room Handstand"
       region="Prod Room"
       canGetLogic={prodGb.in}

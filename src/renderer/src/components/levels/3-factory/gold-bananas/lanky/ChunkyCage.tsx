@@ -8,6 +8,7 @@ return (
 <KongCheck>
   <FactoryCheck
     id={3025}
+    checkType="Kong"
     name="Chunky's Cage"
     region="Storage and Arcade Area"
     canGetLogic={logic.in}

@@ -8,6 +8,7 @@ const TestingBarrel: React.FC = () => {
   <GBPool>
     <FactoryCheck
       id={3020}
+      checkType="Bonus Barrel"
       name="Lanky's Balloon Barrel"
       region="Testing Room"
       canGetLogic={testGb.in}

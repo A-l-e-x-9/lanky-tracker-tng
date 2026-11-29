@@ -8,6 +8,7 @@ return (
 <GBPool>
   <FactoryCheck
     id={3021}
+    checkType="Golden Banana"
     name="Lanky's Damn Piano Game"
     region="R&D Room"
     canGetLogic={pressFToPayRespects.in}
