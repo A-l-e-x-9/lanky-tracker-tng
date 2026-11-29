@@ -8,6 +8,7 @@ const WaterfallBarrel: React.FC = () => {
   <GBPool>
     <CavesCheck
       id={6010}
+      checkType="Bonus Barrel"
       name="Diddy's Waterfall Barrel"
       region="Crystal Caves Main"
       canGetLogic={waterfallGb.in}

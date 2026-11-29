@@ -8,6 +8,7 @@ const BlockTower: React.FC = () => {
   <GBPool>
     <FactoryCheck
       id={3010}
+      checkType="Bonus Barrel"
       name="Diddy's Block Tower"
       region="Testing Room"
       canGetLogic={blockGb.in}

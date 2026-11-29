@@ -6,7 +6,9 @@ const TrianglePad: React.FC = () => {
   const music = useCheckChunkyMusicPad()
   return (
   <GBPool>
-    <IslesCheck id={41} name="Chunky's Triangle Pad" region="DK Island" canGetLogic={music.in}
+    <IslesCheck id={41}
+    checkType="Golden Banana"
+    name="Chunky's Triangle Pad" region="DK Island" canGetLogic={music.in}
     canGetBreak={music.out} />
     </GBPool>
   )

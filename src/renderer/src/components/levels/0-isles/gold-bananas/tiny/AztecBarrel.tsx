@@ -8,6 +8,7 @@ const AztecBarrel: React.FC = () => {
   <GBPool>
     <IslesCheck
       id={32}
+      checkType="Bonus Barrel"
       name="Aztec Lobby Barrel"
       region="Japes-Forest Lobbies"
       canGetLogic={checkTinyAztec.in}

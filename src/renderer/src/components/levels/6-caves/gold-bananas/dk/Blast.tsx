@@ -8,6 +8,7 @@ return (
 <GBPool>
     <CavesCheck
       id={6001}
+      checkType="Bonus Barrel"
       name="Baboon Blast Barrel"
       region="Crystal Caves Main"
       canGetLogic={canDo.in}

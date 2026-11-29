@@ -315,3 +315,5 @@ main .grid {
 .all-bosses {background-color: #800000;}
 
 .shop-shuffler, .lzr-shuffler, .portal-shuffler, .locked-wrinkly, .slam-shuffler {display: none;}
+
+.bonus-check > span:first-child {background: url('./images/bonus.png') no-repeat center left; background-size: 32px; padding-left: 35px;}

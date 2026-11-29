@@ -12,6 +12,7 @@ const hasShockwave = useShockwave()
     <RainbowCoinPool>
       <GalleonCheck
         id={34030}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Top of Lanky's gold tower"
         region="Treasure Room"
         canGetLogic={canReachLankyGold.in && hasShockwave}
@@ -19,6 +20,7 @@ const hasShockwave = useShockwave()
       />
       <GalleonCheck
         id={34039}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 4, on Diddy's gold tower"
         region="Treasure Room"
         canGetLogic={canReachDiddyGold.in && hasShockwave}

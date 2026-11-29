@@ -13,6 +13,7 @@ const Shuffled: React.FC = () => {
     <FairyPool>
       <AztecCheck
         id={42015}
+        checkType="Fairy"
         name="Shuffled Fairy: Over the Tiny Temple's pool"
         region="Tiny Temple"
         canGetLogic={canGoInTinyTemple.in && hasCam}
@@ -20,6 +21,7 @@ const Shuffled: React.FC = () => {
       />
       <AztecCheck
         id={42016}
+        checkType="Fairy"
         name="Shuffled Fairy: At Tiny's cage"
         region="Tiny Temple"
         canGetLogic={canGoInTinyTemple.in && iceMelted && hasDiving.in && hasCam}

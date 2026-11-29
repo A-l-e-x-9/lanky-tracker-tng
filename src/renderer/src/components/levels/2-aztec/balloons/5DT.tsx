@@ -8,6 +8,7 @@ const canReachDiddy5DT = useDiddy5DoorGb()
     <BalloonPool>
       <AztecCheck
         id={26904}
+        checkType="Balloon"
         name="Diddy balloon opposite his GB in his 5DT room"
         region="5 Door Temple"
         canGetLogic={canReachDiddy5DT.in}
@@ -23,6 +24,7 @@ const canReachLanky5DT = useLanky5DoorGb()
     <BalloonPool>
       <AztecCheck
         id={26908}
+        checkType="Balloon"
         name="Lanky balloon in his 5DT room"
         region="5 Door Temple"
         canGetLogic={canReachLanky5DT.in}
@@ -38,6 +40,7 @@ const canReachChunky5DT = useChunky5DoorGb()
     <BalloonPool>
       <AztecCheck
         id={26913}
+        checkType="Balloon"
         name="Chunky balloon in the left portion of his second hall"
         region="5 Door Temple"
         canGetLogic={canReachChunky5DT.in}
@@ -45,6 +48,7 @@ const canReachChunky5DT = useChunky5DoorGb()
       />
       <AztecCheck
         id={26914}
+        checkType="Balloon"
         name="Chunky balloon in the right portion of his second hall"
         region="5 Door Temple"
         canGetLogic={canReachChunky5DT.in}

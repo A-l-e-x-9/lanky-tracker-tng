@@ -8,6 +8,7 @@ return (
 <GBPool>
   <FactoryCheck
     id={3042}
+    checkType="Bonus Barrel"
     name="Chunky's Barrel by the Arcade"
     region="Storage and Arcade Area"
     canGetLogic={canDo.in}

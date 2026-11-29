@@ -12,6 +12,7 @@ return (
     <RainbowCoinPool>
       <IslesCheck
         id={30046}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In front of DK's Wrinkly Door in Aztec Lobby"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInAztecLobby.in && hasShockwave}
@@ -19,6 +20,7 @@ return (
       />
       <IslesCheck
         id={30047}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Right side of the Aztec Lobby back room"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInAztecBack.in && hasShockwave}
@@ -26,6 +28,7 @@ return (
       />
       <IslesCheck
         id={30048}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Left side of the Aztec Lobby back room"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInAztecBack.in && hasShockwave}

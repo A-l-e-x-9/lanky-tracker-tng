@@ -8,6 +8,7 @@ return (
   <BeanPool>
     <ForestCheck
       id={5034}
+      checkType="The Bean™"
       name="Tree Stump Gauntlet's Second Reward (home of The Bean™ in vanilla)"
       region="Forest Area 4"
       canGetLogic={canDo.in}

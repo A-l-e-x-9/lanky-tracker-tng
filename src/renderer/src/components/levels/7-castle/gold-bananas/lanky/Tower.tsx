@@ -8,6 +8,7 @@ const LankyTower: React.FC = () => {
   <GBPool>
     <CastleCheck
       id={7020}
+      checkType="Bonus Barrel"
       name="Lanky's Wind Tunnel"
       region="Various Castle Rooms"
       canGetLogic={roomGb.in}

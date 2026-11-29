@@ -8,6 +8,7 @@ const ZingerBounce: React.FC = () => {
   <GBPool>
     <ForestCheck
       id={5023}
+      checkType="Golden Banana"
       name="Lanky's Zinger Bounce"
       region="Inside the Giant Mushroom"
       canGetLogic={mushGb.in}

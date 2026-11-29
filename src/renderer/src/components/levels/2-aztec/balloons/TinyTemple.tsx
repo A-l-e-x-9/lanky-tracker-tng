@@ -12,6 +12,7 @@ const hasAGun = useAnyGun()
     <BalloonPool>
       <AztecCheck
         id={26909}
+        checkType="Balloon"
         name="Tiny balloon 0 in her prison room"
         region="Tiny Temple"
         canGetLogic={canReachTT.in && TTIce && hasDiving.in && hasAGun}
@@ -19,6 +20,7 @@ const hasAGun = useAnyGun()
       />
       <AztecCheck
         id={26910}
+        checkType="Balloon"
         name="Tiny balloon 1 in her prison room"
         region="Tiny Temple"
         canGetLogic={canReachTT.in && TTIce && hasDiving.in && hasAGun}
@@ -26,6 +28,7 @@ const hasAGun = useAnyGun()
       />
       <AztecCheck
         id={26912}
+        checkType="Balloon"
         name="Chunky balloon in the Necky room"
         region="Tiny Temple"
         canGetLogic={canReachTT.in && TTIce && hasDiving.in && hasAGun}

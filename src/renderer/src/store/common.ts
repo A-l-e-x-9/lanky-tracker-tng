@@ -899,10 +899,39 @@ export const SelectableRegions = [
   'Castle Dungeon',
   'Various Castle Rooms',
   'Hideout Helm',
-  'Bosses',
+  'Bosses'
 ] as const
 
 export type SelectableRegionValues = (typeof SelectableRegions)[number]
+
+export const Checks = [
+  '',
+  'Golden Banana',
+  'Bonus Barrel',
+  'Minecart/Race',
+  'Gauntlet/Miniboss',
+  'Kong',
+  'Shop',
+  'Kasplat',
+  'Medal',
+  'Half-Medal',
+  'Fairy',
+  'Rainbow Coin',
+  'Crown',
+  'Wrinkly Door',
+  'Boss',
+  'Melon Crate',
+  'Pearl',
+  'The Bean™',
+  'Company Coin',
+  'Boulder',
+  'Enemy',
+  'Fungi Forest Time',
+  'Other Breakable',
+  'Balloon'
+] as const
+
+export type selectableCheckTypes = (typeof Checks)[number]
 
 export interface LevelState {
   level1: Level

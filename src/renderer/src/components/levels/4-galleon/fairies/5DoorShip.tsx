@@ -12,6 +12,7 @@ const canReachLanky5DS = useLanky5DoorShipGb()
     <FairyPool>
       <GalleonCheck
         id={44001}
+        checkType="Fairy"
         name="Shuffled Fairy: Vanilla Location #2 (Tiny's 5DS room)"
         region="5 Door Ship"
         canGetLogic={vanillaFairy2.in}
@@ -19,6 +20,7 @@ const canReachLanky5DS = useLanky5DoorShipGb()
       />
       <GalleonCheck
         id={44013}
+        checkType="Fairy"
         name="Shuffled Fairy: In Lanky's 5DS room"
         region="5 Door Ship"
         canGetLogic={canReachLanky5DS.in && hasCam}

@@ -7,14 +7,13 @@ const VultureArena: React.FC = () => {
   const vulture = useArena()
   return (
     <ArenaPool>
-      <VanillaArena>
-        <AztecCheck
-          id={2090}
-          name="The Vulture's Battle Arena"
-          region="Tiny Temple"
-          canGetLogic={vulture}
-        />
-      </VanillaArena>
+		<AztecCheck
+		  id={2090}
+		  checkType="Crown"
+		  name="The Vulture's Battle Arena"
+		  region="Tiny Temple"
+		  canGetLogic={vulture}
+		/>
     </ArenaPool>
   )
 }

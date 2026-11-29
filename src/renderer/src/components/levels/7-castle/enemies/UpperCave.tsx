@@ -20,6 +20,7 @@ const UpperCaveEnemies: React.FC = () => {
     <DropPool>
       <CastleCheck
         id={7348}
+        checkType="Enemy"
         name="Enemy at Upper Cave Dungeon Entrance"
         region="Castle Dungeon"
         canGetLogic={inStage.in && anyKong && bat.in}
@@ -27,6 +28,7 @@ const UpperCaveEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7350}
+        checkType="Enemy"
         name="Enemy at Upper Cave Lower Warp 1 Entrance"
         region="Castle Dungeon"
         canGetLogic={inStage.in && anyKong && bat.in}
@@ -34,18 +36,21 @@ const UpperCaveEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7351}
+        checkType="Enemy"
         name="Enemy at Upper Cave Central Warp Area Entrance"
         region="Castle Dungeon"
         canGetLogic={inStage.in && anyKong}
       />
       <CastleCheck
         id={7319}
+        checkType="Enemy"
         name="Enemy in DK's Face Dungeon"
         region="Castle Dungeon"
         canGetLogic={inStage.in && dk && canSlam}
       />
       <CastleCheck
         id={7320}
+        checkType="Enemy"
         name="Enemy in Diddy's Chair Dungeon"
         region="Castle Dungeon"
         canGetLogic={inStage.in && diddy && canSlam && kosha}
@@ -53,6 +58,7 @@ const UpperCaveEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7321}
+        checkType="Enemy"
         name="Enemy Outside Lanky's Acid Dungeon"
         region="Castle Dungeon"
         canGetLogic={inStage.in && anyKong && kosha}

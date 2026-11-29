@@ -10,6 +10,7 @@ const canGetInAztecBack = useAztecLobbyChunky()
     <ArenaPool>
       <IslesCheck
         id={10046}
+        checkType="Crown"
         name="Shuffled Battle Arena: In front of DK's Wrinkly Door in Aztec Lobby"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInAztecLobby.in}
@@ -17,6 +18,7 @@ const canGetInAztecBack = useAztecLobbyChunky()
       />
       <IslesCheck
         id={10047}
+        checkType="Crown"
         name="Shuffled Battle Arena: Right side of the Aztec Lobby back room"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInAztecBack.in}
@@ -24,6 +26,7 @@ const canGetInAztecBack = useAztecLobbyChunky()
       />
       <IslesCheck
         id={10048}
+        checkType="Crown"
         name="Shuffled Battle Arena: Left side of the Aztec Lobby back room"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInAztecBack.in}

@@ -13,6 +13,7 @@ const canGetTiny5DT = useTiny5DoorGb()
     <ArenaPool>
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In Chunky's 5DT room"
         region="5 Door Temple"
         canGetLogic={canReachVanillaDirt2.in}
@@ -20,6 +21,7 @@ const canGetTiny5DT = useTiny5DoorGb()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: A dead end in DK's room"
         region="5 Door Temple"
         canGetLogic={canGetDK5DT.in}
@@ -27,6 +29,7 @@ const canGetTiny5DT = useTiny5DoorGb()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: A dead end in Diddy's room"
         region="5 Door Temple"
         canGetLogic={canGetDiddy5DT.in}
@@ -34,6 +37,7 @@ const canGetTiny5DT = useTiny5DoorGb()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: The sole dead end in Lanky's room"
         region="5 Door Temple"
         canGetLogic={canGetLanky5DT.in}
@@ -41,6 +45,7 @@ const canGetTiny5DT = useTiny5DoorGb()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: The right side of Lanky's room"
         region="5 Door Temple"
         canGetLogic={canGetLanky5DT.in}
@@ -48,6 +53,7 @@ const canGetTiny5DT = useTiny5DoorGb()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: The sole dead end in Tiny's room"
         region="5 Door Temple"
         canGetLogic={canGetTiny5DT.in}
@@ -55,6 +61,7 @@ const canGetTiny5DT = useTiny5DoorGb()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Right side of Chunky's room"
         region="5 Door Temple"
         canGetLogic={canReachVanillaDirt2.in}
@@ -62,6 +69,7 @@ const canGetTiny5DT = useTiny5DoorGb()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Left side of Chunky's room"
         region="5 Door Temple"
         canGetLogic={canReachVanillaDirt2.in}

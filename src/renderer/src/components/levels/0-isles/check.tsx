@@ -9,6 +9,7 @@ const IslesCheck: React.FC<LevelCheckProps> = (props) => {
     <>
       <ItemCheck
         id={props.id}
+        checkType={props.checkType}
         name={props.name}
         level="DK Isles"
         region={props.region ?? ''}

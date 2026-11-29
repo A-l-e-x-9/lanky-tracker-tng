@@ -8,6 +8,7 @@ return (
 <GBPool>
   <CastleCheck
     id={7011}
+    checkType="Bonus Barrel"
     name="Diddy's Ballroom Barrel"
     region="Various Castle Rooms"
     canGetLogic={canDo.in}

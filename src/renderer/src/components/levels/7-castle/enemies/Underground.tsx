@@ -35,6 +35,7 @@ const UndergroundEnemies: React.FC = () => {
     <DropPool>
       <CastleCheck
         id={7327}
+        checkType="Enemy"
         name="Enemy in front of Crypt"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && anyKong && kosha}
@@ -42,6 +43,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7328}
+        checkType="Enemy"
         name="Enemy at the Right Stairs to Crypt"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && anyKong && kosha}
@@ -49,6 +51,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7329}
+        checkType="Enemy"
         name="Enemy at the Left Stairs to Crypt"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && anyKong}
@@ -56,6 +59,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7330}
+        checkType="Enemy"
         name="Enemy Guarding the Mausoleum"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && anyKong && bat.in}
@@ -63,6 +67,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7331}
+        checkType="Enemy"
         name="Enemy Guarding Funky's"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && anyKong && bat.in}
@@ -70,6 +75,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7332}
+        checkType="Enemy"
         name="Enemy Between Funky's and Nearby Tag Barrel"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && anyKong && bat.in}
@@ -77,6 +83,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7333}
+        checkType="Enemy"
         name="Enemy 0 inside Diddy's Coffins"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (peanut || preOpenedCrypt) && charge}
@@ -84,6 +91,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7334}
+        checkType="Enemy"
         name="Enemy 1 inside Diddy's Coffins"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (peanut || preOpenedCrypt) && charge}
@@ -91,6 +99,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7335}
+        checkType="Enemy"
         name="Enemy 2 inside Diddy's Coffins"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (peanut || preOpenedCrypt) && charge}
@@ -98,6 +107,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7336}
+        checkType="Enemy"
         name="Enemy 3 inside Diddy's Coffins"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (peanut || preOpenedCrypt) && charge}
@@ -105,6 +115,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7337}
+        checkType="Enemy"
         name="Enemy 0 inside Chunky's Coffin"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (pineapple || preOpenedCrypt) && hasChunky && slam}
@@ -112,6 +123,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7338}
+        checkType="Enemy"
         name="Enemy 1 inside Chunky's Coffin"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (pineapple || preOpenedCrypt) && hasChunky && slam}
@@ -119,6 +131,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7339}
+        checkType="Enemy"
         name="Enemy 2 inside Chunky's Coffin"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (pineapple || preOpenedCrypt) && hasChunky && slam}
@@ -126,6 +139,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7340}
+        checkType="Enemy"
         name="Enemy 3 inside Chunky's Coffin"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (pineapple || preOpenedCrypt) && hasChunky && slam}
@@ -133,6 +147,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7341}
+        checkType="Enemy"
         name="Enemy at DK's Minecart Entry"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (coconut || preOpenedCrypt)}
@@ -140,6 +155,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7342}
+        checkType="Enemy"
         name="Enemy at Fork to DK and Diddy's Crypts"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (coconut || peanut || pineapple || preOpenedCrypt)}
@@ -147,6 +163,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7343}
+        checkType="Enemy"
         name="Enemy Outside Diddy's Crypt"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (coconut || peanut || pineapple || preOpenedCrypt)}
@@ -154,6 +171,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7344}
+        checkType="Enemy"
         name="Enemy Outside Chunky's Crypt"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (coconut || peanut || pineapple || preOpenedCrypt)}
@@ -161,6 +179,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7345}
+        checkType="Enemy"
         name="Enemy Outside Tiny's Mausoleum Room"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (feather || grape || preOpenedCrypt)}
@@ -168,6 +187,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7346}
+        checkType="Enemy"
         name="Enemy on Lanky's Mausolem Path, at Switch"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (feather || grape || preOpenedCrypt)}
@@ -175,6 +195,7 @@ const UndergroundEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7347}
+        checkType="Enemy"
         name="Enemy near Lanky's Mausoleum Gate"
         region="Castle Crypt"
         canGetLogic={((inStage.in && hasClimbing) || DKPortal) && (feather || grape || preOpenedCrypt)}

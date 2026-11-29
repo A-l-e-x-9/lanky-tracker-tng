@@ -32,6 +32,7 @@ const BossCheck: React.FC = () => {
     <BossPool>
       <JapesCheck
         id={1105}
+        checkType="Boss"
         name="Japes Boss"
         region="Bosses"
         canGetLogic={inStage.in && anyKong && ((vine && climbing) || japesSide.in || japesRambi.in) && (currentCBCountIn >= troffAndScoff)}

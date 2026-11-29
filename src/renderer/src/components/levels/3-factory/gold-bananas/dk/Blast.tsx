@@ -10,7 +10,9 @@ const fastArcade = useFastArcade()
 if (fastArcade) {
   return (
   <GBPool>
-    <FactoryCheck id={3003} name="Barrel Blast course" region="Storage and Arcade Area"
+    <FactoryCheck id={3003}
+      checkType="Golden Banana"
+      name="Barrel Blast course" region="Storage and Arcade Area"
       canGetLogic={canDo.in}
       canGetBreak={canDo.out}
     />
@@ -19,7 +21,9 @@ if (fastArcade) {
   } else {
   return (
   <NintendoCoinPool>
-    <FactoryCheck id={3003} name="Barrel Blast course + DK Arcade Round 1" region="Storage and Arcade Area"
+    <FactoryCheck id={3003}
+      checkType="Golden Banana"
+      name="Barrel Blast course + DK Arcade Round 1" region="Storage and Arcade Area"
       canGetLogic={canDo.in}
       canGetBreak={canDo.out}
     />

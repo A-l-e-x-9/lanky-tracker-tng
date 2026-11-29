@@ -16,12 +16,14 @@ const hasDiving = useDive()
     <RainbowCoinPool>
       <AztecCheck
         id={32000}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Lanky's reward for killing a Necky"
         region="Tiny Temple"
         canGetLogic={canReachVanillaArena && hasShockwave}
       />
       <AztecCheck
         id={32003}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Back left of Tiny Temple's main room"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in && hasShockwave}
@@ -29,6 +31,7 @@ const hasDiving = useDive()
       />
       <AztecCheck
         id={32004}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: TT starting room, low"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in && hasShockwave}
@@ -36,6 +39,7 @@ const hasDiving = useDive()
       />
       <AztecCheck
         id={32005}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: TT starting room, high"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in && hasDiddy && hasSlam && hasShockwave}
@@ -43,6 +47,7 @@ const hasDiving = useDive()
       />
       <AztecCheck
         id={32006}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Tiny's prison room"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in && iceMelted.in && hasDiving.in && hasShockwave}
@@ -50,6 +55,7 @@ const hasDiving = useDive()
       />
       <AztecCheck
         id={32007}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Next to Tiny's cage"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in && iceMelted.in && hasDiving.in && hasShockwave}

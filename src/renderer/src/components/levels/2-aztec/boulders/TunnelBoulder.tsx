@@ -9,6 +9,7 @@ const TunnelBoulder: React.FC = () => {
     <BoulderPool>
         <AztecCheck
           id={2106}
+          checkType="Boulder"
           name="Giant Chunky Boulder"
           region="Aztec Caves"
           canGetLogic={hasLogic.in}

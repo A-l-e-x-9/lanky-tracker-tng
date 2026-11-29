@@ -8,6 +8,7 @@ const MillWinch: React.FC = () => {
   <GBPool>
   <ForestCheck
     id={5012}
+    checkType="Golden Banana"
     name="Diddy's Winch"
     region="Forest Area 1"
     canGetLogic={canCheck.in}

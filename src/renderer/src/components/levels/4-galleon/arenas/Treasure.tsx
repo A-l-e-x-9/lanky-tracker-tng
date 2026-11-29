@@ -10,6 +10,7 @@ const canReachDiddyGold = useDiddyGoldGb()
     <ArenaPool>
       <GalleonCheck
         id={14000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Top of Lanky's gold tower"
         region="Treasure Room"
         canGetLogic={canReachLankyGold.in}
@@ -17,6 +18,7 @@ const canReachDiddyGold = useDiddyGoldGb()
       />
       <GalleonCheck
         id={14000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 4, on Diddy's gold tower"
         region="Treasure Room"
         canGetLogic={canReachDiddyGold.in}

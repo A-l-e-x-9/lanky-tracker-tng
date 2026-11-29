@@ -10,6 +10,7 @@ const TreeEnemies: React.FC = () => {
     <DropPool>
       <CastleCheck
         id={7370}
+        checkType="Enemy"
         name="Tree Enemy 0"
         region="Creepy Castle Main"
         canGetLogic={tree.in && bat.in}
@@ -17,6 +18,7 @@ const TreeEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7371}
+        checkType="Enemy"
         name="Tree Enemy 1"
         region="Creepy Castle Main"
         canGetLogic={tree.in && bat.in}

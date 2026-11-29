@@ -34,6 +34,7 @@ const BossCheck: React.FC = () => {
     <BossPool>
       <GalleonCheck
         id={4105}
+        checkType="Boss"
         name="Galleon Boss"
         region="Bosses"
         canGetLogic={(currentCBCountIn >= troffAndScoff) && (top.in || (dive.in && (lighthouseArea.in || outskirts.in)))}

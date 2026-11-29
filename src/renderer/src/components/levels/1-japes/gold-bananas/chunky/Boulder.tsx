@@ -8,6 +8,7 @@ const Boulder: React.FC = () => {
   <GBPool>
     <JapesCheck
       id={1040}
+      checkType="Golden Banana"
       name="Boulder Over Chunky's Cave"
       region="Japes Lowlands"
       canGetLogic={chunkyBoulderGb.in}

@@ -13,6 +13,7 @@ const BallroomEnemies: React.FC = () => {
     <DropPool>
       <CastleCheck
         id={7313}
+        checkType="Enemy"
         name="Ballroom Start Enemy"
         region="Various Castle Rooms"
         canGetLogic={inStage.in && diddy && canSlam && kosha}

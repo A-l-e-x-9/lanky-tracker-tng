@@ -10,6 +10,7 @@ const BossCheck: React.FC = () => {
     <BossPool>
       <HelmCheck
         id={8105}
+        checkType="Boss"
         name="The End of Helm"
         canGetLogic={helmDoors.in && canGetPastDoor1.in && canGetPastDoor2.in}
         canGetBreak={helmDoors.out && canGetPastDoor2.out && canGetPastDoor2.out}

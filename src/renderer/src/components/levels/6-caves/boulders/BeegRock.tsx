@@ -9,6 +9,7 @@ const canDo = useOrin()
     <BoulderPool>
         <CavesCheck
           id={5009}
+          checkType="Boulder"
           name="Big Boulder Near Cranky's"
           region="Crystal Caves Main"
           canGetLogic={canDo.in}

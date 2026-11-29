@@ -8,6 +8,7 @@ return (
 <GBPool>
     <ForestCheck
       id={5001}
+      checkType="Bonus Barrel"
       name="Baboon Blast Barrel"
       region="Forest Area 3"
       canGetLogic={canDo.in}

@@ -9,6 +9,7 @@ const canLiftBoulders = useAztecLobbyBoulders()
     <BoulderPool>
         <IslesCheck
           id={6}
+          checkType="Boulder"
           name="Boulder on top of the Trombone Pad near Aztec Lobby"
           region="DK Island"
           canGetLogic={canLiftBoulders.in}

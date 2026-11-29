@@ -8,6 +8,7 @@ return (
   <NintendoCoinPool>
     <FactoryCheck
       id={3005}
+      checkType="Company Coin"
       name="DK Arcade Round 2"
       region="Storage and Arcade Area"
       canGetLogic={howHigh.in}

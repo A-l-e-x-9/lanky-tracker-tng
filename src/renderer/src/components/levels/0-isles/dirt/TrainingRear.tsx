@@ -1,5 +1,4 @@
 import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
-import VanillaDirt from '@renderer/components/pools/VanillaDirt'
 import { useGeneralDirt } from '@renderer/hooks/isles'
 import IslesCheck from '../check'
 
@@ -7,14 +6,13 @@ const TrainingRear: React.FC = () => {
   const dirt = useGeneralDirt()
   return (
     <RainbowCoinPool>
-      <VanillaDirt>
         <IslesCheck
           id={70}
+          checkType="Rainbow Coin"
           name="Dirt Near Cranky's"
           region="DK Island"
           canGetLogic={dirt}
         />
-      </VanillaDirt>
     </RainbowCoinPool>
   )
 }

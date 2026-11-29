@@ -8,6 +8,7 @@ const DkBarn: React.FC = () => {
   <GBPool>
     <ForestCheck
       id={5004}
+      checkType="Bonus Barrel"
       name="Thornvine Barn Barrel"
       region="Forest Area 1"
       canGetLogic={barnGb.in}

@@ -8,6 +8,7 @@ const VaseBanana: React.FC = () => {
   <GBPool>
     <AztecCheck
       id={2040}
+      checkType="Golden Banana"
       name="Chunky's Vases"
       region="Aztec Caves"
       canGetLogic={vaseGb.in}

@@ -15,6 +15,7 @@ const canGetTiny5DT = useTiny5DoorGb()
     <RainbowCoinPool>
       <AztecCheck
         id={32002}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Dirt 2 (in Chunky's 5DT room)"
         region="5 Door Temple"
         canGetLogic={canReachVanillaDirt2.in}
@@ -22,6 +23,7 @@ const canGetTiny5DT = useTiny5DoorGb()
       />
       <AztecCheck
         id={32046}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: A dead end in DK's room"
         region="5 Door Temple"
         canGetLogic={canGetDK5DT.in && hasShockwave}
@@ -29,6 +31,7 @@ const canGetTiny5DT = useTiny5DoorGb()
       />
       <AztecCheck
         id={32047}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: A dead end in Diddy's room"
         region="5 Door Temple"
         canGetLogic={canGetDiddy5DT.in && hasShockwave}
@@ -36,6 +39,7 @@ const canGetTiny5DT = useTiny5DoorGb()
       />
       <AztecCheck
         id={32048}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: The sole dead end in Lanky's room"
         region="5 Door Temple"
         canGetLogic={canGetLanky5DT.in && hasShockwave}
@@ -43,6 +47,7 @@ const canGetTiny5DT = useTiny5DoorGb()
       />
       <AztecCheck
         id={32049}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: The right side of Lanky's room"
         region="5 Door Temple"
         canGetLogic={canGetLanky5DT.in && hasShockwave}
@@ -50,6 +55,7 @@ const canGetTiny5DT = useTiny5DoorGb()
       />
       <AztecCheck
         id={32050}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: The sole dead end in Tiny's room"
         region="5 Door Temple"
         canGetLogic={canGetTiny5DT.in && hasShockwave}
@@ -57,6 +63,7 @@ const canGetTiny5DT = useTiny5DoorGb()
       />
       <AztecCheck
         id={32051}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Right side of Chunky's room"
         region="5 Door Temple"
         canGetLogic={canReachVanillaDirt2.in}
@@ -64,6 +71,7 @@ const canGetTiny5DT = useTiny5DoorGb()
       />
       <AztecCheck
         id={32052}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Left side of Chunky's room"
         region="5 Door Temple"
         canGetLogic={canReachVanillaDirt2.in}

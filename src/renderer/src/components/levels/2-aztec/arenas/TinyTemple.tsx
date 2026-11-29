@@ -15,12 +15,14 @@ const hasDiving = useDive()
     <ArenaPool>
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Arena (Lanky's reward for killing a Necky)"
         region="Tiny Temple"
         canGetLogic={canReachVanillaArena}
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Back left of Tiny Temple's main room"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in}
@@ -28,6 +30,7 @@ const hasDiving = useDive()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: TT starting room, low"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in}
@@ -35,6 +38,7 @@ const hasDiving = useDive()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: TT starting room, high"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in && hasDiddy && hasSlam}
@@ -42,6 +46,7 @@ const hasDiving = useDive()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Tiny's prison room"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in && iceMelted.in && hasDiving.in}
@@ -49,6 +54,7 @@ const hasDiving = useDive()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Next to Tiny's cage"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in && iceMelted.in && hasDiving.in}

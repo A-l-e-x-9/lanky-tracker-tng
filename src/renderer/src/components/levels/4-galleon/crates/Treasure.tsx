@@ -16,6 +16,7 @@ const hasOranges = useOrange()
     <CratePool>
       <GalleonCheck
         id={24030}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Top of Lanky's gold tower"
         region="Treasure Room"
         canGetLogic={canReachLankyGold.in}
@@ -23,6 +24,7 @@ const hasOranges = useOrange()
       />
       <GalleonCheck
         id={24031}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Underwater in the gold room"
         region="Treasure Room"
         canGetLogic={canReachTreasureRoom.in && hasDiving.in && hasLanky}
@@ -30,6 +32,7 @@ const hasOranges = useOrange()
       />
       <GalleonCheck
         id={24039}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Vanilla Warp 4, on Diddy's gold tower"
         region="Treasure Room"
         canGetLogic={canReachDiddyGold.in}

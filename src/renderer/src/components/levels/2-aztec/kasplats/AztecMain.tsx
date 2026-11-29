@@ -17,6 +17,7 @@ return (
     <KasplatPool>
       <AztecCheck
         id={52001}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Diddy's Vanilla Location (on top of the Tiny Temple)"
         region="Aztec Main Area"
         canGetLogic={diddyVanillaKasplat.in}
@@ -24,6 +25,7 @@ return (
       />
       <AztecCheck
         id={52006}
+        checkType="Kasplat"
         name="Shuffled Kasplat: On the oasis"
         region="Aztec Main Area"
         canGetLogic={isBreathing.in}
@@ -31,6 +33,7 @@ return (
       />
       <AztecCheck
         id={52007}
+        checkType="Kasplat"
         name="Shuffled Kasplat: On top of the Llama's cage"
         region="Aztec Main Area"
         canGetLogic={isBreathing.in && hasClimbing && (hasVines || hasJetbarrel)}
@@ -38,6 +41,7 @@ return (
       />
       <AztecCheck
         id={52010}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Back top of the 5-Door Temple"
         region="Aztec Main Area"
         canGetLogic={canEnterBack.in}
@@ -45,6 +49,7 @@ return (
       />
       <AztecCheck
         id={52011}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Platform near Snide's"
         region="Aztec Main Area"
         canGetLogic={canEnterBack.in}
@@ -52,6 +57,7 @@ return (
       />
       <AztecCheck
         id={52014}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Behind Diddy's gongs"
         region="Aztec Main Area"
         canGetLogic={canEnterBack.in}

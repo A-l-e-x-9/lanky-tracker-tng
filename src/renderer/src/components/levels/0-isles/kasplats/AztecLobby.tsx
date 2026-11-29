@@ -9,6 +9,7 @@ return (
   <KasplatPool>
     <IslesCheck
       id={50012}
+      checkType="Kasplat"
       name="Shuffled Kasplat: Aztec Lobby backroom"
       region="Japes-Forest Lobbies"
       canGetLogic={canReachChunkyWrinklyDoor.in}

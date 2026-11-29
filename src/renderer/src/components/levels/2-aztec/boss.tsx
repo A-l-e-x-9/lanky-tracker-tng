@@ -28,6 +28,7 @@ const BossCheck: React.FC = () => {
     <BossPool>
       <AztecCheck
         id={2105}
+        checkType="Boss"
         name="Aztec Boss"
         region="Bosses"
         canGetLogic={aztecFront.in && anyKong && (currentCBCountIn >= troffAndScoff)}

@@ -10,6 +10,7 @@ const BeetleRace: React.FC = () => {
     <ToughGoldenBanana>
       <AztecCheck
         id={2032}
+        checkType="Minecart/Race"
         name="Tiny's Beetle Race"
         region="Aztec Main Area"
         canGetLogic={beetleGb.in}

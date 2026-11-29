@@ -13,6 +13,7 @@ const BeforeOasisEnemies: React.FC = () => {
     <DropPool>
       <AztecCheck
         id={2300}
+        checkType="Enemy"
         name="Vase Room Enemy 0"
         region="Aztec Caves"
         canGetLogic={inStage.in && pineapple && zinger.in}
@@ -20,6 +21,7 @@ const BeforeOasisEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2301}
+        checkType="Enemy"
         name="Vase Room Enemy 1"
         region="Aztec Caves"
         canGetLogic={inStage.in && pineapple && zinger.in}
@@ -27,6 +29,7 @@ const BeforeOasisEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2302}
+        checkType="Enemy"
         name="Vase Room Enemy 2"
         region="Aztec Caves"
         canGetLogic={inStage.in && pineapple && zinger.in}
@@ -34,6 +37,7 @@ const BeforeOasisEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2303}
+        checkType="Enemy"
         name="Starting Tunnel Area Enemy 0"
         region="Aztec Caves"
         canGetLogic={inStage.in && anyKong}
@@ -41,6 +45,7 @@ const BeforeOasisEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2304}
+        checkType="Enemy"
         name="Starting Tunnel Area Enemy 1"
         region="Aztec Caves"
         canGetLogic={inStage.in && anyKong}
@@ -48,6 +53,7 @@ const BeforeOasisEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2305}
+        checkType="Enemy"
         name="Starting Tunnel Area Enemy 2"
         region="Aztec Caves"
         canGetLogic={inStage.in && zinger.in}
@@ -55,6 +61,7 @@ const BeforeOasisEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2306}
+        checkType="Enemy"
         name="Starting Tunnel Area Enemy 3"
         region="Aztec Caves"
         canGetLogic={inStage.in && zinger.in}

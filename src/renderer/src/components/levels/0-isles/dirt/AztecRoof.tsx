@@ -1,5 +1,4 @@
 import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
-import VanillaDirt from '@renderer/components/pools/VanillaDirt'
 import { useAztecDirt } from '@renderer/hooks/isles'
 import IslesCheck from '../check'
 
@@ -12,15 +11,14 @@ const AztecRoof: React.FC = () => {
 
   return (
     <RainbowCoinPool>
-      <VanillaDirt>
         <IslesCheck
           id={74}
+          checkType="Rainbow Coin"
           name="Aztec Lobby Roof Dirt"
           region="DK Island"
           canGetLogic={dirt.in}
           canGetBreak={dirt.out}
         />
-      </VanillaDirt>
     </RainbowCoinPool>
   )
 }

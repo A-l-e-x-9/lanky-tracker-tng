@@ -10,6 +10,7 @@ const UnderCaves: React.FC = () => {
       <VanillaDirt>
         <IslesCheck
           id={73}
+          checkType="Rainbow Coin"
           name="Dirt Under Caves Lobby"
           region="DK Island"
           canGetLogic={dirt.in}

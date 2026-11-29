@@ -10,6 +10,7 @@ const DKVanillaKasplat = useDiddyGoldGb()
     <KasplatPool>
       <GalleonCheck
         id={54000}
+        checkType="Kasplat"
         name="Shuffled Kasplat: DK's Vanilla Location (on Diddy's gold pile)"
         region="Treasure Room"
         canGetLogic={DKVanillaKasplat.in}
@@ -17,6 +18,7 @@ const DKVanillaKasplat = useDiddyGoldGb()
       />
       <GalleonCheck
         id={54010}
+        checkType="Kasplat"
         name="Shuffled Kasplat: On Lanky's gold tower"
         region="Treasure Room"
         canGetLogic={canDoLankyGoldTower.in}

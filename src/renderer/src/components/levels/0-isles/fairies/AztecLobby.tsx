@@ -11,6 +11,7 @@ return (
     <FairyPool>
       <IslesCheck
         id={40011}
+        checkType="Fairy"
         name="Shuffled Fairy: Inside Chunky's room in Aztec Lobby"
         region="Japes-Forest Lobbies"
         canGetLogic={canReachAztecLobbyChunky.in && hasCam}

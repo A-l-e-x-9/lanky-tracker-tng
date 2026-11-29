@@ -6,6 +6,7 @@ import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 export type LevelCheckProps = {
   id: number
+  checkType: selectableCheckTypes
   name: string
   region?: SelectableRegionValues
   canGetLogic?: boolean
@@ -18,7 +19,7 @@ type ItemCheckProps = LevelCheckProps & {
 }
 
 const ItemCheck: React.FC<ItemCheckProps> = (props) => {
-  const { id, name, region, done, canGetLogic } = props
+  const { id, checkType, name, region, done, canGetLogic } = props
   let { canGetBreak } = props
   const [setCheck, foolish, hoard] = useDonkStore(
     useShallow((state) => [state.setCheck, state.foolish, state.hoard])
@@ -41,6 +42,7 @@ const ItemCheck: React.FC<ItemCheckProps> = (props) => {
   const rareCoin = useDonkStore(useShallow((state) => state.settings.poolRarewareCoin))
   const coCoinsInRotation = ninCoin || rareCoin
   const keysInRotation = useDonkStore(useShallow((state) => state.settings.poolKeys))
+
   if (canGetBreak === undefined) {
     canGetBreak = canGetLogic
   }
@@ -56,64 +58,91 @@ const ItemCheck: React.FC<ItemCheckProps> = (props) => {
     rowNames.push('checked')
   }
   if (isFoolish
-  || (isCoCoinCheck && (props.id === 105 || props.id === 3005) && !coCoinsInRotation)
-  || (isMedalCheck && props.region === 'Banana Medals' && !medalsInRotation)
-  || ((isBossCheck || isKRoolsChallenge || (isKeyCheck && !keysInRotation)) && props.region === 'Bosses')
+  || (isCoCoinCheck && props.checkType === 'Company Coin' && !coCoinsInRotation)
+  || (isMedalCheck && props.checkType === 'Medal' && !medalsInRotation)
+  || ((isBossCheck || isKRoolsChallenge || (isKeyCheck && !keysInRotation)) && props.checkType === 'Boss')
   || (isKillTheWabbit && props.id === 6042)
-  || ((isBonusSeed || isKRoolsChallenge) && (props.id === 10
-    || props.id === 12
-    || props.id === 23
-    || props.id === 32
-    || props.id === 43
-    || props.id === 1021
-    || props.id === 1022
-    || props.id === 1031
-    || props.id === 1042
-    || props.id === 2002
-    || props.id === 2021
-    || props.id === 2022
-    || props.id === 2042
-    || props.id === 2043
-    || props.id === 3010
-    || props.id === 3012
-    || props.id === 3020
-    || props.id === 3033
-    || props.id === 3042
-    || props.id === 4004
-    || props.id === 4011
-    || props.id === 4013
-    || props.id === 4021
-    || props.id === 4031
-    || props.id === 4032
-    || props.id === 4043
-    || props.id === 5001
-    || props.id === 5004
-    || props.id === 5010
-    || props.id === 5011
-    || props.id === 5021
-    || props.id === 5030
-    || props.id === 6001
-    || props.id === 6010
-    || props.id === 6030
-    || props.id === 6043
-    || props.id === 7010
-    || props.id === 7011
-    || props.id === 7020
-    || props.id === 7023
-    || props.id === 7033
-    || props.id === 7040
-    || props.id === 7043))
+  || (isBonusSeed || isKRoolsChallenge) && props.checkType === 'Bonus Barrel'
   || (isDKArcadeSeed && props.id === 3005)
   || (isToyMonsterSeed && props.id === 3040)) {
     rowNames.push('foolish')
   } else if (isHoard) {
     rowNames.push('woth')
+  } else switch (props.checkType) {
+    case 'Golden Banana':
+      rowNames.push('gb-check')
+      break
+    case 'Bonus Barrel':
+      rowNames.push('bonus-check')
+      break
+    case 'Minecart/Race':
+      rowNames.push('minecart-race-check')
+      break
+    case 'Gauntlet/Miniboss':
+      rowNames.push('gauntlet-miniboss-check')
+      break
+    case 'Kong':
+      rowNames.push('kong-check')
+      break
+    case 'Shop':
+      rowNames.push('shop-check')
+      break
+    case 'Kasplat':
+      rowNames.push('kasplat-check')
+      break
+    case 'Medal':
+      rowNames.push('medal-check')
+      break
+    case 'Half-Medal':
+      rowNames.push('half-medal-check')
+      break
+    case 'Fairy':
+      rowNames.push('fairy-check')
+      break
+    case 'Rainbow Coin':
+      rowNames.push('rainbow-coin-check')
+      break
+    case 'Crown':
+      rowNames.push('crown-check')
+      break
+    case 'Wrinkly Door':
+      rowNames.push('wrinkly-door-check')
+      break
+    case 'Boss':
+      rowNames.push('boss-check')
+      break
+    case 'Melon Crate':
+      rowNames.push('melon-crate-check')
+      break
+    case 'Pearl':
+      rowNames.push('pearl-check')
+      break
+    case 'The Bean™':
+      rowNames.push('THE-BEAN')
+      break
+    case 'Company Coin':
+      rowNames.push('co-coin-check')
+      break
+    case 'Boulder':
+      rowNames.push('boulder-check')
+      break
+    case 'Enemy':
+      rowNames.push('enemy-check')
+      break
+    case 'Fungi Forest Time':
+      rowNames.push('time-check')
+      break
+    case 'Other Breakable':
+      rowNames.push('breakable-check')
+      break
+    case 'Balloon':
+      rowNames.push('balloon-check')
+      break
+    default: //Push nothing.
   }
-  const classNames = rowNames.join(' ')
   
-  const [hideRedChecks, hideYellowChecks] = useDonkStore(
-    useShallow((state) => [state.ui.hideRed, state.ui.hideYellow])
-  )
+  const classNames = rowNames.join(' ')
+  const [hideRedChecks, hideYellowChecks] = useDonkStore(useShallow((state) => [state.ui.hideRed, state.ui.hideYellow]))
 
 if (hideRedChecks && logicState==='not-available' || hideYellowChecks && logicState==='logic-break') {
   return false

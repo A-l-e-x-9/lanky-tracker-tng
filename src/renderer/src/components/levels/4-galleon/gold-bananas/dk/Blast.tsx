@@ -8,6 +8,7 @@ const FreeSeal: React.FC = () => {
   <GBPool>
     <GalleonCheck
       id={4002}
+      checkType="Golden Banana"
       name="Freeing the Seal"
       region="Shipyard Outskirts"
       canGetLogic={blastGb.in}

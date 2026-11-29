@@ -10,6 +10,7 @@ return (
     <VanillaDirt>
       <ForestCheck
         id={5070}
+        checkType="Rainbow Coin"
         name="Dirt in front of The Bean's patch"
         region="Forest Area 2"
         canGetLogic={canDo.in}

@@ -10,6 +10,7 @@ return (
 <Miniboss>
   <ForestCheck
     id={5031}
+    checkType="Gauntlet/Miniboss"
     name="Tree Stump Gauntlet"
     region="Forest Area 4"
     canGetLogic={canDo.in}

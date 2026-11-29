@@ -16,6 +16,7 @@ const falconPunch = usePunch()
     <BreakablePool>
       <ForestCheck
         id={56700}
+        checkType="Other Breakable"
         name="? Box in Thornvine Barn containing the switch needed to activate DK's Bonus Barrel"
         region="Forest Area 1"
         canGetLogic={canGetToThornvine.in}
@@ -23,6 +24,7 @@ const falconPunch = usePunch()
       />
       <ForestCheck
         id={56701}
+        checkType="Other Breakable"
         name="? Box in Front Mill containing switch to the lever room"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && (isDay.in || hasDKPortal) && hasAnySlam}
@@ -30,6 +32,7 @@ const falconPunch = usePunch()
       />
       <ForestCheck
         id={56702}
+        checkType="Other Breakable"
         name="? Crate in Back Mill containing the Triangle Pad"
         region="Forest Area 1"
         canGetLogic={canGetToBackMill.in && falconPunch}
@@ -37,6 +40,7 @@ const falconPunch = usePunch()
       />
       <ForestCheck
         id={56703}
+        checkType="Other Breakable"
         name="? Crate in Back Mill blocking Tiny's secret night entrance"
         region="Forest Area 1"
         canGetLogic={canGetToBackMill.in && falconPunch}

@@ -10,6 +10,7 @@ const TinyTrash: React.FC = () => {
   <Miniboss>
     <CastleCheck
       id={7031}
+      checkType="Gauntlet/Miniboss"
       name="Tiny's Trash Can"
       region="Creepy Castle Main"
       canGetLogic={trashGb.in}

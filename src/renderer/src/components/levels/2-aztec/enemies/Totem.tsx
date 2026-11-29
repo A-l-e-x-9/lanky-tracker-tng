@@ -12,6 +12,7 @@ const TotemEnemies: React.FC = () => {
     <DropPool>
       <AztecCheck
         id={2313}
+        checkType="Enemy"
         name="Enemy Near the Llama Temple"
         region="Aztec Main Area"
         canGetLogic={inStage.in && anyKong}
@@ -19,6 +20,7 @@ const TotemEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2314}
+        checkType="Enemy"
         name="Enemy Near the Gong Tower"
         region="Aztec Main Area"
         canGetLogic={inStage.in && anyKong}
@@ -26,6 +28,7 @@ const TotemEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2315}
+        checkType="Enemy"
         name="Enemy in Front of Snide's"
         region="Aztec Main Area"
         canGetLogic={inStage.in && anyKong}
@@ -33,6 +36,7 @@ const TotemEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2316}
+        checkType="Enemy"
         name="Enemy Near the Quicksand Tunnel"
         region="Aztec Main Area"
         canGetLogic={inStage.in && anyKong}
@@ -40,6 +44,7 @@ const TotemEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2317}
+        checkType="Enemy"
         name="Enemy Near the 5DT"
         region="Aztec Main Area"
         canGetLogic={inStage.in && zinger.in}
@@ -47,6 +52,7 @@ const TotemEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2318}
+        checkType="Enemy"
         name="Enemy Near Funky's"
         region="Aztec Main Area"
         canGetLogic={inStage.in && anyKong}

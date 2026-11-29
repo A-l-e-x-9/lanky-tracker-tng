@@ -8,6 +8,7 @@ return (
 <GBPool>
   <CastleCheck
     id={7010}
+    checkType="Bonus Barrel"
     name="Diddy's Barrel Above Lanky's Wind Tunnel"
     region="Creepy Castle Main"
     canGetLogic={canDo.in}

@@ -11,6 +11,7 @@ const canReachHypeChest = useTinyClams()
     <FairyPool>
       <GalleonCheck
         id={44016}
+        checkType="Fairy"
         name="Shuffled Fairy: In the Hype Chest"
         region="Treasure Room"
         canGetLogic={canReachHypeChest.in && hasCam}

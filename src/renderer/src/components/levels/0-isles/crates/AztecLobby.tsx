@@ -10,6 +10,7 @@ const canGetInAztecBack = useAztecLobbyChunky()
     <CratePool>
       <IslesCheck
         id={20046}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In front of DK's Wrinkly Door in Aztec Lobby"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInAztecLobby.in}
@@ -17,6 +18,7 @@ const canGetInAztecBack = useAztecLobbyChunky()
       />
       <IslesCheck
         id={20047}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Right side of the Aztec Lobby back room"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInAztecBack.in}
@@ -24,6 +26,7 @@ const canGetInAztecBack = useAztecLobbyChunky()
       />
       <IslesCheck
         id={20048}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Left side of the Aztec Lobby back room"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInAztecBack.in}

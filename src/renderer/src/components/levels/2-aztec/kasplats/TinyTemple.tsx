@@ -12,6 +12,7 @@ return (
     <KasplatPool>
       <AztecCheck
         id={52013}
+        checkType="Kasplat"
         name="Shuffled Kasplat: At Tiny's Prison"
         region="Tiny Temple"
         canGetLogic={canGoInTinyTemple.in && canGetPastTTIce.in && hasDiving.in}
@@ -19,6 +20,7 @@ return (
       />
       <AztecCheck
         id={52016}
+        checkType="Kasplat"
         name="Shuffled Kasplat: At Tiny's barrel in the Tiny Temple"
         region="Tiny Temple"
         canGetLogic={canGoInTinyTemple.in}

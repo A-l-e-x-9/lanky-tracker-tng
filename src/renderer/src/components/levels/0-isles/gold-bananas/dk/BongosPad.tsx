@@ -8,6 +8,7 @@ const BongosPad: React.FC = () => {
   <GBPool>
     <IslesCheck
       id={3}
+      checkType="Golden Banana"
       name="DK's Bongo Pad"
       region="Japes-Forest Lobbies"
       canGetLogic={pad.in}

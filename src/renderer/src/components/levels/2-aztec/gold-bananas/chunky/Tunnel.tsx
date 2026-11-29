@@ -8,6 +8,7 @@ const TunnelBarrel: React.FC = () => {
   <GBPool>
     <AztecCheck
       id={2042}
+      checkType="Bonus Barrel"
       name="Hunky Chunky Caged Bonus Barrel"
       region="Aztec Caves"
       canGetLogic={hunkyGb.in}

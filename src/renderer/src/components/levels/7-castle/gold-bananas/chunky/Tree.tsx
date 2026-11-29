@@ -8,6 +8,7 @@ const ChunkyTree: React.FC = () => {
   <GBPool>
     <CastleCheck
       id={7040}
+      checkType="Bonus Barrel"
       name="Chunky's Tree Sniping Barrel"
       region="Creepy Castle Main"
       canGetLogic={treeGb.in}

@@ -8,6 +8,7 @@ const TrombonePad: React.FC = () => {
   <GBPool>
     <IslesCheck
       id={22}
+      checkType="Golden Banana"
       name="Trombone Pad in Japes Lobby"
       region="Japes-Forest Lobbies"
       canGetLogic={music.in}

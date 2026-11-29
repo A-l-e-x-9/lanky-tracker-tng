@@ -14,6 +14,7 @@ const BeanstalkEnemies: React.FC = () => {
     <DropPool>
       <ForestCheck
         id={5317}
+        checkType="Enemy"
         name="Enemy 0 at Beanstalk"
         region="Forest Area 2"
         canGetLogic={beanstalk.in && ((isDay.in && klump) || isNight.in)}
@@ -21,6 +22,7 @@ const BeanstalkEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5318}
+        checkType="Enemy"
         name="Enemy 1 at Beanstalk"
         region="Forest Area 2"
         canGetLogic={beanstalk.in && ((isDay.in && klump) || isNight.in)}
@@ -28,6 +30,7 @@ const BeanstalkEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5319}
+        checkType="Enemy"
         name="Giant Tomato 0"
         region="Forest Area 2"
         canGetLogic={beanstalk.in && hasHunky}
@@ -35,6 +38,7 @@ const BeanstalkEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5320}
+        checkType="Enemy"
         name="Giant Tomato 1"
         region="Forest Area 2"
         canGetLogic={beanstalk.in && hasHunky}
@@ -42,6 +46,7 @@ const BeanstalkEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5321}
+        checkType="Enemy"
         name="Giant Tomato 2"
         region="Forest Area 2"
         canGetLogic={beanstalk.in && hasHunky}
@@ -49,6 +54,7 @@ const BeanstalkEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5322}
+        checkType="Enemy"
         name="Giant Tomato 3"
         region="Forest Area 2"
         canGetLogic={beanstalk.in && hasHunky}

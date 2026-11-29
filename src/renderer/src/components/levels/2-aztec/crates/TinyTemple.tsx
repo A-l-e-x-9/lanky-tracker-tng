@@ -14,6 +14,7 @@ const hasDiving = useDive()
     <CratePool>
       <AztecCheck
         id={22000}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Lanky's vulture room"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in && iceMelted.in && hasDiving.in}
@@ -21,6 +22,7 @@ const hasDiving = useDive()
       />
       <AztecCheck
         id={22003}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Back left of Tiny Temple's main room"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in}
@@ -28,6 +30,7 @@ const hasDiving = useDive()
       />
       <AztecCheck
         id={22004}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: TT starting room, low"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in}
@@ -35,6 +38,7 @@ const hasDiving = useDive()
       />
       <AztecCheck
         id={22005}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: TT starting room, high"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in && hasDiddy && hasSlam}
@@ -42,6 +46,7 @@ const hasDiving = useDive()
       />
       <AztecCheck
         id={22006}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Tiny's prison room"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in && iceMelted.in && hasDiving.in}
@@ -49,6 +54,7 @@ const hasDiving = useDive()
       />
       <AztecCheck
         id={22007}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Next to Tiny's cage"
         region="Tiny Temple"
         canGetLogic={canReachTinyTemple.in && iceMelted.in && hasDiving.in}
