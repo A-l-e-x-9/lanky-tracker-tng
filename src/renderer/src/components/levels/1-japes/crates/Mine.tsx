@@ -11,6 +11,7 @@ const canReachChunkyCave = useJapesUnderground()
     <CratePool>
       <JapesCheck
         id={21043}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Chunky's underground, behind exit cannon"
         region="Japes Caves and Mines"
         canGetLogic={canReachChunkyCave.in}
@@ -18,6 +19,7 @@ const canReachChunkyCave = useJapesUnderground()
       />
       <JapesCheck
         id={21044}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Chunky's underground, at vines"
         region="Japes Caves and Mines"
         canGetLogic={canReachChunkyCave.in}
@@ -25,6 +27,7 @@ const canReachChunkyCave = useJapesUnderground()
       />
       <JapesCheck
         id={21045}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In between the pegs in Lanky's painting room"
         region="Japes Caves and Mines"
         canGetLogic={canReachPaintingRoom.in}
@@ -32,6 +35,7 @@ const canReachChunkyCave = useJapesUnderground()
       />
       <JapesCheck
         id={21046}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Near entrance to Diddy's mountain"
         region="Japes Caves and Mines"
         canGetLogic={canReachMtn.in}
@@ -39,6 +43,7 @@ const canReachChunkyCave = useJapesUnderground()
       />
       <JapesCheck
         id={21047}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: On platform opposide Diddy's mountain switch"
         region="Japes Caves and Mines"
         canGetLogic={canReachMtn.in}
@@ -46,6 +51,7 @@ const canReachChunkyCave = useJapesUnderground()
       />
       <JapesCheck
         id={21048}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: On the barrel with Diddy's mountain switch"
         region="Japes Caves and Mines"
         canGetLogic={canReachMtn.in}
@@ -53,6 +59,7 @@ const canReachChunkyCave = useJapesUnderground()
       />
       <JapesCheck
         id={21049}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Near the hi-lo machine"
         region="Japes Caves and Mines"
         canGetLogic={canReachMtn.in}
