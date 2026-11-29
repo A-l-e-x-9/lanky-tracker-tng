@@ -9,6 +9,7 @@ const canDo = useJapesLobby()
     <BoulderPool>
         <IslesCheck
           id={9}
+          checkType="Boulder"
           name="Japes Lobby Boulder"
           region="Japes-Forest Lobbies"
           canGetLogic={canDo.in}
