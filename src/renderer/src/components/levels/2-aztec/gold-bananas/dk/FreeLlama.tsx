@@ -8,6 +8,7 @@ const FreeLlama: React.FC = () => {
   <GBPool>
     <AztecCheck
       id={2001}
+      checkType="Golden Banana"
       name="Freeing the Llama"
       region="Aztec Main Area"
       canGetLogic={blastGb.in}

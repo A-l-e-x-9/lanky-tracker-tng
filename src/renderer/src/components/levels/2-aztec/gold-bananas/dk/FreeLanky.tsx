@@ -8,6 +8,7 @@ const FreeLanky: React.FC = () => {
   <GBPool>
     <AztecCheck
       id={2004}
+      checkType="Golden Banana"
       name="Freeing Lanky Kong"
       region="Llama Temple"
       canGetLogic={freeGb.in}

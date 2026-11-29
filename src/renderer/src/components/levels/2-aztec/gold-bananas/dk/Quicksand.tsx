@@ -11,6 +11,7 @@ const QuicksandTunnel: React.FC = () => {
   <GBPool>
     <AztecCheck
       id={2002}
+      checkType="Bonus Barrel"
       name="DK's Quicksand Tunnel Bonus Barrel"
       region="Aztec Caves"
       canGetLogic={tunnelGb.in || DKPortal}
