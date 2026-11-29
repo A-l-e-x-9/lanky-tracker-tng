@@ -11,6 +11,7 @@ const canReachDiddyCave = useJapesSideArea()
     <BalloonPool>
       <JapesCheck
         id={16900}
+        checkType="Balloon"
         name="DK's balloon over Chunky's cave entrance"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in && hasAGun}
@@ -18,6 +19,7 @@ const canReachDiddyCave = useJapesSideArea()
       />
       <JapesCheck
         id={16901}
+        checkType="Balloon"
         name="Diddy's balloon in his early cave"
         region="Japes Lowlands"
         canGetLogic={canReachDiddyCave.in}

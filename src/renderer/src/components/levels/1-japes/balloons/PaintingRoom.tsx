@@ -10,6 +10,7 @@ return (
   <BalloonPool>
     <JapesCheck
       id={16913}
+      checkType="Balloon"
       name="Lanky balloon above the exit to his painting room"
       region="Japes Caves and Mines"
       canGetLogic={canDo.in && hasAGun}

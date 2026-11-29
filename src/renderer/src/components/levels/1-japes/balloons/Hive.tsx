@@ -10,6 +10,7 @@ const hasAGun = useAnyGun()
     <BalloonPool>
       <JapesCheck
         id={16914}
+        checkType="Balloon"
         name="Tiny balloon in the Hive's first room"
         region="Hive Area"
         canGetLogic={canGetInHive.in && hasAGun}

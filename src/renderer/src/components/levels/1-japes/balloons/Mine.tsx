@@ -11,6 +11,7 @@ const hasASlam = useSlamJapes()
     <BalloonPool>
       <JapesCheck
         id={16912}
+        checkType="Balloon"
         name="Diddy's balloon at the conveyor belts"
         region="Japes Caves and Mines"
         canGetLogic={canReachMtn.in && hasPeanuts && hasASlam}
