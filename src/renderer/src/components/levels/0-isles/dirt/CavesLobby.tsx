@@ -17,6 +17,7 @@ const hasBoulderTech = useBoulderTech()
     <RainbowCoinPool>
       <IslesCheck
         id={30056}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Somehow not frying in the Caves Lobby lava room"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCavesKasplat.in && hasStrongKong && hasShockwave}
@@ -24,6 +25,7 @@ const hasBoulderTech = useBoulderTech()
       />
       <IslesCheck
         id={30057}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: To the right of the Caves DK Portal"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCavesLobby.in && hasShockwave}
@@ -31,6 +33,7 @@ const hasBoulderTech = useBoulderTech()
       />
       <IslesCheck
         id={30058}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Diddy's ledge in Caves Lobby"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCavesLobby.in && hasJetbarrel && hasShockwave}
@@ -38,6 +41,7 @@ const hasBoulderTech = useBoulderTech()
       />
       <IslesCheck
         id={30059}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Caves Lobby boulder room"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCavesKasplat.in && hasShockwave}

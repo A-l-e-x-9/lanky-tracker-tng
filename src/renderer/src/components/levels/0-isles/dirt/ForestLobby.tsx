@@ -11,6 +11,7 @@ return (
     <RainbowCoinPool>
       <IslesCheck
         id={30001}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Check of Legends 2"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInForestLobby.in && hasShockwave}
@@ -18,6 +19,7 @@ return (
       />
       <IslesCheck
         id={30055}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: On the Tag Barrel crate in Forest Lobby"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInForestLobby.in && hasShockwave}

@@ -12,6 +12,7 @@ return (
     <RainbowCoinPool>
       <IslesCheck
         id={30052}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: To the right of the Galleon DK Portal"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInGalleonLobby.in && hasShockwave}
@@ -19,6 +20,7 @@ return (
       />
       <IslesCheck
         id={30053}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: To the left of the Galleon DK Portal"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInGalleonLobby.in && hasShockwave}
@@ -26,6 +28,7 @@ return (
       />
       <IslesCheck
         id={30054}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Galleon Lobby Mini Monkey room"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInGalleonTiny.in && hasShockwave}

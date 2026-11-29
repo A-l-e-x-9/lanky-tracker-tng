@@ -13,6 +13,7 @@ const canGetInHelmDK = useHelmKasplat()
     <RainbowCoinPool>
       <IslesCheck
         id={30063}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Next to the Helm Lobby Tag Barrel"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInHelmLobby.in && hasShockwave}
@@ -20,6 +21,7 @@ const canGetInHelmDK = useHelmKasplat()
       />
       <IslesCheck
         id={30064}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Under Chunky's Bonus Barrel in Helm Lobby"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInHelmChunky.in && hasShockwave}
@@ -27,6 +29,7 @@ const canGetInHelmDK = useHelmKasplat()
       />
       <IslesCheck
         id={30065}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: On the island with DK's Kasplat in Helm Lobby"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInHelmDK.in && hasShockwave}

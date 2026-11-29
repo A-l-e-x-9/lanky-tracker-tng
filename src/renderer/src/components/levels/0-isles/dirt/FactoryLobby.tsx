@@ -12,6 +12,7 @@ return (
     <RainbowCoinPool>
       <IslesCheck
         id={30049}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near the Grab lever in Factory Lobby"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInFactoryLobby.in && hasShockwave}
@@ -19,6 +20,7 @@ return (
       />
       <IslesCheck
         id={30050}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: On a Factory Lobby high platform"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInFactoryUpper.in && hasShockwave}
@@ -26,6 +28,7 @@ return (
       />
       <IslesCheck
         id={30051}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Over the Factory DK Portal"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInFactoryUpper.in && hasShockwave}
