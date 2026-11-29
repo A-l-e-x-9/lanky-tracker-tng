@@ -15,6 +15,7 @@ const Shuffled: React.FC = () => {
     <FairyPool>
       <FactoryCheck
         id={43003}
+        checkType="Fairy"
         name="Shuffled Fairy: Down the pole to the Prod Room"
         region="Prod Room"
         canGetLogic={isBreathing.in && hasClimbing}
@@ -22,6 +23,7 @@ const Shuffled: React.FC = () => {
       />
       <FactoryCheck
         id={43004}
+        checkType="Fairy"
         name="Shuffled Fairy: Bottom of Prod Room"
         region="Prod Room"
         canGetLogic={isBreathing.in}
@@ -29,6 +31,7 @@ const Shuffled: React.FC = () => {
       />
       <FactoryCheck
         id={43005}
+        checkType="Fairy"
         name="Shuffled Fairy: Middle of Prod Room"
         region="Prod Room"
         canGetLogic={prodRoomOn.in && hasClimbing && hasCam}
@@ -36,6 +39,7 @@ const Shuffled: React.FC = () => {
       />
       <FactoryCheck
         id={43006}
+        checkType="Fairy"
         name="Shuffled Fairy: Top of Prod Room"
         region="Prod Room"
         canGetLogic={prodRoomTop.in && hasCam}
@@ -43,6 +47,7 @@ const Shuffled: React.FC = () => {
       />
       <FactoryCheck
         id={43019}
+        checkType="Fairy"
         name="Shuffled Fairy: In the Crusher"
         region="Prod Room"
         canGetLogic={crusher.in && hasCam}

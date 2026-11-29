@@ -10,6 +10,7 @@ const Shuffled: React.FC = () => {
     <FairyPool>
       <FactoryCheck
         id={43002}
+        checkType="Fairy"
         name="Shuffled Fairy: At the vanilla entrance"
         region="Factory Start Area"
         canGetLogic={isBreathing.in && canReachStart.in}
