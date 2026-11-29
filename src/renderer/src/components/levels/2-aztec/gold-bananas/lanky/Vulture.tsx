@@ -9,7 +9,7 @@ const VultureShoot: React.FC = () => {
     <AztecCheck
       id={2020}
       checkType="Golden Banana"
-      name="Lanky's Vulture Shooting"
+      name="Lanky's Necky Shooting"
       region="Tiny Temple"
       canGetLogic={vultureGb.in}
       canGetBreak={vultureGb.out}

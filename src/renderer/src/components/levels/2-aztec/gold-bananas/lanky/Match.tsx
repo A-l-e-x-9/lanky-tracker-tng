@@ -8,6 +8,7 @@ const MatchGame: React.FC = () => {
   <GBPool>
     <AztecCheck
       id={2023}
+      checkType="Golden Banana"
       name="Match Game '64"
       region="Llama Temple"
       canGetLogic={matchGb.in}

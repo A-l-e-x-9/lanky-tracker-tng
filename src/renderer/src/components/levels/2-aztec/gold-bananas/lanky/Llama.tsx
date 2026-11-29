@@ -8,6 +8,7 @@ const LlamaBarrel: React.FC = () => {
   <GBPool>
     <AztecCheck
       id={2022}
+      checkType="Bonus Barrel"
       name="Lanky's Llama Temple Barrel"
       region="Llama Temple"
       canGetLogic={snakeGb.in}
