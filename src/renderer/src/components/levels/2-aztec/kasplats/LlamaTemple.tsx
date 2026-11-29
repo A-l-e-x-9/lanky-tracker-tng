@@ -12,6 +12,7 @@ return (
     <KasplatPool>
       <AztecCheck
         id={52002}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Lanky's Vanilla Location (the lava pedestal GB)"
         region="Llama Temple"
         canGetLogic={lankyVanillaKasplat.in}
@@ -19,6 +20,7 @@ return (
       />
       <AztecCheck
         id={52012}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Behind the Llama"
         region="Llama Temple"
         canGetLogic={canGoInLlamaTemple.in}
@@ -26,6 +28,7 @@ return (
       />
       <AztecCheck
         id={52015}
+        checkType="Kasplat"
         name="Shuffled Kasplat: A contestant on Match Game '64"
         region="Llama Temple"
         canGetLogic={canGoInLlamaTemple.in && hasGrapes}
