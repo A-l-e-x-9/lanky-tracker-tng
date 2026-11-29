@@ -6,8 +6,10 @@ const CoconutCage: React.FC = () => {
   const cage = useCheckDkCoconutCage()
   return (
   <GBPool>
-    <IslesCheck id={2} name="DK's Coconut Cage" region="K. Rool's Island" canGetLogic={cage} />
-    </GBPool>
+    <IslesCheck id={2}
+        checkType="Golden Banana"
+        name="DK's Coconut Cage" region="K. Rool's Island" canGetLogic={cage} />
+  </GBPool>
   )
 }
 

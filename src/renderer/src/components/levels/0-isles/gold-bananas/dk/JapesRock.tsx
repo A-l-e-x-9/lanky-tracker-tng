@@ -8,6 +8,7 @@ export const JapesRock: React.FC = () => {
   <GBPool>
     <IslesCheck
       id={1}
+      checkType="Golden Banana"
       name="The First Banana (Japes lobby entrance)"
       region="DK Island"
       canGetLogic={japesRock}

@@ -8,6 +8,7 @@ const CavesLava: React.FC = () => {
   <GBPool>
     <IslesCheck
       id={4}
+      checkType="Golden Banana"
       name="DK's Caves Lobby Lava Room"
       region="Caves-Helm Lobbies"
       canGetLogic={cave.in}
