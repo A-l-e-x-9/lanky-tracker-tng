@@ -12,6 +12,7 @@ const CastleLobbyEnemies: React.FC = () => {
     <DropPool>
       <IslesCheck
         id={315}
+        checkType="Enemy"
         name="Castle Lobby Left Enemy"
         region="Caves-Helm Lobbies"
         canGetLogic={anyKong && playCastle.in && kosha}
@@ -19,6 +20,7 @@ const CastleLobbyEnemies: React.FC = () => {
       />
       <IslesCheck
         id={316}
+        checkType="Enemy"
         name="Castle Lobby Near Right Enemy"
         region="Caves-Helm Lobbies"
         canGetLogic={anyKong && playCastle.in && kosha}
@@ -26,6 +28,7 @@ const CastleLobbyEnemies: React.FC = () => {
       />
       <IslesCheck
         id={317}
+        checkType="Enemy"
         name="Castle Lobby Far Right Enemy"
         region="Caves-Helm Lobbies"
         canGetLogic={anyKong && playCastle.in && kosha}

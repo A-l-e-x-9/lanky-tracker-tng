@@ -12,6 +12,7 @@ const NearAztecEnemies: React.FC = () => {
     <DropPool>
       <IslesCheck
         id={307}
+        checkType="Enemy"
         name="Enemy Near Aztec Lobby"
         region="DK Island"
         canGetLogic={anyKong && canReachAztecLobby.in && zinger.in}

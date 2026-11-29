@@ -7,6 +7,7 @@ return (
   <DropPool>
     <IslesCheck
       id={305}
+      checkType="Enemy"
       name="Enemy at Monkeyport Pad"
       region="K. Rool's Island"
       canGetLogic={useAnyKong()}

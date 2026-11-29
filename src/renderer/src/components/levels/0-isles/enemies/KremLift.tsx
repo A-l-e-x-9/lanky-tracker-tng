@@ -12,12 +12,14 @@ const KremLiftEnemies: React.FC = () => {
     <DropPool>
       <IslesCheck
         id={306}
+        checkType="Enemy"
         name="Enemy at Upper Factory Path"
         region="K. Rool's Island"
         canGetLogic={anyKong && kremAscent}
       />
       <IslesCheck
         id={308}
+        checkType="Enemy"
         name="Enemy 0 at Lower Factory Path"
         region="K. Rool's Island"
         canGetLogic={anyKong && kremAscent && zinger.in}
@@ -25,6 +27,7 @@ const KremLiftEnemies: React.FC = () => {
       />
       <IslesCheck
         id={309}
+        checkType="Enemy"
         name="Enemy 1 at Lower Factory Path"
         region="K. Rool's Island"
         canGetLogic={anyKong && kremAscent && zinger.in}

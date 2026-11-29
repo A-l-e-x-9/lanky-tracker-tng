@@ -12,6 +12,7 @@ const FactoryLobbyEnemies: React.FC = () => {
     <DropPool>
       <IslesCheck
         id={314}
+        checkType="Enemy"
         name="Factory Lobby Enemy"
         region="Japes-Forest Lobbies"
         canGetLogic={anyKong && playFactory.in && zinger.in}

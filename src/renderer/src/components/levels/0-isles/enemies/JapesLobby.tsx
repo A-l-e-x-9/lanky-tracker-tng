@@ -10,6 +10,7 @@ const JapesLobbyEnemies: React.FC = () => {
     <DropPool>
       <IslesCheck
         id={310}
+        checkType="Enemy"
         name="Japes Lobby Enemy 0"
         region="Japes-Forest Lobbies"
         canGetLogic={anyKong && playJapes.in}
@@ -17,6 +18,7 @@ const JapesLobbyEnemies: React.FC = () => {
       />
       <IslesCheck
         id={311}
+        checkType="Enemy"
         name="Japes Lobby Enemy 1"
         region="Japes-Forest Lobbies"
         canGetLogic={anyKong && playJapes.in}
