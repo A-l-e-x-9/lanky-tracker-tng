@@ -13,6 +13,7 @@ const hasShockwave = useShockwave()
     <RainbowCoinPool>
       <JapesCheck
         id={31002}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near vanilla level entrance"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -20,6 +21,7 @@ const hasShockwave = useShockwave()
       />
       <JapesCheck
         id={31003}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: On a tree in the starting area"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in && hasClimbing}
@@ -27,6 +29,7 @@ const hasShockwave = useShockwave()
       />
       <JapesCheck
         id={31004}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Next to first tunnel entrance"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -34,6 +37,7 @@ const hasShockwave = useShockwave()
       />
       <JapesCheck
         id={31005}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In the first tunnel"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -41,6 +45,7 @@ const hasShockwave = useShockwave()
       />
       <JapesCheck
         id={31006}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In Diddy's sub-tunnel"
         region="Japes Lowlands"
         canGetLogic={canReachDiddyTunnel.in && hasShockwave}
@@ -48,6 +53,7 @@ const hasShockwave = useShockwave()
       />
       <JapesCheck
         id={31007}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In the first tunnel, main area-side"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -55,6 +61,7 @@ const hasShockwave = useShockwave()
       />
       <JapesCheck
         id={31031}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In front of the river"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -62,6 +69,7 @@ const hasShockwave = useShockwave()
       />
       <JapesCheck
         id={31032}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 1, level start"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -69,6 +77,7 @@ const hasShockwave = useShockwave()
       />
       <JapesCheck
         id={31033}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 1, after the early cave"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -76,6 +85,7 @@ const hasShockwave = useShockwave()
       />
       <JapesCheck
         id={31034}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 2, main area"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -83,6 +93,7 @@ const hasShockwave = useShockwave()
       />
       <JapesCheck
         id={31036}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 3, at the hive tunnel"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}
@@ -90,6 +101,7 @@ const hasShockwave = useShockwave()
       />
       <JapesCheck
         id={31042}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Behind the boulder leading to Chunky's underground"
         region="Japes Lowlands"
         canGetLogic={isBreathing.in}

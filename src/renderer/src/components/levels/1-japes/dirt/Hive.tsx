@@ -13,6 +13,7 @@ const canGetInHivePastRoom1 = useTinyHiveGb()
     <RainbowCoinPool>
       <JapesCheck
         id={31009}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Under Chunky's barrel in the hive zone"
         region="Hive Area"
         canGetLogic={canReachHiveZone.in && hasShockwave}
@@ -20,6 +21,7 @@ const canGetInHivePastRoom1 = useTinyHiveGb()
       />
       <JapesCheck
         id={31010}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near Tiny's stump"
         region="Hive Area"
         canGetLogic={canReachHiveZone.in && hasShockwave}
@@ -27,6 +29,7 @@ const canGetInHivePastRoom1 = useTinyHiveGb()
       />
       <JapesCheck
         id={31011}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near one of Tiny's logs"
         region="Hive Area"
         canGetLogic={canReachHiveZone.in && hasShockwave}
@@ -34,6 +37,7 @@ const canGetInHivePastRoom1 = useTinyHiveGb()
       />
       <JapesCheck
         id={31041}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 5, hive area"
         region="Hive Area"
         canGetLogic={canReachHiveZone.in && hasShockwave}
@@ -41,6 +45,7 @@ const canGetInHivePastRoom1 = useTinyHiveGb()
       />
       <JapesCheck
         id={31051}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In the main room of Tiny's hive"
         region="Hive Area"
         canGetLogic={canGetInHive.in && hasShockwave}
@@ -48,6 +53,7 @@ const canGetInHivePastRoom1 = useTinyHiveGb()
       />
       <JapesCheck
         id={31052}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In the first room of Tiny's hive"
         region="Hive Area"
         canGetLogic={canGetInHive.in && hasShockwave}
@@ -55,6 +61,7 @@ const canGetInHivePastRoom1 = useTinyHiveGb()
       />
       <JapesCheck
         id={31053}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In the final room of Tiny's hive"
         region="Hive Area"
         canGetLogic={canGetInHivePastRoom1.in && hasShockwave}

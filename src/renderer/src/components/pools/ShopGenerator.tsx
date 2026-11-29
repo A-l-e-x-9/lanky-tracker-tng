@@ -66,6 +66,7 @@ const SingleShopCheck: React.FC<ShopGeneratorProps> = (props) => {
   return (
     <ItemCheck
       id={props.baseId}
+      checkType="Shop"
       level={props.level}
       region={props.region}
       name={`${props.baseName} ${kongName}`}
