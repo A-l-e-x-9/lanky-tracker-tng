@@ -10,6 +10,7 @@ return (
     <CratePool>
       <IslesCheck
         id={20052}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: To the right of the Galleon DK Portal"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInGalleonLobby.in}
@@ -17,6 +18,7 @@ return (
       />
       <IslesCheck
         id={20053}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: To the left of the Galleon DK Portal"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInGalleonLobby.in}
@@ -24,6 +26,7 @@ return (
       />
       <IslesCheck
         id={20054}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Galleon Lobby Mini Monkey room"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInGalleonTiny.in}

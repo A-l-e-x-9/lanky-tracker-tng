@@ -12,6 +12,7 @@ return (
     <CratePool>
       <IslesCheck
         id={20049}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Near the Grab lever in Factory Lobby"
         region="Japes-Forest Lobbies"
         canGetLogic={isBreathing && canGetInFactoryLobby.in}
@@ -19,6 +20,7 @@ return (
       />
       <IslesCheck
         id={20050}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: On a Factory Lobby high platform"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInFactoryUpper.in}
@@ -26,6 +28,7 @@ return (
       />
       <IslesCheck
         id={20051}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Over the Factory DK Portal"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInFactoryUpper.in}

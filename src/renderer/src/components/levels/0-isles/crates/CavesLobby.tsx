@@ -16,6 +16,7 @@ const canGetInCavesLobby = usePlayLobby('Crystal Caves')
     <CratePool>
       <IslesCheck
         id={20056}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Somehow not frying in the Caves Lobby lava room"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCavesKasplat.in && hasStrongKong}
@@ -23,6 +24,7 @@ const canGetInCavesLobby = usePlayLobby('Crystal Caves')
       />
       <IslesCheck
         id={20057}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: To the right of the Caves DK Portal"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCavesLobby.in}
@@ -30,6 +32,7 @@ const canGetInCavesLobby = usePlayLobby('Crystal Caves')
       />
       <IslesCheck
         id={20058}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Diddy's ledge in Caves Lobby"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCavesLobby.in && hasJetbarrel}
@@ -37,6 +40,7 @@ const canGetInCavesLobby = usePlayLobby('Crystal Caves')
       />
       <IslesCheck
         id={20059}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Caves Lobby boulder room"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCavesKasplat.in}

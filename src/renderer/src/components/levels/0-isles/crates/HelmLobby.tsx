@@ -13,6 +13,7 @@ const canGetInHelmDK = useHelmKasplat()
     <CratePool>
       <IslesCheck
         id={20063}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Next to the Helm Lobby Tag Barrel"
         region="Caves-Helm Lobbies"
         canGetLogic={isBreathing && canGetInHelmLobby.in}
@@ -20,6 +21,7 @@ const canGetInHelmDK = useHelmKasplat()
       />
       <IslesCheck
         id={20064}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Under Chunky's Bonus Barrel in Helm Lobby"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInHelmChunky.in}
@@ -27,6 +29,7 @@ const canGetInHelmDK = useHelmKasplat()
       />
       <IslesCheck
         id={20065}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: On the island with DK's Kasplat in Helm Lobby"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInHelmDK.in}

@@ -9,6 +9,7 @@ return (
     <CratePool>
       <IslesCheck
         id={20001}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Where the Check of Legends 2 Battle Arena would spawn in vanilla"
         region="Japes-Forest Lobbies"
         canGetLogic={canDoIslesArena2.in}

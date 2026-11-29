@@ -9,6 +9,7 @@ const canGetInJapesLobby = usePlayLobby('Jungle Japes')
     <CratePool>
       <IslesCheck
         id={20044}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: At Japes Lobby Tag Barrel"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInJapesLobby.in}
@@ -16,6 +17,7 @@ const canGetInJapesLobby = usePlayLobby('Jungle Japes')
       />
       <IslesCheck
         id={20045}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: At Japes Lobby DK Portal"
         region="Japes-Forest Lobbies"
         canGetLogic={canGetInJapesLobby.in}

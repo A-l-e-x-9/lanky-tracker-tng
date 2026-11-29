@@ -14,6 +14,7 @@ const hasTiny = useTiny()
     <CratePool>
       <IslesCheck
         id={20005}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Under Lanky's Castle Lobby barrel"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCastleLobby.in && hasBoulderTech && hasBalloon}
@@ -21,6 +22,7 @@ const hasTiny = useTiny()
       />
       <IslesCheck
         id={20060}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Behind Castle Lobby entrance"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCastleLobby.in}
@@ -28,6 +30,7 @@ const hasTiny = useTiny()
       />
       <IslesCheck
         id={20061}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: To the right of the Castle Lobby entrance"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCastleLobby.in}
@@ -35,6 +38,7 @@ const hasTiny = useTiny()
       />
       <IslesCheck
         id={20062}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: To the left of the Castle DK Portal"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCastleLobby.in}
