@@ -9,6 +9,7 @@ const hasRambi = useJapesRambi()
     <BreakablePool>
       <JapesCheck
         id={16700}
+        checkType="Other Breakable"
         name="DK's Rambi Hut"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in && hasRambi.in}
@@ -16,6 +17,7 @@ const hasRambi = useJapesRambi()
       />
       <JapesCheck
         id={16701}
+        checkType="Other Breakable"
         name="Diddy's Rambi Hut"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in && hasRambi.in}
@@ -23,6 +25,7 @@ const hasRambi = useJapesRambi()
       />
       <JapesCheck
         id={16702}
+        checkType="Other Breakable"
         name="Lanky's Rambi Hut"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in && hasRambi.in}
@@ -30,6 +33,7 @@ const hasRambi = useJapesRambi()
       />
       <JapesCheck
         id={16703}
+        checkType="Other Breakable"
         name="Tiny's Rambi Hut"
         region="Stormy Area"
         canGetLogic={canReachStormyZone.in && hasRambi.in}
