@@ -26,7 +26,7 @@ const LevelTable = (): JSX.Element => {
     <h3>Levels, Keys, B. Lockers, and Troff 'n' Scoffs</h3>
       <section className="level-list">
         <section className="level1">
-          <img src={l1} height={24} />
+          <img src={l1} width={32} />
           <LevelSelector storeKey="level1" />
           <SimpleKey keyNum={1} />
           <CountSelector
@@ -47,7 +47,7 @@ const LevelTable = (): JSX.Element => {
           />
         </section>
         <section className="level2">
-          <img src={l2} height={24} />
+          <img src={l2} width={32} />
           <LevelSelector storeKey="level2" />
           <SimpleKey keyNum={2} />
           <CountSelector
@@ -68,7 +68,7 @@ const LevelTable = (): JSX.Element => {
           />
         </section>
         <section className={`level3 ${key3And8Seed}`}>
-          <img src={l3} height={24} />
+          <img src={l3} width={32} />
           <LevelSelector storeKey="level3" />
           <SimpleKey keyNum={3} />
           <CountSelector
@@ -89,7 +89,7 @@ const LevelTable = (): JSX.Element => {
           />
         </section>
         <section className="level4">
-          <img src={l4} height={24} />
+          <img src={l4} width={32} />
           <LevelSelector storeKey="level4" />
           <SimpleKey keyNum={4} />
           <CountSelector
@@ -110,7 +110,7 @@ const LevelTable = (): JSX.Element => {
           />
         </section>
         <section className="level5">
-          <img src={l5} height={24} />
+          <img src={l5} width={32} />
           <LevelSelector storeKey="level5" />
           <SimpleKey keyNum={5} />
           <CountSelector
@@ -131,7 +131,7 @@ const LevelTable = (): JSX.Element => {
           />
         </section>
         <section className="level6">
-          <img src={l6} height={24} />
+          <img src={l6} width={32} />
           <LevelSelector storeKey="level6" />
           <SimpleKey keyNum={6} />
           <CountSelector
@@ -152,7 +152,7 @@ const LevelTable = (): JSX.Element => {
           />
         </section>
         <section className="level7">
-          <img src={l7} height={24} />
+          <img src={l7} width={32} />
           <LevelSelector storeKey="level7" />
           <SimpleKey keyNum={7} />
           <CountSelector
@@ -173,7 +173,7 @@ const LevelTable = (): JSX.Element => {
           />
         </section>
         <section className={`level8 ${key3And8Seed || key8Seed}`}>
-          <img src={l8} height={24} />
+          <img src={l8} width={32} />
           <LevelSelector storeKey="level8" />
           <SimpleKey keyNum={8} />
           <CountSelector
