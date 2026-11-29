@@ -8,6 +8,7 @@ const SummitBarrel: React.FC = () => {
   <GBPool>
     <IslesCheck
       id={12}
+      checkType="Bonus Barrel"
       name="Diddy's Summit Barrel"
       region="DK Island"
       canGetLogic={summit.in}

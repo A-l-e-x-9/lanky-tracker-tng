@@ -8,6 +8,7 @@ export const PeanutCage: React.FC = () => {
   <GBPool>
     <IslesCheck
       id={11}
+      checkType="Golden Banana"
       name="Diddy's Peanut Cage"
       region="DK Island"
       canGetLogic={cage.in}

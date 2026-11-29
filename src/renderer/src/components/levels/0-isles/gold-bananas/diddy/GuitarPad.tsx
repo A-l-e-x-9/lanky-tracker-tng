@@ -8,6 +8,7 @@ const GuitarPad: React.FC = () => {
   <GBPool>
     <IslesCheck
       id={13}
+      checkType="Golden Banana"
       name="Diddy's Guitar Pad"
       region="Caves-Helm Lobbies"
       canGetLogic={cave.in}

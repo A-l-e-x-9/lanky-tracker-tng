@@ -8,6 +8,7 @@ const SnideBarrel: React.FC = () => {
   <GBPool>
     <IslesCheck
       id={10}
+      checkType="Bonus Barrel"
       name="Spring Barrel at Snide's"
       region="K. Rool's Island"
       canGetLogic={snide.in}
