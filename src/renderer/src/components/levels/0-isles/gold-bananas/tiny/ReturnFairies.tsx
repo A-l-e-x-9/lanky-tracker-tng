@@ -8,6 +8,7 @@ export const ReturnFairies: React.FC = () => {
 <GBPool>
       <IslesCheck
         id={47}
+        checkType="Golden Banana"
         name="Returning the Banana Fairies"
         region="Outer Isles"
         canGetLogic={checkBfi}

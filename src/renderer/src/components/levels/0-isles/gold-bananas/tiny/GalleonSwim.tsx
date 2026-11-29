@@ -8,6 +8,7 @@ const GalleonSwim: React.FC = () => {
   <GBPool>
     <IslesCheck
       id={33}
+      checkType="Golden Banana"
       name="Tiny's Galleon Lobby Swimming Banana"
       region="Japes-Forest Lobbies"
       canGetLogic={checkTinyGalleon.in}

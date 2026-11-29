@@ -8,6 +8,7 @@ const FeatherCage: React.FC = () => {
   <GBPool>
     <IslesCheck
       id={30}
+      checkType="Golden Banana"
       name="Tiny's Feather Cage"
       region="Outer Isles"
       canGetLogic={checkFeatherCage}
