@@ -9,6 +9,7 @@ const ColonVase: React.FC = () => {
     <BoulderPool>
         <AztecCheck
           id={2007}
+          checkType="Boulder"
           name="Colon Vase"
           region="Aztec Caves"
           canGetLogic={hasLogic.in}
