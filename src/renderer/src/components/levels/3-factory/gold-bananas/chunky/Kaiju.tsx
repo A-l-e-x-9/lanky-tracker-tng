@@ -10,6 +10,7 @@ const ToyMonster: React.FC = () => {
 <Miniboss>
   <FactoryCheck
     id={3040}
+    checkType="Gauntlet/Miniboss"
     name="Chunky's Toy Monster Battle"
     region="R&D Room"
     canGetLogic={inLogic.in}

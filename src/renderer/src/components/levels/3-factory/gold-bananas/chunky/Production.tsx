@@ -8,6 +8,7 @@ return (
 <GBPool>
   <FactoryCheck
     id={3043}
+    checkType="Golden Banana"
     name="Chunky's Production Timer"
     region="Prod Room"
     canGetLogic={canDo.in}
