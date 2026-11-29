@@ -13,6 +13,7 @@ const Dk5Enemies: React.FC = () => {
     <DropPool>
       <AztecCheck
         id={2322}
+        checkType="Enemy"
         name="DK 5DT Start Trap Enemy 0"
         region="5 Door Temple"
         canGetLogic={((door.in && coconut) || DKPortal) && kaboomOrKlaptrap}
@@ -20,6 +21,7 @@ const Dk5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2323}
+        checkType="Enemy"
         name="DK 5DT Start Trap Enemy 1"
         region="5 Door Temple"
         canGetLogic={((door.in && coconut) || DKPortal) && kaboomOrKlaptrap}
@@ -27,6 +29,7 @@ const Dk5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2324}
+        checkType="Enemy"
         name="DK 5DT Start Trap Enemy 2"
         region="5 Door Temple"
         canGetLogic={((door.in && coconut) || DKPortal) && kaboomOrKlaptrap}
@@ -34,6 +37,7 @@ const Dk5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2325}
+        checkType="Enemy"
         name="Enemy at DK 5DT Start Path"
         region="5 Door Temple"
         canGetLogic={door.in && coconut && kaboomOrKlaptrap}
@@ -41,6 +45,7 @@ const Dk5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2326}
+        checkType="Enemy"
         name="DK 5DT End Path Enemy 0"
         region="5 Door Temple"
         canGetLogic={door.in && coconut && kaboomOrKlaptrap}
@@ -48,6 +53,7 @@ const Dk5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2327}
+        checkType="Enemy"
         name="DK 5DT End Path Enemy 1"
         region="5 Door Temple"
         canGetLogic={door.in && coconut && kaboomOrKlaptrap}
@@ -55,6 +61,7 @@ const Dk5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2328}
+        checkType="Enemy"
         name="DK 5DT End Trap Enemy 0"
         region="5 Door Temple"
         canGetLogic={door.in && coconut && kaboomOrKlaptrap}
@@ -62,6 +69,7 @@ const Dk5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2329}
+        checkType="Enemy"
         name="DK 5DT End Trap Enemy 1"
         region="5 Door Temple"
         canGetLogic={door.in && coconut && kaboomOrKlaptrap}
@@ -69,6 +77,7 @@ const Dk5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2330}
+        checkType="Enemy"
         name="DK 5DT End Trap Enemy 2"
         region="5 Door Temple"
         canGetLogic={door.in && coconut && kaboomOrKlaptrap}

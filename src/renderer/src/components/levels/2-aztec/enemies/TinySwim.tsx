@@ -11,6 +11,7 @@ const TinySwimEnemies: React.FC = () => {
     <DropPool>
       <AztecCheck
         id={2367}
+        checkType="Enemy"
         name="Tiny's Prison Guard 0"
         region="Tiny Temple"
         canGetLogic={tiny.in && iceMelted.in && dive.in}
@@ -18,6 +19,7 @@ const TinySwimEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2368}
+        checkType="Enemy"
         name="Tiny's Prison Guard 1"
         region="Tiny Temple"
         canGetLogic={tiny.in && iceMelted.in && dive.in}
@@ -25,6 +27,7 @@ const TinySwimEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2369}
+        checkType="Enemy"
         name="Tiny's Prison Guard 2"
         region="Tiny Temple"
         canGetLogic={tiny.in && iceMelted.in && dive.in}
@@ -32,6 +35,7 @@ const TinySwimEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2370}
+        checkType="Enemy"
         name="Tiny's Prison Guard 3"
         region="Tiny Temple"
         canGetLogic={tiny.in && iceMelted.in && dive.in}
@@ -39,6 +43,7 @@ const TinySwimEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2371}
+        checkType="Enemy"
         name="Tiny's Prison Guard 4"
         region="Tiny Temple"
         canGetLogic={tiny.in && iceMelted.in && dive.in}

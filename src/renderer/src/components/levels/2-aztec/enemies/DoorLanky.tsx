@@ -12,6 +12,7 @@ const Lanky5Enemies: React.FC = () => {
     <DropPool>
       <AztecCheck
         id={2338}
+        checkType="Enemy"
         name="Lanky 5DT Enemy at the Joining Paths"
         region="5 Door Temple"
         canGetLogic={door.in && grape && klump}
@@ -19,6 +20,7 @@ const Lanky5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2339}
+        checkType="Enemy"
         name="Lanky 5DT End Trap Enemy"
         region="5 Door Temple"
         canGetLogic={door.in && grape && klump}
@@ -26,6 +28,7 @@ const Lanky5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2340}
+        checkType="Enemy"
         name="Lanky 5DT Reward Enemy"
         region="5 Door Temple"
         canGetLogic={door.in && grape && klump}

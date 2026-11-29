@@ -13,6 +13,7 @@ const Diddy5Enemies: React.FC = () => {
     <DropPool>
       <AztecCheck
         id={2331}
+        checkType="Enemy"
         name="Diddy 5DT Start Left Enemy 0"
         region="5 Door Temple"
         canGetLogic={(door.in || DKPortal) && peanut}
@@ -20,6 +21,7 @@ const Diddy5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2332}
+        checkType="Enemy"
         name="Diddy 5DT Start Left Enemy 1"
         region="5 Door Temple"
         canGetLogic={(door.in || DKPortal) && peanut}
@@ -27,6 +29,7 @@ const Diddy5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2333}
+        checkType="Enemy"
         name="Diddy 5DT Second Switch Enemy"
         region="5 Door Temple"
         canGetLogic={(door.in && peanut) || DKPortal}
@@ -34,6 +37,7 @@ const Diddy5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2334}
+        checkType="Enemy"
         name="Diddy 5DT End Trap Enemy 0"
         region="5 Door Temple"
         canGetLogic={((door.in && peanut) || DKPortal) && klobberOrKlump}
@@ -41,6 +45,7 @@ const Diddy5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2335}
+        checkType="Enemy"
         name="Diddy 5DT End Trap Enemy 1"
         region="5 Door Temple"
         canGetLogic={((door.in && peanut) || DKPortal) && klobberOrKlump}
@@ -48,6 +53,7 @@ const Diddy5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2336}
+        checkType="Enemy"
         name="Diddy 5DT End Trap Enemy 2"
         region="5 Door Temple"
         canGetLogic={((door.in && peanut) || DKPortal) && klobberOrKlump}
@@ -55,6 +61,7 @@ const Diddy5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2337}
+        checkType="Enemy"
         name="Enemy at Diddy 5DT Reward"
         region="5 Door Temple"
         canGetLogic={(door.in || DKPortal) && peanut && klobberOrKlump}

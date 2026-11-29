@@ -14,6 +14,7 @@ const Chunky5Enemies: React.FC = () => {
     <DropPool>
       <AztecCheck
         id={2349}
+        checkType="Enemy"
         name="Chunky 5DT Start Left Enemy"
         region="5 Door Temple"
         canGetLogic={((door.in && pineapple) || DKPortal) && klobber}
@@ -21,6 +22,7 @@ const Chunky5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2350}
+        checkType="Enemy"
         name="Chunky 5DT Start Right Enemy"
         region="5 Door Temple"
         canGetLogic={((door.in && pineapple) || DKPortal) && klobber}
@@ -28,6 +30,7 @@ const Chunky5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2351}
+        checkType="Enemy"
         name="Chunky 5DT Second Left Enemy"
         region="5 Door Temple"
         canGetLogic={((door.in && pineapple) || DKPortal) && klobber}
@@ -35,6 +38,7 @@ const Chunky5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2352}
+        checkType="Enemy"
         name="Chunky 5DT Second Right Enemy"
         region="5 Door Temple"
         canGetLogic={((door.in && pineapple) || DKPortal) && klobber}
@@ -42,6 +46,7 @@ const Chunky5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2353}
+        checkType="Enemy"
         name="Enemy at Chunky 5DT Reward"
         region="5 Door Temple"
         canGetLogic={(door.in || DKPortal) && pineapple && zinger.in}

@@ -10,6 +10,7 @@ const TinyStartEnemies: React.FC = () => {
     <DropPool>
       <AztecCheck
         id={2362}
+        checkType="Enemy"
         name="Chunky Klaptrap Guard 0"
         region="Tiny Temple"
         canGetLogic={tiny.in && klobber}
@@ -17,6 +18,7 @@ const TinyStartEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2363}
+        checkType="Enemy"
         name="Chunky Klaptrap Guard 1"
         region="Tiny Temple"
         canGetLogic={tiny.in && klobber}
@@ -24,6 +26,7 @@ const TinyStartEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2364}
+        checkType="Enemy"
         name="Main Room Enemy 0"
         region="Tiny Temple"
         canGetLogic={tiny.in}
@@ -31,6 +34,7 @@ const TinyStartEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2365}
+        checkType="Enemy"
         name="Main Room Enemy 1"
         region="Tiny Temple"
         canGetLogic={tiny.in}
@@ -38,6 +42,7 @@ const TinyStartEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2366}
+        checkType="Enemy"
         name="Main Room Enemy 2"
         region="Tiny Temple"
         canGetLogic={tiny.in}

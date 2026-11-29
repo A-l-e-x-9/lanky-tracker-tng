@@ -13,6 +13,7 @@ const Tiny5Enemies: React.FC = () => {
     <DropPool>
       <AztecCheck
         id={2341}
+        checkType="Enemy"
         name="Tiny 5DT Start Left Front Enemy"
         region="5 Door Temple"
         canGetLogic={((door.in && feather) || DKPortal) && zinger.in}
@@ -20,6 +21,7 @@ const Tiny5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2342}
+        checkType="Enemy"
         name="Tiny 5DT Start Left Back Enemy"
         region="5 Door Temple"
         canGetLogic={((door.in && feather) || DKPortal) && zinger.in}
@@ -27,6 +29,7 @@ const Tiny5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2343}
+        checkType="Enemy"
         name="Tiny 5DT Start Right Back Enemy"
         region="5 Door Temple"
         canGetLogic={((door.in && feather) || DKPortal) && zinger.in}
@@ -34,6 +37,7 @@ const Tiny5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2344}
+        checkType="Enemy"
         name="Tiny 5DT Start Right Front Enemy"
         region="5 Door Temple"
         canGetLogic={((door.in && feather) || DKPortal) && zinger.in}
@@ -41,6 +45,7 @@ const Tiny5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2345}
+        checkType="Enemy"
         name="Tiny 5DT Dead End Enemy 0"
         region="5 Door Temple"
         canGetLogic={(door.in || DKPortal) && feather && zinger.in}
@@ -48,6 +53,7 @@ const Tiny5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2346}
+        checkType="Enemy"
         name="Tiny 5DT Dead End Enemy 1"
         region="5 Door Temple"
         canGetLogic={(door.in || DKPortal) && feather && zinger.in}
@@ -55,6 +61,7 @@ const Tiny5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2347}
+        checkType="Enemy"
         name="Tiny 5DT Reward Enemy 0"
         region="5 Door Temple"
         canGetLogic={(door.in || DKPortal) && feather && zinger.in}
@@ -62,6 +69,7 @@ const Tiny5Enemies: React.FC = () => {
       />
       <AztecCheck
         id={2348}
+        checkType="Enemy"
         name="Tiny 5DT Reward Enemy 1"
         region="5 Door Temple"
         canGetLogic={(door.in || DKPortal) && feather && zinger.in}

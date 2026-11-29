@@ -12,6 +12,7 @@ const ConnectorTunnelEnemies: React.FC = () => {
     <DropPool>
       <AztecCheck
         id={2307}
+        checkType="Enemy"
         name="Middle Tunnel Pad Enemy 0"
         region="Aztec Caves"
         canGetLogic={inStage.in && zinger.in}
@@ -19,6 +20,7 @@ const ConnectorTunnelEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2308}
+        checkType="Enemy"
         name="Middle Tunnel Pad Enemy 1"
         region="Aztec Caves"
         canGetLogic={inStage.in && zinger.in}
@@ -26,6 +28,7 @@ const ConnectorTunnelEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2309}
+        checkType="Enemy"
         name="Middle Tunnel Cage Enemy 0"
         region="Aztec Caves"
         canGetLogic={inStage.in && anyKong}
@@ -33,6 +36,7 @@ const ConnectorTunnelEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2310}
+        checkType="Enemy"
         name="Middle Tunnel Cage Enemy 1"
         region="Aztec Caves"
         canGetLogic={inStage.in && anyKong}
@@ -40,6 +44,7 @@ const ConnectorTunnelEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2311}
+        checkType="Enemy"
         name="Middle Tunnel Cage Enemy 2"
         region="Aztec Caves"
         canGetLogic={inStage.in && anyKong}
@@ -47,6 +52,7 @@ const ConnectorTunnelEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2312}
+        checkType="Enemy"
         name="Middle Tunnel Cage Enemy 3"
         region="Aztec Caves"
         canGetLogic={inStage.in && anyKong}

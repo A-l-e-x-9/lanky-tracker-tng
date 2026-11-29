@@ -12,6 +12,7 @@ const OasisEnemies: React.FC = () => {
     <DropPool>
       <AztecCheck
         id={2320}
+        checkType="Enemy"
         name="Enemy Near Candy's"
         region="Aztec Main Area"
         canGetLogic={inStage.in && zinger.in}
@@ -19,6 +20,7 @@ const OasisEnemies: React.FC = () => {
       />
       <AztecCheck
         id={2321}
+        checkType="Enemy"
         name="Enemy Near Llama's Prison"
         region="Aztec Main Area"
         canGetLogic={inStage.in && anyKong}
