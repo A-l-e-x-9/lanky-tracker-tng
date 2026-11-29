@@ -11,6 +11,7 @@ const Shuffled: React.FC = () => {
     <KasplatPool>
       <IslesCheck
         id={50008}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Behind Factory Lobby"
         region="K. Rool's Island"
         canGetLogic={canReachFactoryLobby.in}
@@ -18,6 +19,7 @@ const Shuffled: React.FC = () => {
       />
       <IslesCheck
         id={50013}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Inside the &quot;sprint cage&quot; in K. Lumsy's prison"
         region="K. Rool's Island"
         canGetLogic={canDoSprintGB.in}
@@ -25,12 +27,14 @@ const Shuffled: React.FC = () => {
       />
       <IslesCheck
         id={50015}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Behind Helm Lobby"
         region="K. Rool's Island"
         canGetLogic={canReachHelmLobby}
       />
       <IslesCheck
         id={50016}
+        checkType="Kasplat"
         name="Shuffled Kasplat: In Snide's room"
         region="K. Rool's Island"
         canGetLogic={canReachFactoryLobby.in}

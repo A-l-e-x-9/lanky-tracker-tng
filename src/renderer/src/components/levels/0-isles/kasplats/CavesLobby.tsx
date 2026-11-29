@@ -14,6 +14,7 @@ const hinaKagiyama = useTwirl()
     <KasplatPool>
       <IslesCheck
         id={50002}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Lanky's Vanilla Location (a wall in Caves Lobby)"
         region="Caves-Helm Lobbies"
         canGetLogic={lankyKasplat.in}
@@ -21,6 +22,7 @@ const hinaKagiyama = useTwirl()
       />
       <IslesCheck
         id={50011}
+        checkType="Kasplat"
         name="Shuffled Kasplat: On Diddy's platform in Caves Lobby"
         region="Caves-Helm Lobbies"
         canGetLogic={canDoGuitarGB.in && hasJetbarrel}

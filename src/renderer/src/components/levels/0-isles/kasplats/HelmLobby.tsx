@@ -9,6 +9,7 @@ const DKKasplat = useHelmKasplat()
     <KasplatPool>
       <IslesCheck
         id={50000}
+        checkType="Kasplat"
         name="Shuffled Kasplat: DK's Vanilla Location (Helm Lobby)"
         region="Caves-Helm Lobbies"
         canGetLogic={DKKasplat.in}

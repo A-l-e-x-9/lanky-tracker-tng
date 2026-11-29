@@ -15,12 +15,14 @@ const Shuffled: React.FC = () => {
     <KasplatPool>
       <IslesCheck
         id={50005}
+        checkType="Kasplat"
         name="Shuffled Kasplat: The &quot;beaver beach&quot; in front of Japes Lobby"
         region="DK Island"
         canGetLogic={isBreathing}
       />
       <IslesCheck
         id={50017}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Roof of Aztec Lobby"
         region="DK Island"
         canGetLogic={canDoRoofDirt.in}
@@ -28,6 +30,7 @@ const Shuffled: React.FC = () => {
       />
       <IslesCheck
         id={50018}
+        checkType="Kasplat"
         name="Shuffled Kasplat: In the waterfall's pool"
         region="DK Island"
         canGetLogic={hasDiving.in && (hasAGun || hasOranges || hasAnInstrument)}

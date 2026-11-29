@@ -9,6 +9,7 @@ const diddyKasplat = useCastleKasplat()
     <KasplatPool>
       <IslesCheck
         id={50001}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Diddy's Vanilla Location (a cage in Castle Lobby)"
         region="Caves-Helm Lobbies"
         canGetLogic={diddyKasplat.in}

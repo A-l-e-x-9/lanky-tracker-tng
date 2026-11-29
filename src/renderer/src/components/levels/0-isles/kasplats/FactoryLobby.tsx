@@ -13,6 +13,7 @@ return (
   <KasplatPool>
     <IslesCheck
       id={50003}
+      checkType="Kasplat"
       name="Shuffled Kasplat: Tiny's Vanilla Location (a box in Factory Lobby)"
       region="Japes-Forest Lobbies"
       canGetLogic={tinyKasplat.in}
@@ -20,6 +21,7 @@ return (
     />
     <IslesCheck
       id={50006}
+      checkType="Kasplat"
       name="Shuffled Kasplat: Factory Lobby, above the DK Portal"
       region="Japes-Forest Lobbies"
       canGetLogic={canReachFactoryLobby.in && hasGrab}

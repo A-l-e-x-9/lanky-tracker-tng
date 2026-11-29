@@ -16,12 +16,14 @@ const hasDiving = useDive()
     <KasplatPool>
       <IslesCheck
         id={50007}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Inside the big rock opened by pounding the X"
         region="Outer Isles"
         canGetLogic={canPoundTheX}
       />
       <IslesCheck
         id={50009}
+        checkType="Kasplat"
         name="Shuffled Kasplat: On the X"
         region="Outer Isles"
         canGetLogic={isBreathing && !didCheck[42]}
@@ -29,6 +31,7 @@ const hasDiving = useDive()
       />
       <IslesCheck
         id={50010}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Behind the Forest Lobby"
         region="Outer Isles"
         canGetLogic={canReachForestLobby}
