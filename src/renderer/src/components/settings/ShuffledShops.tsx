@@ -28,7 +28,7 @@ const ShuffledShops: React.FC = () => {
 
   return (
     <>
-      <span className={`${shopShuffler}`} onClick={openModal} title="Click to open the Shop Shuffler.">
+      <span className={`check-icon ${shopShuffler}`} onClick={openModal} title="Click to open the Shop Shuffler.">
         ⚙️
       </span>
       <Modal

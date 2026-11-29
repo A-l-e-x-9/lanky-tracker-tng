@@ -17,7 +17,7 @@ const LoadingZoneRandomizer: React.FC = () => {
   const lzrShuffler = useDonkStore(useShallow((state) => state.settings.shuffleLoadingZones)) ? '' : 'lzr-shuffler'
 
   return (
-    <span className={`${lzrShuffler}`}>
+    <span className={`check-icon ${lzrShuffler}`}>
       <span onClick={openModal} title="Click to open the Loading Zone Randomizer.">
         ⚙️
       </span>

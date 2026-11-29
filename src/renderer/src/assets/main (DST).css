@@ -196,6 +196,8 @@ main > article:last-child {
   cursor: pointer;
 }
 
+.check-icon {font-size: 1.5em;}
+
 .count-icon > span {
   position: absolute;
   left: 0px;

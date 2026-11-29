@@ -72,7 +72,7 @@ const GeneratorSettings: React.FC = () => {
   const closeModal = (): void => setOpen(false)
   return (
     <span>
-      <span onClick={openModal} title="Generator Settings">
+      <span className="check-icon" onClick={openModal} title="Generator Settings">
         ⚙️
       </span>
       <Modal

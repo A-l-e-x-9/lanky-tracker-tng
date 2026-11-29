@@ -36,7 +36,7 @@ const SlamShuffler: React.FC = () => {
 
   return (
     <span>
-      <span className={`${wrinklyDoorShuffler}`} onClick={openModal} title="Click to open Wrinkly door settings.">
+      <span className={`check-icon ${wrinklyDoorShuffler}`} onClick={openModal} title="Click to open Wrinkly door settings.">
         ⚙️
       </span>
       <Modal

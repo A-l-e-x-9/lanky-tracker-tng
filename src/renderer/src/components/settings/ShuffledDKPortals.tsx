@@ -21,7 +21,7 @@ const ShuffledDKPortals: React.FC = () => {
 
   return (
     <span>
-      <span className={`${portalShuffler}`} onClick={openModal} title="Click to open the DK Portal Shuffler.">
+      <span className={`check-icon ${portalShuffler}`} onClick={openModal} title="Click to open the DK Portal Shuffler.">
         ⚙️
       </span>
       <Modal

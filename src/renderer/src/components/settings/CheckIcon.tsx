@@ -13,7 +13,7 @@ const CheckIcon: React.FC<CheckIconProps> = (props) => {
   const classes = `check-icon ${props.prefix}-${props.storeKey} ${value ? 'have' : 'have-not'} ${props.className}`
   return (
     <div className={classes} onClick={() => props.updateItem(props.storeKey, !value)}>
-      <span>{value ? '✓' : '✗'}</span>
+      <span className={value ? 'available' : 'not-available'}>{value ? '✓' : '✗'}</span>
     </div>
   )
 }

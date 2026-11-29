@@ -26,7 +26,7 @@ const SlamShuffler: React.FC = () => {
 
   return (
     <span className={`${slamShuffler}`}>
-      <span onClick={openModal} title="Click to open the Progressive Slam Shuffler.">
+      <span className="check-icon" onClick={openModal} title="Click to open the Progressive Slam Shuffler.">
         ⚙️
       </span>
       <Modal
