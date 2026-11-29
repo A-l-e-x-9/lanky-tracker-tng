@@ -8,6 +8,7 @@ return (
 <KongCheck>
   <JapesCheck
     id={1005}
+    checkType="Kong"
     name="Diddy's Cage"
     region="Japes Hillside"
     canGetLogic={canDo.in}
