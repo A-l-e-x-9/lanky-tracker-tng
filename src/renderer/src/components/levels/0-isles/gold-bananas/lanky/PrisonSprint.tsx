@@ -8,6 +8,7 @@ export const PrisonSprint: React.FC = () => {
   <GBPool>
     <IslesCheck
       id={21}
+      checkType="Golden Banana"
       name="Lanky's Sprint Banana in K. Lumsy's Prison"
       region="K. Rool's Island"
       canGetLogic={prison.in}
