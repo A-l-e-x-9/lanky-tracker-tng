@@ -13,6 +13,7 @@ const canReachAztecBack = useAztecBack()
     <BalloonPool>
       <AztecCheck
         id={26900}
+        checkType="Balloon"
         name="DK balloon to the left of Cranky's"
         region="Aztec Caves"
         canGetLogic={canReachAztecBack.in && hasAGun}
@@ -20,6 +21,7 @@ const canReachAztecBack = useAztecBack()
       />
       <AztecCheck
         id={26901}
+        checkType="Balloon"
         name="DK balloon to the right of Cranky's"
         region="Aztec Caves"
         canGetLogic={canReachAztecBack.in && hasAGun}

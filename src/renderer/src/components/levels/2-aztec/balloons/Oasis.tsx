@@ -10,6 +10,7 @@ const hasAGun = useAnyGun()
     <BalloonPool>
       <AztecCheck
         id={26903}
+        checkType="Balloon"
         name="Diddy balloon in front of the Tiny Temple"
         region="Aztec Main Area"
         canGetLogic={canReachAztecFront.in && hasAGun}
