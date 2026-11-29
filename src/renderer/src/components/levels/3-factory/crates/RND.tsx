@@ -16,6 +16,7 @@ const canReachCar = useTinyRaceGb()
     <CratePool>
       <FactoryCheck
         id={23031}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Left corner of Lanky's piano room"
         region="R&D Room"
         canGetLogic={canReachTesting.in && hasTrombone}
@@ -23,6 +24,7 @@ const canReachCar = useTinyRaceGb()
       />
       <FactoryCheck
         id={23032}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Right corner of Lanky's piano room"
         region="R&D Room"
         canGetLogic={canReachTesting.in && hasTrombone}
@@ -30,6 +32,7 @@ const canReachCar = useTinyRaceGb()
       />
       <FactoryCheck
         id={23033}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Corner of Diddy's pincode room"
         region="R&D Room"
         canGetLogic={canReachTesting.in && hasGuitar}
@@ -37,6 +40,7 @@ const canReachCar = useTinyRaceGb()
       />
       <FactoryCheck
         id={23034}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In Diddy's pincode room"
         region="R&D Room"
         canGetLogic={canReachTesting.in && hasGuitar}
@@ -44,6 +48,7 @@ const canReachCar = useTinyRaceGb()
       />
       <FactoryCheck
         id={23035}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In Chunky's toy monster room"
         region="R&D Room"
         canGetLogic={canReachTesting.in && hasClimbing && hasPrimatePunch && hasTriangle}
@@ -51,6 +56,7 @@ const canReachCar = useTinyRaceGb()
       />
       <FactoryCheck
         id={23036}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Just outside of Chunky's toy monster room"
         region="R&D Room"
         canGetLogic={canReachTesting.in && hasClimbing && hasPrimatePunch && hasTriangle}
@@ -58,6 +64,7 @@ const canReachCar = useTinyRaceGb()
       />
       <FactoryCheck
         id={23037}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In Tiny's car race room"
         region="R&D Room"
         canGetLogic={canReachCar.in}
@@ -65,6 +72,7 @@ const canReachCar = useTinyRaceGb()
       />
       <FactoryCheck
         id={23038}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Also in Tiny's car race room"
         region="R&D Room"
         canGetLogic={canReachCar.in}
@@ -72,6 +80,7 @@ const canReachCar = useTinyRaceGb()
       />
       <FactoryCheck
         id={23039}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In front of DK's R&D level"
         region="R&D Room"
         canGetLogic={canReachTesting.in}
@@ -79,6 +88,7 @@ const canReachCar = useTinyRaceGb()
       />
       <FactoryCheck
         id={23044}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Vanilla Warp 2, R&D-side"
         region="R&D Room"
         canGetLogic={canReachTesting.in && hasClimbing}

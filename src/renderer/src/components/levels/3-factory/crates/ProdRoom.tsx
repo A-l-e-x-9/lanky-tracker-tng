@@ -17,6 +17,7 @@ const canDoCrusher = useDkProdGb()
     <CratePool>
       <FactoryCheck
         id={23007}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Center of the hatch"
         region="Prod Room"
         canGetLogic={isBreathing.in && hasClimbing}
@@ -24,6 +25,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={23008}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Bottom of the hatch"
         region="Prod Room"
         canGetLogic={isBreathing.in}
@@ -31,6 +33,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={23009}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In the tunnel to the Prod Room"
         region="Prod Room"
         canGetLogic={isBreathing.in}
@@ -38,6 +41,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={23010}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Prod Room lower area"
         region="Prod Room"
         canGetLogic={isBreathing.in && (prodRoomOn.in || hasAllBananaports)}
@@ -45,6 +49,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={23011}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Under conveyors to Tiny's Prod Room GB"
         region="Prod Room"
         canGetLogic={upperProd.in}
@@ -52,6 +57,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={23012}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: The platform past Tiny's Prod Room GB"
         region="Prod Room"
         canGetLogic={canDoTinyProd.in}
@@ -59,6 +65,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={23013}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: On a vent platform near the elevators"
         region="Prod Room"
         canGetLogic={upperProd.in && isHinaKagiyama}
@@ -66,6 +73,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={23047}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Vanilla Warp 4, bottom of the Prod Room"
         region="Prod Room"
         canGetLogic={isBreathing.in}
@@ -73,6 +81,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={23048}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Vanilla Warp 4, top of the Prod Room"
         region="Prod Room"
         canGetLogic={upperProd.in}
@@ -80,6 +89,7 @@ const canDoCrusher = useDkProdGb()
       />
       <FactoryCheck
         id={23051}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: At the bend in the crusher's path"
         region="Prod Room"
         canGetLogic={canDoCrusher.in}
