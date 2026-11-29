@@ -8,6 +8,7 @@ const RamGongs: React.FC = () => {
   <GBPool>
     <AztecCheck
       id={2011}
+      checkType="Golden Banana"
       name="Diddy's Gongs"
       region="Aztec Main Area"
       canGetLogic={gongGb.in}
