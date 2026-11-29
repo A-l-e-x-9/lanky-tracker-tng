@@ -37,10 +37,10 @@
 }
 
 ::selection {background-color: var(--ev-c-black-mute); color: var(--ev-c-white-mute);}
-input[type="checkbox"] {appearance: none; width: 24px; height: 24px; border: 2px solid var(--ev-c-white-mute); background-color: #ffffff; display: grid; place-content: center; cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease;}
+input[type="checkbox"] {appearance: none; width: 20px; height: 20px; border: 2px solid var(--ev-c-white-mute); background-color: #ffffff; display: grid; place-content: center; cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease;}
 input[type="checkbox"]:hover {border-color: #ffffff;}
 input:checked {background-color: var(--ev-c-black-mute); border-color: var(--ev-c-white-mute);}
-input[type="checkbox"]::before {content: ""; width: 5px; height: 10px; border: solid var(--ev-c-white); border-width: 0 2px 2px 0; transform: rotate(45deg) scale(0); margin-bottom: 2px; transition: transform 0.15s ease-in-out;}
+input[type="checkbox"]::before {content: ""; width: 6px; height: 12px; border: solid var(--ev-c-white); border-width: 0 2px 2px 0; transform: rotate(45deg) scale(0); margin-bottom: 2px; transition: transform 0.15s ease-in-out;}
 input:checked::before {transform: rotate(45deg) scale(1);}
 
 ul {
@@ -312,6 +312,13 @@ main .grid {
 .available {
   color: #00ff00;
 }
+
+.glitch-logic {
+  color: #ff00ff;
+}
+
+.kontract-list .not-available, .kontract-list .available,
+.boss-list .not-available, .boss-list .glitch-logic, .boss-list .logic-break, .boss-list .available {font-size: 1.5em;}
 
 .grid > .foolish, div.grid.foolish {
   color: red;

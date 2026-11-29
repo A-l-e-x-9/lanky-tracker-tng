@@ -55650,7 +55650,7 @@ const MoveTable = () => {
         }
       ),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: `count-icon ${bpSeed}`, style: { cursor: `not-allowed` }, children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { height: 24, alt: "Total number of Blueprints", title: "Total number of Blueprints", src: bpIcon, style: { filter: `grayscale(${bpTotal != 0 ? "0" : "1"})` } }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { width: 32, alt: "Total number of Blueprints", title: "Total number of Blueprints", src: bpIcon, style: { filter: `grayscale(${bpTotal != 0 ? "0" : "1"})` } }),
         /* @__PURE__ */ jsxRuntimeExports.jsx("span", { style: { color: `#ff0000`, fontSize: `18px` }, children: bpTotal })
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -55951,31 +55951,31 @@ const Bosses = () => {
     /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "Bosses" }),
     /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss-list", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss1", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t1, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t1, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss1" })
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss2", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t2, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t2, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss2" })
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss3", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t3, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t3, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss3" })
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss4", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t4, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t4, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss4" })
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss5", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t5, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t5, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss5" })
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss6", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t6, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t6, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss6" })
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss7", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t7, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t7, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss7" })
       ] })
     ] })
@@ -56305,7 +56305,7 @@ const LevelSelector = ({ storeKey }) => {
     {
       alt: levelTitle,
       title: levelTitle,
-      height: 32,
+      height: level === "" ? 32 : 24,
       src: levelToIcon(level),
       onClick: handleNextLevel,
       onContextMenu: handlePrevLevel,
@@ -56323,7 +56323,7 @@ const LevelTable = () => {
     /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "Levels, Keys, B. Lockers, and Troff 'n' Scoffs" }),
     /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level-list", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level1", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t1, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t1, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level1" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 1 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -56350,7 +56350,7 @@ const LevelTable = () => {
         )
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level2", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t2, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t2, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level2" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 2 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -56377,7 +56377,7 @@ const LevelTable = () => {
         )
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: `level3 ${key3And8Seed}`, children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t3, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t3, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level3" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 3 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -56404,7 +56404,7 @@ const LevelTable = () => {
         )
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level4", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t4, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t4, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level4" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 4 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -56431,7 +56431,7 @@ const LevelTable = () => {
         )
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level5", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t5, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t5, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level5" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 5 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -56458,7 +56458,7 @@ const LevelTable = () => {
         )
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level6", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t6, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t6, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level6" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 6 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -56485,7 +56485,7 @@ const LevelTable = () => {
         )
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level7", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t7, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t7, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level7" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 7 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -56512,7 +56512,7 @@ const LevelTable = () => {
         )
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: `level8 ${key3And8Seed || key8Seed}`, children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t8, height: 24 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t8, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level8" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 8 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -60625,7 +60625,8 @@ const TaskSelector = ({ storeKey }) => {
     {
       alt: taskTitle,
       title: taskTitle,
-      width: 32,
+      height: task === "" ? 32 : "",
+      width: task === "" ? "" : 32,
       src: taskToIcon(task),
       onClick: handleNextTask,
       onContextMenu: handlePrevTask,
@@ -60716,7 +60717,7 @@ const Kontracts = () => {
       /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "K. Rool's Kontracts" }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "kontract-list", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task1", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t1, height: 24 }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t1, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task1" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
             CountSelector,
@@ -60732,7 +60733,7 @@ const Kontracts = () => {
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: allTaskStates[0], children: "⬤" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task2", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t2, height: 24 }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t2, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task2" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
             CountSelector,
@@ -60748,7 +60749,7 @@ const Kontracts = () => {
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: allTaskStates[1], children: "⬤" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task3", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t3, height: 24 }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t3, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task3" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
             CountSelector,
@@ -60764,7 +60765,7 @@ const Kontracts = () => {
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: allTaskStates[2], children: "⬤" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task4", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t4, height: 24 }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t4, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task4" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
             CountSelector,
@@ -60780,7 +60781,7 @@ const Kontracts = () => {
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: allTaskStates[3], children: "⬤" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task5", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t5, height: 24 }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t5, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task5" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
             CountSelector,
@@ -60796,7 +60797,7 @@ const Kontracts = () => {
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: allTaskStates[4], children: "⬤" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task6", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t6, height: 24 }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t6, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task6" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
             CountSelector,
@@ -60812,7 +60813,7 @@ const Kontracts = () => {
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: allTaskStates[5], children: "⬤" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task7", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t7, height: 24 }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t7, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task7" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
             CountSelector,
@@ -60828,7 +60829,7 @@ const Kontracts = () => {
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: allTaskStates[6], children: "⬤" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task8", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t8, height: 24 }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t8, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task8" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
             CountSelector,
