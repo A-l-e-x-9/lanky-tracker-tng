@@ -15,7 +15,6 @@ const BarnOutsideCrate: React.FC = () => {
           canGetLogic={dusk.in || night.in}
           canGetBreak={dusk.out || night.out}
         />
-      </VanillaCrate>
     </CratePool>
   )
 }
