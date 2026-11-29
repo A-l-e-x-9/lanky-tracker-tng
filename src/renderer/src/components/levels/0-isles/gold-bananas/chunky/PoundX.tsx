@@ -6,8 +6,10 @@ const PoundX: React.FC = () => {
   const pound = useCheckChunkyPound()
   return (
   <GBPool>
-    <IslesCheck id={42} name="Pounding the X" region="Outer Isles" canGetLogic={pound} />
-    </GBPool>
+    <IslesCheck id={42}
+      checkType="Golden Banana"
+      name="Pounding the X" region="Outer Isles" canGetLogic={pound} />
+  </GBPool>
   )
 }
 

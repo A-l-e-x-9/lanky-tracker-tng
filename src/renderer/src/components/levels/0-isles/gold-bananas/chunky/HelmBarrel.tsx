@@ -8,6 +8,7 @@ const HelmBarrel: React.FC = () => {
   <GBPool>
     <IslesCheck
       id={43}
+      checkType="Golden Banana"
       name="Chunky's Helm Lobby Barrel"
       region="Caves-Helm Lobbies"
       canGetLogic={helm.in}

@@ -6,8 +6,10 @@ const PineappleCage: React.FC = () => {
   const cage = useCheckChunkyCage()
   return (
   <GBPool>
-    <IslesCheck id={40} name="Chunky's Pineapple Cage" region="DK Island" canGetLogic={cage} />
-    </GBPool>
+    <IslesCheck id={40}
+        checkType="Golden Banana"
+        name="Chunky's Pineapple Cage" region="DK Island" canGetLogic={cage} />
+  </GBPool>
   )
 }
 
