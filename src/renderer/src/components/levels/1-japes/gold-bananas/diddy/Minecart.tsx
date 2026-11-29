@@ -10,6 +10,7 @@ const Minecart: React.FC = () => {
     <ToughGoldenBanana>
       <JapesCheck
         id={1013}
+        checkType="Minecart/Race"
         name="Diddy's Minecart"
         region="Japes Caves and Mines"
         canGetLogic={mineGb.in}

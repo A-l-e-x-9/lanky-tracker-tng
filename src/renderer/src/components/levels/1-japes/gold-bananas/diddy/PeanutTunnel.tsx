@@ -8,6 +8,7 @@ return (
 <GBPool>
   <JapesCheck
     id={1012}
+    checkType="Golden Banana"
     name="Diddy's Peanut Tunnel"
     region="Japes Lowlands"
     canGetLogic={canDo.in}
