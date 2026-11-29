@@ -1,5 +1,4 @@
 import ArenaPool from '@renderer/components/pools/Arenas'
-import VanillaArena from '@renderer/components/pools/VanillaArena'
 import { useArena } from '@renderer/hooks/aztec'
 import AztecCheck from '../check'
 
@@ -10,7 +9,7 @@ const VultureArena: React.FC = () => {
 		<AztecCheck
 		  id={2090}
 		  checkType="Crown"
-		  name="The Vulture's Battle Arena"
+		  name="The Necky's Battle Arena"
 		  region="Tiny Temple"
 		  canGetLogic={vulture}
 		/>

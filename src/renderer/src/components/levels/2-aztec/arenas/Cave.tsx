@@ -16,6 +16,7 @@ const hasAllBananaports = useBananaportAll()
     <ArenaPool>
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In front of DK's room in the first tunnel"
         region="Aztec Caves"
         canGetLogic={isBreathing.in}
@@ -23,6 +24,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In DK's room in the first tunnel"
         region="Aztec Caves"
         canGetLogic={canReachDKKasplat.in}
@@ -30,6 +32,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near Chunky's barrel"
         region="Aztec Caves"
         canGetLogic={canReachArea2.in}
@@ -37,6 +40,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Left of the caged GB"
         region="Aztec Caves"
         canGetLogic={canReachArea2.in}
@@ -44,6 +48,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Right of the caged GB"
         region="Aztec Caves"
         canGetLogic={canReachArea2.in}
@@ -51,6 +56,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Behind the caged GB"
         region="Aztec Caves"
         canGetLogic={canReachArea2.in}
@@ -58,6 +64,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Inside DK's quicksand tunnel"
         region="Aztec Caves"
         canGetLogic={canReachQSTunnel.in}
@@ -65,6 +72,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 1, level start"
         region="Aztec Caves"
         canGetLogic={isBreathing.in}
@@ -72,6 +80,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 2, end of the middle tunnel"
         region="Aztec Caves"
         canGetLogic={canReachArea2.in}
@@ -79,6 +88,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 3, at Cranky's"
         region="Aztec Caves"
         canGetLogic={canReachArea2.in}
@@ -86,6 +96,7 @@ const hasAllBananaports = useBananaportAll()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 5, at DK's quicksand tunnel"
         region="Aztec Caves"
         canGetLogic={isBreathing.in && (didGB[2002] || hasAllBananaports)}

@@ -13,6 +13,7 @@ const canReachLavaRoom = useAztecLlamaLava()
     <ArenaPool>
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Right of the Llama, lower"
         region="Llama Temple"
         canGetLogic={canReachLT.in}
@@ -20,6 +21,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Llama Temple entrance"
         region="Llama Temple"
         canGetLogic={canReachLT.in}
@@ -27,6 +29,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Right of the Llama, upper"
         region="Llama Temple"
         canGetLogic={canReachLT.in}
@@ -34,6 +37,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Left of the Llama, upper"
         region="Llama Temple"
         canGetLogic={canReachLT.in}
@@ -41,6 +45,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Left of the Llama, lower"
         region="Llama Temple"
         canGetLogic={canReachLT.in}
@@ -48,6 +53,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Fraternizing with Gene Rayburn"
         region="Llama Temple"
         canGetLogic={canReachLT.in && hasGrapes}
@@ -55,6 +61,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: LT Vanilla Warp 1, entrance left"
         region="Llama Temple"
         canGetLogic={canReachLT.in}
@@ -62,6 +69,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: LT Vanilla Warp 1, near the Match Game studio"
         region="Llama Temple"
         canGetLogic={canReachLT.in}
@@ -69,6 +77,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: LT Vanilla Warp 2, entrance right"
         region="Llama Temple"
         canGetLogic={canReachLT.in}
@@ -76,6 +85,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: LT Vanilla Warp 2, in Tiny's lava room"
         region="Llama Temple"
         canGetLogic={canReachLT.in && hasMiniMonkey}
@@ -83,6 +93,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: DK's quicksand tunnel switch"
         region="Llama Temple"
         canGetLogic={canReachLT.in}
@@ -90,6 +101,7 @@ const canReachLavaRoom = useAztecLlamaLava()
       />
       <AztecCheck
         id={12000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Tiny's lava room"
         region="Llama Temple"
         canGetLogic={canReachLavaRoom.in}

@@ -9,6 +9,7 @@ const AztecCheck: React.FC<LevelCheckProps> = (props) => {
     <>
       <ItemCheck
         id={props.id}
+        checkType={props.checkType}
         name={props.name}
         level="Angry Aztec"
         region={props.region}
