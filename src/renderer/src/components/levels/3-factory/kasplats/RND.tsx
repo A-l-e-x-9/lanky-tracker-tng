@@ -11,6 +11,7 @@ const hasTrombone = useTrombone()
     <KasplatPool>
       <FactoryCheck
         id={53002}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Lanky's Vanilla Location (guarding R&D secrets)"
         region="R&D Room"
         canGetLogic={lankyVanillaKasplat.in}
@@ -18,6 +19,7 @@ const hasTrombone = useTrombone()
       />
       <FactoryCheck
         id={53012}
+        checkType="Kasplat"
         name="Shuffled Kasplat: By the car race entrance"
         region="R&D Room"
         canGetLogic={lankyVanillaKasplat.in}
@@ -25,6 +27,7 @@ const hasTrombone = useTrombone()
       />
       <FactoryCheck
         id={53016}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Ripping his hair out while playing Lanky's damn piano game"
         region="R&D Room"
         canGetLogic={lankyVanillaKasplat.in && hasTrombone}

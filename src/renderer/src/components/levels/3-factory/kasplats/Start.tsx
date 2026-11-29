@@ -10,6 +10,7 @@ const canReach = useFoyerFromStorage()
     <KasplatPool>
       <FactoryCheck
         id={53005}
+        checkType="Kasplat"
         name="Shuffled Kasplat: At the window in front of Snide's"
         region="Factory Start Area"
         canGetLogic={isBreathing.in && canReach.in}

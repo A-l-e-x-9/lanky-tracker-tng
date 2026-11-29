@@ -14,6 +14,7 @@ const hasCoconuts = useCoconut()
     <KasplatPool>
       <FactoryCheck
         id={53003}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Tiny's Vanilla Location (bottom of the pole to the Arcade)"
         region="Storage and Arcade Area"
         canGetLogic={tinyVanillaKasplat.in}
@@ -21,6 +22,7 @@ const hasCoconuts = useCoconut()
       />
       <FactoryCheck
         id={53006}
+        checkType="Kasplat"
         name="Shuffled Kasplat: In front of the Power Hut"
         region="Storage and Arcade Area"
         canGetLogic={canReachHut.in}
@@ -28,6 +30,7 @@ const hasCoconuts = useCoconut()
       />
       <FactoryCheck
         id={53008}
+        checkType="Kasplat"
         name="Shuffled Kasplat: In the Dark Room"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in && hasPrimatePunch}
@@ -35,6 +38,7 @@ const hasCoconuts = useCoconut()
       />
       <FactoryCheck
         id={53011}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Inside the Power Hut"
         region="Storage and Arcade Area"
         canGetLogic={canReachHut.in && hasCoconuts}
