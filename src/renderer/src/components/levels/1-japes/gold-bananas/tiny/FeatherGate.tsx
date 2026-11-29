@@ -8,6 +8,7 @@ return (
 <GBPool>
   <JapesCheck
     id={1031}
+    checkType="Bonus Barrel"
     name="Tiny's Feather Gate Barrel"
     region="Japes Lowlands"
     canGetLogic={canDo.in}

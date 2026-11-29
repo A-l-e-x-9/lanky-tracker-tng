@@ -8,6 +8,7 @@ const HiveInside: React.FC = () => {
   <GBPool>
     <JapesCheck
       id={1033}
+      checkType="Golden Banana"
       name="Inside Tiny's Hive"
       region="Hive Area"
       canGetLogic={hiveGb.in}
