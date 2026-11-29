@@ -15,6 +15,7 @@ const hasTiny = useTiny()
     <ArenaPool>
       <IslesCheck
         id={10005}
+        checkType="Crown"
         name="Shuffled Battle Arena: Under Lanky's Castle Lobby barrel"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCastleLobby.in && hasBoulderTech && hasBalloon}
@@ -22,6 +23,7 @@ const hasTiny = useTiny()
       />
       <IslesCheck
         id={10060}
+        checkType="Crown"
         name="Shuffled Battle Arena: Behind Castle Lobby entrance"
         region="Caves-Helm Lobbies"
         canGetLogic={isBreathing && canGetInCastleLobby.in}
@@ -29,6 +31,7 @@ const hasTiny = useTiny()
       />
       <IslesCheck
         id={10061}
+        checkType="Crown"
         name="Shuffled Battle Arena: To the right of the Castle Lobby entrance"
         region="Caves-Helm Lobbies"
         canGetLogic={isBreathing && canGetInCastleLobby.in}
@@ -36,6 +39,7 @@ const hasTiny = useTiny()
       />
       <IslesCheck
         id={10062}
+        checkType="Crown"
         name="Shuffled Battle Arena: To the left of the Castle DK Portal"
         region="Caves-Helm Lobbies"
         canGetLogic={isBreathing && canGetInCastleLobby.in}

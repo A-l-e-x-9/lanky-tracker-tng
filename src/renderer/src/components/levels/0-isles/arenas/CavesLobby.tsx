@@ -14,6 +14,7 @@ const canGetInCavesKasplat = useCavesKasplat()
     <ArenaPool>
       <IslesCheck
         id={10057}
+        checkType="Crown"
         name="Shuffled Battle Arena: To the right of the Caves DK Portal"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCavesLobby.in}
@@ -21,6 +22,7 @@ const canGetInCavesKasplat = useCavesKasplat()
       />
       <IslesCheck
         id={10058}
+        checkType="Crown"
         name="Shuffled Battle Arena: Diddy's ledge in Caves Lobby"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCavesLobby.in && hasJetbarrel}
@@ -28,6 +30,7 @@ const canGetInCavesKasplat = useCavesKasplat()
       />
       <IslesCheck
         id={10059}
+        checkType="Crown"
         name="Shuffled Battle Arena: Caves Lobby boulder room"
         region="Caves-Helm Lobbies"
         canGetLogic={canGetInCavesKasplat.in}
