@@ -10,6 +10,7 @@ const isBreathing = useGeneralThing()
     <BalloonPool>
       <FactoryCheck
         id={36900}
+        checkType="Balloon"
         name="DK's balloon at Cranky's and Candy's"
         region="Storage and Arcade Area"
         canGetLogic={isBreathing.in && hasAGun}

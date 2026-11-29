@@ -11,6 +11,7 @@ const hasAGun = useAnyGun()
     <BalloonPool>
       <FactoryCheck
         id={36912}
+        checkType="Balloon"
         name="Chunky's balloon at the top of the hatch to Prod Room"
         region="Factory Start Area"
         canGetLogic={isBreathing.in && canReach.in && hasAGun}

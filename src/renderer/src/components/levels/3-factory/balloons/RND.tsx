@@ -13,6 +13,7 @@ const canReachToyMonster = useChunkyKaijuGb()
     <BalloonPool>
       <FactoryCheck
         id={36902}
+        checkType="Balloon"
         name="DK's balloon at the hatch to his power hut"
         region="R&D Room"
         canGetLogic={canReachTesting.in && hasAGun}
@@ -20,6 +21,7 @@ const canReachToyMonster = useChunkyKaijuGb()
       />
       <FactoryCheck
         id={36903}
+        checkType="Balloon"
         name="Diddy's balloon 0 in his pincode room"
         region="R&D Room"
         canGetLogic={canReachTesting.in && hasGuitar && hasAGun}
@@ -27,6 +29,7 @@ const canReachToyMonster = useChunkyKaijuGb()
       />
       <FactoryCheck
         id={36904}
+        checkType="Balloon"
         name="Diddy's balloon 1 in his pincode room"
         region="R&D Room"
         canGetLogic={canReachTesting.in && hasGuitar && hasAGun}
@@ -34,6 +37,7 @@ const canReachToyMonster = useChunkyKaijuGb()
       />
       <FactoryCheck
         id={36905}
+        checkType="Balloon"
         name="Diddy's balloon 2 in his pincode room"
         region="R&D Room"
         canGetLogic={canReachTesting.in && hasGuitar && hasAGun}
@@ -41,6 +45,7 @@ const canReachToyMonster = useChunkyKaijuGb()
       />
       <FactoryCheck
         id={36906}
+        checkType="Balloon"
         name="Lanky's balloon at that damn piano game"
         region="R&D Room"
         canGetLogic={canReachTesting.in && hasTrombone && hasAGun}
@@ -48,6 +53,7 @@ const canReachToyMonster = useChunkyKaijuGb()
       />
       <FactoryCheck
         id={36914}
+        checkType="Balloon"
         name="Chunky's balloon in the Toy Monster's room"
         region="R&D Room"
         canGetLogic={canReachToyMonster.in && hasAGun}

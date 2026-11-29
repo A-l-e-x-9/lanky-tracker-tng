@@ -12,6 +12,7 @@ const isBreathing = useGeneralThing()
     <BalloonPool>
       <FactoryCheck
         id={36907}
+        checkType="Balloon"
         name="Lanky's balloon in DK's crusher"
         region="Prod Room"
         canGetLogic={prodRoomOn.in && hasAGun}
@@ -19,6 +20,7 @@ const isBreathing = useGeneralThing()
       />
       <FactoryCheck
         id={36908}
+        checkType="Balloon"
         name="Lanky's balloon at Prod Room's Troff 'n' Scoff portal"
         region="Prod Room"
         canGetLogic={upperProd.in && hasAGun}
@@ -26,6 +28,7 @@ const isBreathing = useGeneralThing()
       />
       <FactoryCheck
         id={36911}
+        checkType="Balloon"
         name="Tiny's balloon at Middle Prod"
         region="Prod Room"
         canGetLogic={isBreathing.in && hasAGun}

@@ -10,6 +10,7 @@ const hasAGun = useAnyGun()
     <BalloonPool>
       <FactoryCheck
         id={36901}
+        checkType="Balloon"
         name="DK's balloon at his number game"
         region="Testing Room"
         canGetLogic={canReachTesting.in && hasAGun}
@@ -17,6 +18,7 @@ const hasAGun = useAnyGun()
       />
       <FactoryCheck
         id={36909}
+        checkType="Balloon"
         name="Tiny's balloon at Snide's"
         region="Testing Room"
         canGetLogic={canReachTesting.in && hasAGun}
@@ -24,6 +26,7 @@ const hasAGun = useAnyGun()
       />
       <FactoryCheck
         id={36910}
+        checkType="Balloon"
         name="Tiny's balloon at Funky's"
         region="Testing Room"
         canGetLogic={canReachTesting.in && hasAGun}
@@ -31,6 +34,7 @@ const hasAGun = useAnyGun()
       />
       <FactoryCheck
         id={36913}
+        checkType="Balloon"
         name="Chunky's balloon at the hatch above Snide's"
         region="Testing Room"
         canGetLogic={canReachTesting.in && hasAGun}
