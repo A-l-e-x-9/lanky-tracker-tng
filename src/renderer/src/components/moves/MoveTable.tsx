@@ -256,7 +256,7 @@ const MoveTable = (): JSX.Element => {
       />
       <div className={`count-icon ${bpSeed}`} style={{ cursor: `not-allowed` }}>
           <img width={32} alt="Total number of Blueprints" title="Total number of Blueprints" src={lankyBpIcon} style={{ filter: `grayscale(${bpTotal != 0 ? '0' : '1'})` }} />
-          <span style={{ color: `#ff0000`, fontSize: `18px` }}>{bpTotal}</span>
+          <span style={{ color: `#ff0000` }}>{bpTotal}</span>
       </div>
       <SimpleIcon
         storeKey="climbing"

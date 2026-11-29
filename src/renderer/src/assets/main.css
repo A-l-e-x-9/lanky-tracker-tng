@@ -75,29 +75,11 @@ a:link {color: #00ffff;}
 a:visited {color: #008080;}
 a:hover {color: #ffffff;}
 
-code {
-  font-weight: 600;
-  padding: 3px 5px;
-  border-radius: 2px;
-  background-color: var(--color-background-mute);
-  font-family: monospace;
-  font-size: 85%;
-}
-
 #root {
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
-}
-
-.text {
-  font-size: 28px;
-  color: var(--ev-c-text-1);
-  font-weight: 700;
-  text-align: center;
-  margin: 0 10px;
-  padding: 16px 0;
 }
 
 main {
@@ -201,22 +183,18 @@ main > article:last-child {
 
 .check-icon {font-size: 1.5em;}
 
-.count-icon > span {
+.count-icon > span, .simple-icon > span {
   position: absolute;
   left: 0px;
-  color: gold;
   background-color: black;
   font-weight: bold;
-  font-size: 12px;
 }
 
+.count-icon > span {
+  color: gold;
+}
 .simple-icon > span {
-  position: absolute;
-  left: 0px;
   color: red;
-  background-color: black;
-  font-weight: bold;
-  font-size: 12px;
 }
 .simple-icon.have > span {
   color: green;
@@ -337,9 +315,3 @@ main .grid {
 .all-bosses {background-color: #800000;}
 
 .shop-shuffler, .lzr-shuffler, .portal-shuffler, .locked-wrinkly, .slam-shuffler {display: none;}
-
-@media (max-width: 720px) {
-  .text {
-    font-size: 20px;
-  }
-}
