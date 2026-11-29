@@ -622,7 +622,7 @@ const tips = [
   "TIP: The official Nintendo Player's Guide claims that you need Primate Punch for the cancer that is Dogadon 2. Doing that will likely give Chunky a 2,300°F lava bath. The game seems to want to track raw number of hits, so Chunky's ordinary standing B move will do the job.",
   "TIP: The original game only expects you to get Keys 3 and 8 to complete it.",
   "TIP: If a Kong died in a seed with &quot;Irondonk&quot; on, you were never able to use that Kong again except in some specific circumstances. In Season 6, it was replaced with the &quot;Kong Death Wipes File&quot; option.",
-  "TIP: Taking down the Blast-O-Matic in Helm causes the timer to freeze on a Helm Hurry seed, essentially making it a win condition.",
+  "TIP: Taking down the Blast-O-Matic in Helm causes the timer to freeze on a Helm Hurry seed, essentially making it a win condition. If you set the Helm start to &quot;Skip All&quot;, you will start the seed with the timer at zero, causing you to have essentially beaten the seed by doing nothing.",
   "TIP: ~kill the wabbit, kill the wabbit, kill the wabbit!~~~",
   "TIP: One of the four DK Coins you need to win &quot;Stash Snoop&quot; is right behind you.",
   "TIP: Setting a check to &quot;No Item&quot; in the Plandomizer can pre-open anything that check would make available. For example, setting &quot;Free the Seal&quot; to &quot;No Item&quot; makes the Seal Race available to you immediately.",
@@ -55232,7 +55232,7 @@ const CountSelector = (props) => {
           title: props.title
         }
       ) : /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { height: 24, alt: props.title, title: props.title, src: imgUrl, style: { filter: `grayscale(${num != 0 ? "0" : "1"})` } }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { width: 32, alt: props.title, title: props.title, src: imgUrl, style: { filter: `grayscale(${num != 0 ? "0" : "1"})` } }),
         /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: num })
       ] })
     }
@@ -55251,7 +55251,7 @@ const SimpleIcon = (props) => {
       {
         alt: props.title,
         title: props.title,
-        width: 24,
+        width: 32,
         src: props.imgUrl,
         style: { filter: `grayscale(${value ? "0" : "1"})` }
       }
@@ -55306,7 +55306,7 @@ const SlamSelector = () => {
   return /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "slam-icon moves-slam", children: /* @__PURE__ */ jsxRuntimeExports.jsx(
     "img",
     {
-      height: 24,
+      width: 32,
       alt: slamName(slam),
       title: slamName(slam),
       src: slamToIcon(slam),
@@ -55926,7 +55926,7 @@ const BossSelector = ({ storeKey }) => {
       "img",
       {
         title: bossTitle,
-        height: 24,
+        width: 32,
         src: bossToIcon(boss),
         onClick: handleNextBoss,
         onContextMenu: handlePrevBoss,
@@ -56032,8 +56032,7 @@ const EndingSelector = (props) => {
   return /* @__PURE__ */ jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(
     "img",
     {
-      height: 24,
-      width: 24,
+      width: 32,
       className: "simple-icon",
       src: currImg(endingChar),
       onClick: handleNext,
@@ -56107,8 +56106,7 @@ const RoolSelector = (props) => {
   return /* @__PURE__ */ jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(
     "img",
     {
-      height: 24,
-      width: 24,
+      width: 32,
       className: "simple-icon",
       src: currPhaseImg(endingPhase2),
       onClick: handleNext,
@@ -56201,7 +56199,7 @@ const SimpleKey = (props) => {
   return /* @__PURE__ */ jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(
     "img",
     {
-      height: 24,
+      width: 32,
       src: keyIcon,
       style: { filter: `grayscale(${value ? "0" : "1"})`, background: `${keysRequired ? "#800000" : kRoolsChallenge ? "#800000" : "none"}` },
       onClick: () => setKey(props.keyNum, !value)
@@ -56307,7 +56305,7 @@ const LevelSelector = ({ storeKey }) => {
     {
       alt: levelTitle,
       title: levelTitle,
-      height: 24,
+      height: 32,
       src: levelToIcon(level),
       onClick: handleNextLevel,
       onContextMenu: handlePrevLevel,
@@ -56572,7 +56570,7 @@ const BananaportSelector = () => {
     "img",
     {
       className: "simple-icon",
-      height: 24,
+      width: 32,
       title: bananaport == 0 ? "None" : bananaport == 1 ? "DK Isles only" : "All",
       src: portToIcon$1(bananaport),
       onClick: handleNextLevel,
@@ -56661,7 +56659,7 @@ const HelmDoorSelector1 = () => {
       "img",
       {
         className: "simple-icon",
-        height: 24,
+        width: 32,
         title: helmItem1 == 1 ? "Golden Bananas" : helmItem1 == 2 ? "Blueprints" : helmItem1 == 3 ? "Company Coins" : helmItem1 == 4 ? "Keys" : helmItem1 == 5 ? "Banana Medals" : helmItem1 == 6 ? "Battle Arena Crowns" : helmItem1 == 7 ? "Banana Fairies" : helmItem1 == 8 ? "Rainbow Coins" : helmItem1 == 9 ? "The Bean™" : helmItem1 == 10 ? "Pearls" : "Door already opened",
         src: itemToIcon(helmItem1),
         onClick: handleNextItem,
@@ -56705,7 +56703,7 @@ const HelmDoorSelector2 = () => {
       "img",
       {
         className: "simple-icon",
-        height: 24,
+        width: 32,
         title: helmItem2 == 1 ? "Golden Bananas" : helmItem2 == 2 ? "Blueprints" : helmItem2 == 3 ? "Company Coins" : helmItem2 == 4 ? "Keys" : helmItem2 == 5 ? "Banana Medals" : helmItem2 == 6 ? "Battle Arena Crowns" : helmItem2 == 7 ? "Banana Fairies" : helmItem2 == 8 ? "Rainbow Coins" : helmItem2 == 9 ? "The Bean™" : helmItem2 == 10 ? "Pearls" : "Door already opened",
         src: itemToIcon(helmItem2),
         onClick: handleNextItem,
@@ -56766,7 +56764,7 @@ const SimpleRadioIcon = (props) => {
       {
         alt: props.title,
         title: props.title,
-        width: 24,
+        width: 32,
         src: props.imgUrl,
         style: { filter: `grayscale(${value ? "0" : "1"})` }
       }
@@ -60178,8 +60176,7 @@ const SwitchsanitySwitch = (props) => {
   return /* @__PURE__ */ jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(
     "img",
     {
-      height: 24,
-      width: 24,
+      width: 32,
       className: "simple-icon",
       src: props.images[setting],
       onClick: handleNextLevel,
@@ -60628,7 +60625,7 @@ const TaskSelector = ({ storeKey }) => {
     {
       alt: taskTitle,
       title: taskTitle,
-      height: 24,
+      width: 32,
       src: taskToIcon(task),
       onClick: handleNextTask,
       onContextMenu: handlePrevTask,
