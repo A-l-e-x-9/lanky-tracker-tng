@@ -28,6 +28,7 @@ import BoulderLocations from './boulders'
 import ShuffledKasplats from './kasplats/Shuffled'
 import Area1Boxes from './breakable/Area1'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
+import ForestBalloons from './balloons'
 
 const ClassicChecks: React.FC = () => {
 const isFairySeed = useKRoolKontracts('Fairies') ? 'foolish' : ''

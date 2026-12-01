@@ -7,6 +7,7 @@ import ForestBlast from '../gold-bananas/dk/Blast'
 import ChunkyKasplat from '../kasplats/Chunky'
 import TinyKasplat from '../kasplats/Tiny'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
+import { Area3 as Area3Balloons } from '../balloons/Area3'
 
 const MushExteriorChecks: React.FC = () => {
 const isBlueprintSeed = useKRoolKontracts('Blueprints') ? 'foolish' : ''
@@ -25,6 +26,7 @@ return (
   </div>
   <div className="grid">
     <MushExteriorEnemies />
+    <Area3Balloons />
   </div>
   </>
 )

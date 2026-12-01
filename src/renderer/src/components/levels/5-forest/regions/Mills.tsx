@@ -19,6 +19,7 @@ import MillBackKeg from '../boulders/MillBackKeg'
 import MillFrontKeg1 from '../boulders/MillFrontKeg1'
 import MillFrontKeg2 from '../boulders/MillFrontKeg2'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
+import { Area1 as Area1Balloons } from '../balloons/Area1'
 
 const MillsChecks: React.FC = () => {
 const isFairySeed = useKRoolKontracts('Fairies') ? 'foolish' : ''
@@ -50,6 +51,7 @@ return (
     <LankyMill />
     <SpiderBoss />
     <MillsEnemies />
+    <Area1Balloons />
   </div>
   <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
     <DkKasplat />
