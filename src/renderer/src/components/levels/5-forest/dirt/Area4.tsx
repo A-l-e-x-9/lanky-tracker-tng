@@ -1,98 +1,91 @@
-import CratePool from '@renderer/components/pools/Crates'
+import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
 import { useForestOwl, useTinyAntGb } from '@renderer/hooks/forest'
-import { useShuffleCrates } from '@renderer/hooks/settings'
-import { useRocket } from '@renderer/hooks/kongs'
+import { useShuffleDirt } from '@renderer/hooks/settings'
+import { useShockwave, useRocket } from '@renderer/hooks/kongs'
 import ForestCheck from '../check'
 
 const Shuffled: React.FC = () => {
+const hasShockwave = useShockwave()
 const hasJetbarrel = useRocket()
 const canReachArea4 = useForestOwl()
 const canReachStump = useTinyAntGb()
   return (
-    <CratePool>
+    <RainbowCoinPool>
       <ForestCheck
-        id={25035}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Behind the Rabbit"
+        id={35035}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Behind the Rabbit"
         region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
+        canGetLogic={canReachArea4.in && hasShockwave}
+        canGetBreak={canReachArea4.out && hasShockwave}
       />
       <ForestCheck
-        id={25036}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Next to the Rabbit's house"
+        id={35036}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Next to the Rabbit's house"
         region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
+        canGetLogic={canReachArea4.in && hasShockwave}
+        canGetBreak={canReachArea4.out && hasShockwave}
       />
       <ForestCheck
-        id={25037}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Under the big tree"
+        id={35037}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Under the big tree"
         region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
+        canGetLogic={canReachArea4.in && hasShockwave}
+        canGetBreak={canReachArea4.out && hasShockwave}
       />
       <ForestCheck
-        id={25038}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Also under the big tree"
+        id={35038}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Also under the big tree"
         region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
+        canGetLogic={canReachArea4.in && hasShockwave}
+        canGetBreak={canReachArea4.out && hasShockwave}
       />
       <ForestCheck
-        id={25039}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Vanilla Crate 3 (near the big tree)"
+        id={35039}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near the big tree"
         region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
+        canGetLogic={canReachArea4.in && hasShockwave}
+        canGetBreak={canReachArea4.out && hasShockwave}
       />
       <ForestCheck
-        id={25040}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Near the big tree's Jetbarrel"
+        id={35040}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near the big tree's Jetbarrel"
         region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
+        canGetLogic={canReachArea4.in && hasShockwave}
+        canGetBreak={canReachArea4.out && hasShockwave}
       />
       <ForestCheck
-        id={25041}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Grass near the big tree's Jetbarrel"
+        id={35042}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Top of the big tree"
         region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
+        canGetLogic={canReachArea4.in && hasJetbarrel && hasShockwave}
+        canGetBreak={canReachArea4.out && hasJetbarrel && hasShockwave}
       />
       <ForestCheck
-        id={25042}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Top of the big tree"
+        id={35051}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Vanilla Warp 4, at the big tree"
         region="Forest Area 4"
-        canGetLogic={canReachArea4.in && hasJetbarrel}
-        canGetBreak={canReachArea4.out && hasJetbarrel}
+        canGetLogic={canReachArea4.in && hasShockwave}
+        canGetBreak={canReachArea4.out && hasShockwave}
       />
       <ForestCheck
-        id={25051}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Vanilla Warp 4, at the big tree"
+        id={35054}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Inside the tree stump"
         region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
+        canGetLogic={canReachStump.in && hasShockwave}
+        canGetBreak={canReachStump.out && hasShockwave}
       />
-      <ForestCheck
-        id={25054}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Inside the tree stump"
-        region="Forest Area 4"
-        canGetLogic={canReachStump.in}
-        canGetBreak={canReachStump.out}
-      />
-    </CratePool>
+    </RainbowCoinPool>
   )
 }
 
-const Area4Crates: React.FC = () => (useShuffleCrates() ? <Shuffled /> : null)
-export default Area4Crates
+const Area4Dirt: React.FC = () => (useShuffleDirt() ? <Shuffled /> : null)
+export default Area4Dirt
