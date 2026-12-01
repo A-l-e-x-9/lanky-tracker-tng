@@ -1,21 +1,11 @@
 import CratePool from '@renderer/components/pools/Crates'
-import { useGeneralThing, useArena, useForestBean, useForestDay, useForestNight, useForestMushroomRoof, useForestOwl, useForestMushroomTop, useTinyAntGb, useSlamForest, useForestBarn, useForestSpiderBoss, useLankyMushGb } from '@renderer/hooks/forest'
+import { useGeneralThing, useForestMushroomRoof, useForestOwl, useForestMushroomTop, useTinyAntGb, useSlamForest, useForestBarn, useForestSpiderBoss, useLankyMushGb } from '@renderer/hooks/forest'
 import { useShuffleCrates } from '@renderer/hooks/settings'
-import { useTwirl, useClimbing, useRocket, useChunky, useBalloon, useDiddy, usePunch, useDk } from '@renderer/hooks/kongs'
+import { useChunky, useBalloon, useDiddy, usePunch, useDk } from '@renderer/hooks/kongs'
 import ForestCheck from '../check'
-import Area3Crates from './Area3'
-import MushInteriorCrates from './Area3Inside'
-import Area4Crates from './Area4'
 
 const Shuffled: React.FC = () => {
 const isBreathing = useGeneralThing()
-const canReachVanillaArena = useArena()
-const canPlantBean = useForestBean()
-const isDay = useForestDay()
-const isNight = useForestNight()
-const isHinaKagiyama = useTwirl()
-const hasClimbing = useClimbing()
-const hasJetbarrel = useRocket()
 const hasChunky = useChunky()
 const canReachTopOfShroom = useForestMushroomRoof()
 const canReachArea4 = useForestOwl()
