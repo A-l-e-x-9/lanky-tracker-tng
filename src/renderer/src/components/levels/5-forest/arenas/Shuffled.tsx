@@ -1,5 +1,4 @@
 import ArenaPool from '@renderer/components/pools/Arenas'
-import ForestCheck from '../check'
 import CenterArenas from './Center'
 import MillsArenas from './Mills'
 import BeanstalkArenas from './Beanstalk'
