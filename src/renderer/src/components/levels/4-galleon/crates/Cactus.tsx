@@ -8,6 +8,7 @@ return (
   <CratePool>
       <GalleonCheck
         id={4060}
+        checkType="Melon Crate"
         name="Melon Crate in Front of Funky's"
         region="Shipyard Outskirts"
         canGetLogic={canDo.in}
