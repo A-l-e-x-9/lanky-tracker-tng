@@ -6,6 +6,7 @@ const ShuffledKasplats: React.FC = () => {
   return (
     <KasplatPool>
     <CentralKasplats />
+    <Area1Kasplats />
       <ForestCheck
         id={55001}
         checkType="Kasplat"
@@ -37,14 +38,6 @@ const ShuffledKasplats: React.FC = () => {
         region="Forest Area 3"
         canGetLogic={chunkyVanillaKasplat.in}
         canGetBreak={chunkyVanillaKasplat.out}
-      />
-      <ForestCheck
-        id={55006}
-        checkType="Kasplat"
-        name="Shuffled Kasplat: Trying to plant The Bean™"
-        region="Forest Area 2"
-        canGetLogic={canPlantTheBean.in}
-        canGetBreak={canPlantTheBean.out}
       />
       <ForestCheck
         id={55007}

@@ -4,6 +4,7 @@ import BeanstalkChecks from './Beanstalk'
 import BeanstalkArenas from '../arenas/Beanstalk'
 import Area2Crates from '../crates/Area2'
 import Area2Dirt from '../dirt/Area2'
+import Area2Kasplats from '../kasplats/Area2'
 import BossCheck from '../boss'
 import ChunkyMedal from '../medals/ChunkyMedal'
 import DiddyMedal from '../medals/DiddyMedal'
@@ -36,6 +37,7 @@ import MillsChecks from './Mills'
 import MillsArenas from '../arenas/Mills'
 import Area1Crates from '../crates/Area1'
 import Area1Dirt from '../dirt/Area1'
+import Area1Kasplats from '../kasplats/Area1'
 import MillsFairies from '../fairies/Mills'
 import Area1Boxes from '../breakable/Area1'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
@@ -75,11 +77,17 @@ return (
   <div className={`grid ${isFairySeed && fairiesInRotation}`}>
     <MillsFairies />
   </div>
+  <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
+    <Area1Kasplats />
+  </div>
   <div className="grid">
     <BeanstalkChecks />
     <BeanstalkArenas />
     <Area2Crates />
     <Area2Dirt />
+  </div>
+  <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
+    <Area2Kasplats />
   </div>
     <MushExteriorChecks />
   <div className="grid">
