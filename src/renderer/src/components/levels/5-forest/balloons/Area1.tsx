@@ -1,15 +1,18 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import ForestCheck from '../check'
-import { usePlayForest, useForestDay, useFrontMillPortal, useSlamForest } from '@renderer/hooks/forest'
-import { useCoconut, useSlam } from '@renderer/hooks/kongs'
+import { usePlayForest, useForestDay, useForestNight, useFrontMillPortal, useSlamForest, useDaySwitch, useNightSwitch } from '@renderer/hooks/forest'
+import { useCoconut, useSlam, usePeanut, useClimbing } from '@renderer/hooks/kongs'
 
 const Area1: React.FC = () => {
 const isBreathing = usePlayForest()
 const hasCoconuts = useCoconut()
-const isDay = useForestDay()
+const isDay = useForestDay() && useDaySwitch()
+const isNight = useForestNight() && useNightSwitch()
 const hasFrontMillDKPortal = useFrontMillPortal()
 const canSlamBox = useSlam()          //have to do this stupid bullshit
 const canSlamSwitch = useSlamForest() //to account for the possibility of you having Forest's slam level set to "No Slam" in Front Mill
+const hasPeanuts = usePeanut()
+const hasClimbing = useClimbing()
   return (
     <BalloonPool>
       <ForestCheck
@@ -41,16 +44,16 @@ const canSlamSwitch = useSlamForest() //to account for the possibility of you ha
         checkType="Balloon"
         name="Diddy's balloon in the Winch Room"
         region="Forest Area 1"
-        canGetLogic={isBreathing.in && canReachWinchRoom.in && hasPeanuts}
-        canGetBreak={isBreathing.out && canReachWinchRoom.out && hasPeanuts}
+        canGetLogic={isBreathing.in && isNight.in && hasClimbing && canSlamSwitch && hasPeanuts}
+        canGetBreak={isBreathing.out && isNight.out && hasClimbing && canSlamSwitch && hasPeanuts}
       />
       <ForestCheck
         id={56907}
         checkType="Balloon"
         name="Tiny's balloon behind Thornvine Barn"
         region="Forest Area 1"
-        canGetLogic={canReachThornvine.in && hasFeathers}
-        canGetBreak={canReachThornvine.out && hasFeathers}
+        canGetLogic={isBreathing.in && isNight.in && hasFeathers}
+        canGetBreak={isBreathing.out && isNight.out && hasFeathers}
       />
     </BalloonPool>
   )
