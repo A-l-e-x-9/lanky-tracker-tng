@@ -1,4 +1,4 @@
-import RainbowCoinPool from '@renderer/components/pools/RainbowCoin'
+import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
 import { useBeanDirt, useForestBean, useForestNight, useNightSwitch } from '@renderer/hooks/forest'
 import { useShuffleDirt } from '@renderer/hooks/settings'
 import { useShockwave } from '@renderer/hooks/kongs'

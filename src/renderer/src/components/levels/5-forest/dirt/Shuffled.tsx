@@ -1,14 +1,18 @@
 import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
-import { useGeneralDirt, useArena, useForestBean, useForestNight, useForestMushroomRoof, useForestOwl, useForestMushroomTop, useTinyAntGb, useSlamForest, useLankyMushGb, useBeanDirt } from '@renderer/hooks/forest'
+import { useGeneralDirt, useArena, useForestMushroomRoof, useForestOwl, useForestMushroomTop, useTinyAntGb, useSlamForest, useLankyMushGb } from '@renderer/hooks/forest'
 import { useShockwave, useTwirl, useClimbing, useRocket, useChunky, useDk } from '@renderer/hooks/kongs'
 import ForestCheck from '../check'
+import CentralDirt from './Central'
+import Area1Dirt from './Area1'
+import Area2Dirt from './Area2'
+import Area3Dirt from './Area3'
+import MushInteriorDirt from './Area3Inside'
+import Area4Dirt from './Area4'
 
 const ShuffledDirt: React.FC = () => {
 const isBreathing = useGeneralDirt()
 const hasShockwave = useShockwave()
 const canReachVanillaArena = useArena()
-const canPlantBean = useForestBean()
-const isNight = useForestNight()
 const isHinaKagiyama = useTwirl()
 const hasClimbing = useClimbing()
 const hasJetbarrel = useRocket()
@@ -20,57 +24,14 @@ const canReachStump = useTinyAntGb()
 const hasSlam = useSlamForest()
 const hasDK = useDk()
 const canReachLankysShroomTopGBs = useLankyMushGb()
-const canDoVanillaDirt1 = useBeanDirt()
   return (
     <RainbowCoinPool>
-      <ForestCheck
-        id={35000}
-        checkType="Rainbow Coin"
-        name="Shuffled Dirt Patch: Just under the top of the Giant Mushroom"
-        region="Forest Area 3"
-        canGetLogic={canReachVanillaArena.in && hasShockwave}
-        canGetBreak={canReachVanillaArena.out && hasShockwave}
-      />
-      <ForestCheck
-        id={35029}
-        checkType="Rainbow Coin"
-        name="Shuffled Dirt Patch: Near the Giant Mushroom"
-        region="Forest Area 3"
-        canGetLogic={isBreathing.in}
-        canGetBreak={isBreathing.out}
-      />
-      <ForestCheck
-        id={35031}
-        checkType="Rainbow Coin"
-        name="Shuffled Dirt Patch: At the ladder to DK's Baboon Blast pad"
-        region="Forest Area 3"
-        canGetLogic={isBreathing.in && (hasClimbing || hasJetbarrel)}
-        canGetBreak={isBreathing.out && (hasChunky || isHinaKagiyama)}
-      />
-      <ForestCheck
-        id={35032}
-        checkType="Rainbow Coin"
-        name="Shuffled Dirt Patch: Near DK's Baboon Blast pad"
-        region="Forest Area 3"
-        canGetLogic={isBreathing.in && hasClimbing}
-        canGetBreak={isBreathing.out && hasJetbarrel}
-      />
-      <ForestCheck
-        id={35033}
-        checkType="Rainbow Coin"
-        name="Shuffled Dirt Patch: Above ladder past DK's Baboon Blast pad"
-        region="Forest Area 3"
-        canGetLogic={isBreathing.in && hasClimbing}
-        canGetBreak={isBreathing.out && hasJetbarrel}
-      />
-      <ForestCheck
-        id={35034}
-        checkType="Rainbow Coin"
-        name="Shuffled Dirt Patch: Top of the Giant Mushroom"
-        region="Forest Area 3"
-        canGetLogic={canReachTopOfShroom.in && hasShockwave}
-        canGetBreak={canReachTopOfShroom.out && hasShockwave}
-      />
+      <CentralDirt />
+      <Area1Dirt />
+      <Area2Dirt />
+      <Area3Dirt />
+      <MushInteriorDirt />
+      <Area4Dirt />
       <ForestCheck
         id={35035}
         checkType="Rainbow Coin"
@@ -128,36 +89,12 @@ const canDoVanillaDirt1 = useBeanDirt()
         canGetBreak={canReachArea4.out && hasJetbarrel && hasShockwave}
       />
       <ForestCheck
-        id={35049}
-        checkType="Rainbow Coin"
-        name="Shuffled Dirt Patch: Vanilla Warp 3, bottom of the Giant Mushroom"
-        region="Forest Area 3"
-        canGetLogic={isBreathing.in}
-        canGetBreak={isBreathing.out}
-      />
-      <ForestCheck
         id={35051}
         checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 4, at the big tree"
         region="Forest Area 4"
         canGetLogic={canReachArea4.in && hasShockwave}
         canGetBreak={canReachArea4.out && hasShockwave}
-      />
-      <ForestCheck
-        id={35052}
-        checkType="Rainbow Coin"
-        name="Shuffled Dirt Patch: Vanilla Warp 5, bottom of the Giant Mushroom"
-        region="Forest Area 3"
-        canGetLogic={isBreathing.in}
-        canGetBreak={isBreathing.out}
-      />
-      <ForestCheck
-        id={35053}
-        checkType="Rainbow Coin"
-        name="Shuffled Dirt Patch: Vanilla Warp 5, top of the Giant Mushroom"
-        region="Forest Area 3"
-        canGetLogic={canGetNearTopOfShroom.in && hasShockwave}
-        canGetBreak={canGetNearTopOfShroom.out && hasShockwave}
       />
       <ForestCheck
         id={35054}
