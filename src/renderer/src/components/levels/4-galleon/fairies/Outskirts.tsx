@@ -14,6 +14,7 @@ const canReachSub = useTinySubGb()
     <FairyPool>
       <GalleonCheck
         id={44006}
+        checkType="Fairy"
         name="Shuffled Fairy: Underwater between 5DS and 2DS"
         region="Shipyard Outskirts"
         canGetLogic={canReachOutskirts.in && hasDiving.in && hasCam}
@@ -21,6 +22,7 @@ const canReachSub = useTinySubGb()
       />
       <GalleonCheck
         id={44007}
+        checkType="Fairy"
         name="Shuffled Fairy: Underwater between 5DS and Candy's"
         region="Shipyard Outskirts"
         canGetLogic={canReachOutskirts.in && hasDiving.in && hasCam}
@@ -28,6 +30,7 @@ const canReachSub = useTinySubGb()
       />
       <GalleonCheck
         id={44008}
+        checkType="Fairy"
         name="Shuffled Fairy: At the &quot;cactus&quot;"
         region="Shipyard Outskirts"
         canGetLogic={canReachOutskirts.in && hasCam}
@@ -35,6 +38,7 @@ const canReachSub = useTinySubGb()
       />
       <GalleonCheck
         id={44014}
+        checkType="Fairy"
         name="Shuffled Fairy: In Tiny's 2DS room"
         region="Shipyard Outskirts"
         canGetLogic={canReachTiny2DS.in && hasCam}
@@ -42,6 +46,7 @@ const canReachSub = useTinySubGb()
       />
       <GalleonCheck
         id={44015}
+        checkType="Fairy"
         name="Shuffled Fairy: In the Foghorn"
         region="Shipyard Outskirts"
         canGetLogic={canReachSub.in && hasCam}

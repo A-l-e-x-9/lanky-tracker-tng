@@ -16,6 +16,7 @@ const Shuffled: React.FC = () => {
     <FairyPool>
       <GalleonCheck
         id={44009}
+        checkType="Fairy"
         name="Shuffled Fairy: At the Lighthouse"
         region="Lighthouse Area"
         canGetLogic={canReachLighthouse.in && hasCam}
@@ -23,6 +24,7 @@ const Shuffled: React.FC = () => {
       />
       <GalleonCheck
         id={44010}
+        checkType="Fairy"
         name="Shuffled Fairy: Puking in Chunky's ship"
         region="Lighthouse Area"
         canGetLogic={canReachChunkyShip.in && hasCam}
@@ -30,6 +32,7 @@ const Shuffled: React.FC = () => {
       />
       <GalleonCheck
         id={44011}
+        checkType="Fairy"
         name="Shuffled Fairy: Top of the inside of DK's lighthouse"
         region="Lighthouse Area"
         canGetLogic={canGoInLighthouse.in && hasClimbing && hasCam}
@@ -37,6 +40,7 @@ const Shuffled: React.FC = () => {
       />
       <GalleonCheck
         id={44012}
+        checkType="Fairy"
         name="Shuffled Fairy: Inside the Mermaid's house"
         region="Lighthouse Area"
         canGetLogic={canReachLighthouse.in && hasDiving.in && hasMiniMonkey && hasCam}
