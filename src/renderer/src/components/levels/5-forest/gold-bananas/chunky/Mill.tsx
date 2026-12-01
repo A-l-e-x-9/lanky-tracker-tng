@@ -8,6 +8,7 @@ const ChunkyMill: React.FC = () => {
   <GBPool>
     <ForestCheck
       id={5042}
+      checkType="Golden Banana"
       name="Chunky's Keg Crushing"
       region="Forest Area 1"
       canGetLogic={millGb.in}
