@@ -23,7 +23,7 @@ return (
     <VanillaLighthouseDirt />
     <LighthouseEnemies />
     <DiddyLighthouse />
-    <LighthousBalloons />
+    <LighthouseBalloons />
     <EnguardeChests />
     <EnguardeChest />
     <MermaidReward />
