@@ -9,6 +9,7 @@ const logic = useMillFrontKegs()
     <BoulderPool>
         <ForestCheck
           id={5007}
+          checkType="Boulder"
           name="Front Mill Keg in Back of Room"
           region="Forest Area 1"
           canGetLogic={logic.in}

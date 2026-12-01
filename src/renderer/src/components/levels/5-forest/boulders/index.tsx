@@ -4,9 +4,9 @@ import MillBackKeg from './MillBackKeg'
 
 const BoulderLocations: React.FC = () => (
   <>
+    <MillBackKeg />
     <MillFrontKeg1 />
     <MillFrontKeg2 />
-    <MillBackKeg />
   </>
 )
 
