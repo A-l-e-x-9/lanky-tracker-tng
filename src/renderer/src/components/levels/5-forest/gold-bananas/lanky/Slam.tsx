@@ -8,6 +8,7 @@ const MushroomSlam: React.FC = () => {
   <GBPool>
     <ForestCheck
       id={5021}
+      checkType="Bonus Barrel"
       name="Lanky's Colored Mushroom Slam"
       region="Inside the Giant Mushroom"
       canGetLogic={mushGb.in}

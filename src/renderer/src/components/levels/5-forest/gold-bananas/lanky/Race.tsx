@@ -10,6 +10,7 @@ const RabbitRace: React.FC = () => {
     <ToughGoldenBanana>
       <ForestCheck
         id={5022}
+        checkType="Minecart/Race"
         name="The Infamous Rabbit Race"
         region="Forest Area 4"
         canGetLogic={raceGb.in}

@@ -10,6 +10,7 @@ const LankyMill: React.FC = () => {
   <Miniboss>
     <ForestCheck
       id={5020}
+      checkType="Gauntlet/Miniboss"
       name="Lanky's Attic Shooting"
       region="Forest Area 1"
       canGetLogic={millGb.in}
