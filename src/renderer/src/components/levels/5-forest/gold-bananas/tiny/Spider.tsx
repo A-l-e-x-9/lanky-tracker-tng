@@ -10,6 +10,7 @@ const SpiderBoss: React.FC = () => {
   <Miniboss>
     <ForestCheck
       id={5032}
+      checkType="Gauntlet/Miniboss"
       name="Spider Boss"
       region="Forest Area 1"
       canGetLogic={spiderGb.in}
