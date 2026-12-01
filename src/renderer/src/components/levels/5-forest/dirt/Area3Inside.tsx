@@ -99,5 +99,5 @@ const canReachLankysShroomTopGBs = useLankyMushGb()
   )
 }
 
-const MushInteriorDirt: React.FC = () => (useShuffleCrates() ? <Shuffled /> : null)
+const MushInteriorDirt: React.FC = () => (useShuffleDirt() ? <Shuffled /> : null)
 export default MushInteriorDirt
