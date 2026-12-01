@@ -8,6 +8,7 @@ return (
 <GBPool>
   <ForestCheck
     id={5002}
+    checkType="Golden Banana"
     name="The Check of Legends (DK's Mushroom Cannons)"
     region="Inside the Giant Mushroom"
     canGetLogic={canDo.in}

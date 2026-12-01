@@ -8,6 +8,7 @@ const DkMill: React.FC = () => {
   <GBPool>
     <ForestCheck
       id={5003}
+      checkType="Golden Banana"
       name="DK's Mill Levers"
       region="Forest Area 1"
       canGetLogic={millGb.in}
