@@ -1,25 +1,15 @@
 import CratePool from '@renderer/components/pools/Crates'
-import { useGeneralThing, useForestDay, useForestNight, useForestMushroomRoof, useForestOwl, useForestMushroomTop, useTinyAntGb, useSlamForest, useForestBarn, useForestSpiderBoss, useLankyMushGb } from '@renderer/hooks/forest'
+import { useGeneralThing, useForestMushroomTop, useSlamForest, useForestSpiderBoss, useLankyMushGb } from '@renderer/hooks/forest'
 import { useShuffleCrates } from '@renderer/hooks/settings'
-import { useTwirl, useClimbing, useRocket, useChunky, useBalloon, useDiddy, usePunch, useDk } from '@renderer/hooks/kongs'
+import { useTwirl, useChunky, usePunch, useDk } from '@renderer/hooks/kongs'
 import ForestCheck from '../check'
 
 const Shuffled: React.FC = () => {
 const isBreathing = useGeneralThing()
-const isDay = useForestDay()
-const isNight = useForestNight()
 const isHinaKagiyama = useTwirl()
-const hasClimbing = useClimbing()
-const hasJetbarrel = useRocket()
 const hasChunky = useChunky()
-const canReachTopOfShroom = useForestMushroomRoof()
-const canReachArea4 = useForestOwl()
-const hasBalloon = useBalloon()
 const canGetNearTopOfShroom = useForestMushroomTop()
-const canReachStump = useTinyAntGb()
-const hasDiddy = useDiddy()
 const hasSlam = useSlamForest()
-const canGetInThornvine = useForestBarn()
 const canReachSpiderBoss = useForestSpiderBoss()
 const hasPrimatePunch = usePunch()
 const hasDK = useDk()
