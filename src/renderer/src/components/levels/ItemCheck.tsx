@@ -7,6 +7,7 @@ import { useKRoolKontracts } from '@renderer/hooks/isles'
 export type LevelCheckProps = {
   id: number
   checkType: selectableCheckTypes
+  checkType2?: selectableCheckTypes
   name: string
   region?: SelectableRegionValues
   canGetLogic?: boolean
