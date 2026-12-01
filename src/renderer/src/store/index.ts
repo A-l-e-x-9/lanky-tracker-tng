@@ -8,6 +8,7 @@ import bLockerSlice from './b-locker'
 import bossSlice from './boss'
 import coreSlice from './checks'
 import consumablesSlice from './consumables'
+import forestTimeSlice from './forest-time'
 import { endingSlice, roolSlice } from './ending'
 import fastCheckSlice from './fast-checks'
 import hintSlice from './hints'
@@ -32,6 +33,7 @@ const initializer: StateCreator<AllSlice, [['zustand/persist', unknown]], []> = 
   ...moveSlice(...d),
   ...bossSlice(...d),
   ...consumablesSlice(...d),
+  ...forestTimeSlice(...d),
   ...switchSlice(...d),
   ...barrierSlice(...d),
   ...fastCheckSlice(...d),

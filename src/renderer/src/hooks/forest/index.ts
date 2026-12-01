@@ -85,10 +85,10 @@ export const useArea2Portal = (): boolean =>
 //Is the DK Portal at the second vine floor in the Giant Mushroom?
 export const useShroomLevel2Portal = (): boolean =>
   useDonkStore(useShallow((state) => state.shuffledForestPortals.shroomLevel2Portal))
-//Is the DK Portal at the top of the Giant Mushroom?
+//Is the DK Portal at the top of the Giant Mushroom, other than any rooms listed below?
 export const useShroomTopPortal = (): boolean =>
   useDonkStore(useShallow((state) => state.shuffledForestPortals.shroomTopPortal))
-//Is the DK Portal in either of Lanky's rooms at the top of the Giant Mushroom?
+//Is the DK Portal in either of Lanky's rooms at the top of the Giant Mushroom? TO DO: Separate, although in practice, I have yet to actually get a Portal in the Zinger room.
 export const useLankyShroomTopPortal = (): boolean =>
   useDonkStore(useShallow((state) => state.shuffledForestPortals.lankyShroomTopPortal))
 //Is the DK Portal in Area 4?
@@ -96,10 +96,11 @@ export const useArea4Portal = (): boolean =>
   useDonkStore(useShallow((state) => state.shuffledForestPortals.area4Portal))
 /*end shuffled DK Portals*/
 
+//ALEX EDIT: This whole section needs an overhaul to account for Season 6 allowing the time to be in the rotation.
 /**
  * Do we have access to Fungi Forest during the daytime?
  * @returns true if we do.
- */
+ *
 export const useForestDay = (): LogicBool => {
   const inStage = usePlayForest()
   const anyGun = useAnyGun()
@@ -123,7 +124,7 @@ export const useForestDay = (): LogicBool => {
 /**
  * Do we have access to Fungi Forest during the nighttime?
  * @returns true if we do.
- */
+ *
 export const useForestNight = (): LogicBool => {
   const inStage = usePlayForest()
   const anyGun = useAnyGun()
@@ -149,7 +150,7 @@ export const useForestNight = (): LogicBool => {
  *
  * This is only possible via changing the seed settings.
  * @returns true if it's dusk.
- */
+ *
 export const useForestDusk = (): LogicBool => {
   const inStage = usePlayForest()
   const dusk = useForestTime() == 2
@@ -157,7 +158,8 @@ export const useForestDusk = (): LogicBool => {
     in: inStage.in && dusk,
     out: inStage.out && dusk
   }
-}
+}*/
+//end section needing overhaul
 
 /**
  * Can we access the spider boss room?

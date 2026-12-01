@@ -265,6 +265,23 @@ interface ConsumablesActions {
 export type ConsumablesSlice = ConsumablesState & ConsumablesActions
 //#endregion
 
+//Begin Forest Time region, to be used only in Season 6+ seeds where time of day is in the rotation
+interface ForestTimeCollection {
+  day: boolean
+  night: boolean
+}
+
+export interface ForestTimeState {
+  forestTime: ForestTimeCollection
+}
+
+interface ForestTimeActions {
+  setForestTime: (item: string, val: boolean) => void
+}
+
+export type ForestTimeSlice = ForestTimeState & ForestTimeActions
+//#endregion
+
 //#region Checks
 export interface CheckState {
   /**
@@ -548,6 +565,7 @@ interface SettingCollection {
   bananaportOpen: BananaportRange
   /**
    * What time do we start in forest?
+   *-1: We're playing a Season 6 seed, Time of Day is in the rotation, and we have neither Day nor Night, closing all time barriers.
    * 0: Day
    * 1: Night
    * 2: Dusk (power of both Day and Night)
@@ -926,7 +944,6 @@ export const Checks = [
   'Company Coin',
   'Boulder',
   'Enemy',
-  'Fungi Forest Time',
   'Other Breakable',
   'Balloon'
 ] as const
@@ -1489,6 +1506,7 @@ export type WrinklyDoorSlice = WrinklyDoorState & WrinklyDoorActions
 export type AllSlice = CheckSlice &
   MoveSlice &
   ConsumablesSlice &
+  ForestTimeSlice &
   SwitchSlice &
   BarrierSlice &
   SettingSlice &

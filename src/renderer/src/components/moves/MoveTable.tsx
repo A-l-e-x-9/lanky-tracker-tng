@@ -5,6 +5,7 @@ import CountSelector from '../settings/CountSelector'
 import SimpleIcon from '../settings/SimpleIcon'
 import { SlamSelector } from './SlamSelector'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
+import { useForestTimeSwitches } from '@renderer/hooks/settings'
 
 import goldBananaIcon from '../../assets/images/GB.png'
 import bananaMedalIcon from '../../assets/images/bananamedal.gif'
@@ -64,9 +65,11 @@ import funkyIcon from '../../assets/images/funky.png'
 import candyIcon from '../../assets/images/candy.png'
 import snideIcon from '../../assets/images/snide.png'
 import barrelCannon from '../../assets/images/ground-cannon.png'
+import forestDayIcon from '../../assets/images/day.png'
+import forestNightIcon from '../../assets/images/night.png'
 
 const MoveTable = (): JSX.Element => {
-  const [setMove, setConsumable] = useDonkStore(useShallow((state) => [state.setMove, state.setConsumable]))
+  const [setMove, setConsumable, setForestTime] = useDonkStore(useShallow((state) => [state.setMove, state.setConsumable, state.setForestTime]))
   const bpWinCondition = useKRoolKontracts('Blueprints') ? 'foolish' : ''
   const kRoolWinCondition = useDonkStore(useShallow((state) => state.winCondition.kRoolChallenge)) ? 'foolish' : ''
   const bpSeed = (bpWinCondition || kRoolWinCondition) ? 'all-bosses' : ''
@@ -76,6 +79,7 @@ const MoveTable = (): JSX.Element => {
   const tinyBP = useDonkStore(useShallow((state) => state.consumables.tinyBp))
   const chunkyBP = useDonkStore(useShallow((state) => state.consumables.chunkyBp))
   const bpTotal = dkBP + diddyBP + lankyBP + tinyBP + chunkyBP
+  const forestTimeInRotation = useForestTimeSwitches() ? '' : 'lzr-shuffler'
   return (
   <section className="move-section">
     <h3>Moves, Kongs, and Major Collectibles</h3>
@@ -279,6 +283,23 @@ const MoveTable = (): JSX.Element => {
         prefix="consumables"
         setCount={setConsumable}
         maxValue={255}
+      />
+    </section>
+    <section className={forestTimeInRotation}>
+      <p>Time barriers open in Forest:</p>
+      <SimpleIcon
+        storeKey="day"
+        title="Day"
+        imgUrl={forestDayIcon}
+        prefix="forestTime"
+        updateItem={setForestTime}
+      />
+      <SimpleIcon
+        storeKey="night"
+        title="Night"
+        imgUrl={forestNightIcon}
+        prefix="forestTime"
+        updateItem={setForestTime}
       />
     </section>
   </section>

@@ -9,6 +9,7 @@ const canReachShipyard = useGalleonOutskirts()
     <ArenaPool>
       <GalleonCheck
         id={14000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 2, near the 2DS"
         region="Shipyard Outskirts"
         canGetLogic={canReachShipyard.in}
@@ -16,6 +17,7 @@ const canReachShipyard = useGalleonOutskirts()
       />
       <GalleonCheck
         id={14000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 4, in the shipyard"
         region="Shipyard Outskirts"
         canGetLogic={canReachShipyard.in}
@@ -23,6 +25,7 @@ const canReachShipyard = useGalleonOutskirts()
       />
       <GalleonCheck
         id={14000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 5, in the shipyard"
         region="Shipyard Outskirts"
         canGetLogic={canReachShipyard.in}

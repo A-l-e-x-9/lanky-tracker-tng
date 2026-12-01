@@ -26,7 +26,6 @@ import ForestRegionChecks from './regions'
 import ForestShops from './shops'
 import BoulderLocations from './boulders'
 import ShuffledKasplats from './kasplats/Shuffled'
-import ForestTime from './time'
 import Area1Boxes from './breakable/Area1'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
@@ -39,7 +38,6 @@ const kasplatsInRotation = useDonkStore(useShallow((state) => state.settings.poo
 return (
 <>
   <div className="grid">
-    <ForestTime />
     <DkBananas />
     <DiddyBananas />
     <LankyBananas />

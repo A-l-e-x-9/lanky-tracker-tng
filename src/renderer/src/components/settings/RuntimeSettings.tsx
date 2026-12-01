@@ -3,7 +3,7 @@ import { useShallow } from 'zustand/react/shallow'
 import useDonkStore from '@renderer/store'
 import { BananaportRange } from '@renderer/store/common'
 import GeneratorSettings from './GeneratorSettings'
-import { useForestTime, useGalleonTideStartHigh } from '@renderer/hooks/settings'
+import { useForestTime, useGalleonTideStartHigh, useForestTimeSwitches } from '@renderer/hooks/settings'
 import ShuffledShops from './ShuffledShops'
 import SlamShuffler from './ProgressiveSlams'
 import ShuffledDKPortals from './ShuffledDKPortals'
@@ -12,6 +12,8 @@ import LockedWrinklyDoors from './locked-wrinkly-doors'
 
 const timeToString = (time: BananaportRange): string => {
   switch (time) {
+    case -1:
+      return 'X'
     case 0:
       return '☼'
     case 1:
@@ -46,7 +48,7 @@ const prevTime = (time: BananaportRange): BananaportRange => {
 const RuntimeSettings: React.FC = () => {
   const forestTime = useForestTime()
   const galleonHighTide = useGalleonTideStartHigh()
-  const [setSetting] = useDonkStore(useShallow((state) => [state.setSetting]))
+  const [setSetting, activeForestTimeSwitches] = useDonkStore(useShallow((state) => [state.setSetting, state.forestTime]))
 
   const handleClick = (): void => {
     setSetting('forestTime', nextTime(forestTime))
@@ -69,6 +71,21 @@ const RuntimeSettings: React.FC = () => {
   const lzrShuffler = useDonkStore(useShallow((state) => state.settings.shuffleLoadingZones)) ? '' : 'lzr-shuffler'
   const slamShuffler = useDonkStore(useShallow((state) => state.settings.progressiveSlams)) ? '' : 'slam-shuffler'
   const wrinklyDoorShuffler = useDonkStore(useShallow((state) => state.settings.lockedWrinklyDoors)) ? '' : 'locked-wrinkly'
+  const forestTimeInRotation = useForestTimeSwitches()
+  
+  if (forestTimeInRotation) {
+    switch (activeForestTimeSwitches) {
+      case activeForestTimeSwitches.day && !activeForestTimeSwitches.night:
+        forestTime = 0
+      case !activeForestTimeSwitches.day && activeForestTimeSwitches.night:
+        forestTime = 1
+      case activeForestTimeSwitches.day && activeForestTimeSwitches.night:
+        forestTime = 2
+      default:
+        forestTime = -1
+      
+    }
+  }
 
   return (
     <section className="runtime-settings">
@@ -79,8 +96,8 @@ const RuntimeSettings: React.FC = () => {
         <span className="check-icon" onClick={() => setSetting('galleonHighTide', !galleonHighTide)} title={galleonHighTide ? "High: The Cannon Game, Lighthouse, Seal Race, and Gold Towers are available, as is Snide's" : "Low: Diddy's, Lanky's, and Chunky's 5DS rooms can be reached, as can Kevin"}>
           {galleonHighTide ? '🠱' : '🠳'}
         </span>
-        <p>Current Forest Time:</p>
-        <span className="check-icon" onClick={handleClick} onContextMenu={handleContextClick} onWheel={handleWheel} title={forestTime === 0 ? "Day: The Main Mill of Area 1 is available, as are Snide's and the Rabbit" : forestTime === 1 ? "Night: Area 1's smaller mill rooms and Thornvine Barn are open, as are Chunky's Kasplat and the Owl Race" : "Dusk: No time-specific barriers even exist"}>
+        <p className={forestTimeInRotation ? "foolish"}>Current Forest Time:</p>
+        <span className={forestTimeInRotaton ? "foolish dont-click" : "check-icon"} onClick={forestTimeInRotation ? handleClick} onContextMenu={forestTimeInRotation ? handleContextClick} onWheel={forestTimeInRotation ? handleWheel} title={forestTime === -1 ? 'All time-specific barriers are closed. Only available if Forest time is in the rotation.' : forestTime === 0 ? "Day: The Main Mill of Area 1 is available, as are Snide's and the Rabbit" : forestTime === 1 ? "Night: Area 1's smaller mill rooms and Thornvine Barn are open, as are Chunky's Kasplat and the Owl Race" : "Dusk: All time-specific barriers are open."}>
           {timeToString(forestTime)}
         </span>
         <p className={`${shopShuffler}`}>Shuffled Shops:</p>
