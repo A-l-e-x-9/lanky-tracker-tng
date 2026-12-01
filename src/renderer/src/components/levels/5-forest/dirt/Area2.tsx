@@ -1,0 +1,72 @@
+import CratePool from '@renderer/components/pools/Crates'
+import { useForestBean, useForestNight, useNightSwitch } from '@renderer/hooks/forest'
+import { useShuffleCrates } from '@renderer/hooks/settings'
+import ForestCheck from '../check'
+
+const Shuffled: React.FC = () => {
+const canPlantBean = useForestBean()
+const isNight = useForestNight() && useNightSwitch()
+  return (
+    <CratePool>
+      <ForestCheck
+        id={25001}
+        checkType="Melon Crate"
+        name="Shuffled Melon Crate: In front of where The Bean™ is planted"
+        region="Forest Area 2"
+        canGetLogic={canPlantBean.in}
+        canGetBreak={canPlantBean.out}
+      />
+      <ForestCheck
+        id={25023}
+        checkType="Melon Crate"
+        name="Shuffled Melon Crate: Area 2's Troff 'n' Scoff"
+        region="Forest Area 2"
+        canGetLogic={canPlantBean.in && isNight.in}
+        canGetBreak={canPlantBean.out && isNight.out}
+      />
+      <ForestCheck
+        id={25024}
+        checkType="Melon Crate"
+        name="Shuffled Melon Crate: On the field where the Apple and Tomatoes are"
+        region="Forest Area 2"
+        canGetLogic={canPlantBean.in}
+        canGetBreak={canPlantBean.out}
+      />
+      <ForestCheck
+        id={25025}
+        checkType="Melon Crate"
+        name="Shuffled Melon Crate: Near Funky's"
+        region="Forest Area 2"
+        canGetLogic={canPlantBean.in}
+        canGetBreak={canPlantBean.out}
+      />
+      <ForestCheck
+        id={25026}
+        checkType="Melon Crate"
+        name="Shuffled Melon Crate: Near entrance to Area 2"
+        region="Forest Area 2"
+        canGetLogic={canPlantBean.in}
+        canGetBreak={canPlantBean.out}
+      />
+      <ForestCheck
+        id={25027}
+        checkType="Melon Crate"
+        name="Shuffled Melon Crate: Near the Beanstalk's field"
+        region="Forest Area 2"
+        canGetLogic={canPlantBean.in}
+        canGetBreak={canPlantBean.out}
+      />
+      <ForestCheck
+        id={25028}
+        checkType="Melon Crate"
+        name="Shuffled Melon Crate: Area 2's Tiny Kong barrel"
+        region="Forest Area 2"
+        canGetLogic={canPlantBean.in}
+        canGetBreak={canPlantBean.out}
+      />
+    </CratePool>
+  )
+}
+
+const Area2Crates: React.FC = () => (useShuffleCrates() ? <Shuffled /> : null)
+export default Area2Crates

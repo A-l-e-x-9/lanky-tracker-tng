@@ -3,6 +3,7 @@ import { useShallow } from 'zustand/react/shallow'
 import BeanstalkChecks from './Beanstalk'
 import BeanstalkArenas from '../arenas/Beanstalk'
 import Area2Crates from '../crates/Area2'
+import Area2Dirt from '../dirt/Area2'
 import BossCheck from '../boss'
 import ChunkyMedal from '../medals/ChunkyMedal'
 import DiddyMedal from '../medals/DiddyMedal'
@@ -13,21 +14,26 @@ import ShopLocations from '../shops'
 import CenterChecks from './Center'
 import CenterArenas from '../arenas/Center'
 import CentralCrates from '../crates/Central'
+import CentralDirt from '../dirt/Central'
 import CenterFairies from '../fairies/Center'
 import MushExteriorChecks from './MushExterior'
 import MushExteriorArenas from '../arenas/MushExterior'
 import Area3Crates from '../crates/Area3'
+import Area3Dirt from '../dirt/Area'
 import MushExteriorFairies from '../fairies/MushExterior'
 import MushInteriorChecks from './MushInterior'
 import MushInteriorArenas from '../arenas/MushInterior'
 import MushInteriorCrates from '../crates/Area3Inside'
+import MushInteriorDirt from '../dirt/Area3Inside'
 import MushInteriorFairies from '../fairies/MushInterior'
 import OwlChecks from './Owl'
 import OwlTreeArenas from '../arenas/OwlTree'
 import Area4Crates from '../crates/Area4'
+import Area4Dirt from '../dirt/Area4'
 import MillsChecks from './Mills'
 import MillsArenas from '../arenas/Mills'
 import Area1Crates from '../crates/Area1'
+import Area1Dirt from '../dirt/Area1'
 import MillsFairies from '../fairies/Mills'
 import ShuffledDirt from '../dirt/Shuffled'
 import ShuffledFairies from '../fairies/Shuffled'
@@ -52,6 +58,7 @@ return (
     <CenterChecks />
     <CenterArenas />
     <CentralCrates />
+    <CentralDirt />
   </div>
   <div className={`grid ${isFairySeed && fairiesInRotation}`}>
     <CenterFairies />
@@ -61,6 +68,7 @@ return (
     <MillsArenas />
     <Area1Boxes />
     <Area1Crates />
+    <Area1Dirt />
   </div>
   <div className={`grid ${isFairySeed && fairiesInRotation}`}>
     <MillsFairies />
@@ -69,11 +77,13 @@ return (
     <BeanstalkChecks />
     <BeanstalkArenas />
     <Area2Crates />
+    <Area2Dirt />
   </div>
     <MushExteriorChecks />
   <div className="grid">
     <MushExteriorArenas />
     <Area3Crates />
+    <Area3Dirt />
   </div>
   <div className={`grid ${isFairySeed && fairiesInRotation}`}>
     <MushExteriorFairies />
@@ -82,6 +92,7 @@ return (
   <div className="grid">
     <MushInteriorArenas />
     <MushInteriorCrates />
+    <MushInteriorDirt />
   </div>
   <div className={`grid ${isFairySeed && fairiesInRotation}`}>
     <MushInteriorFairies />
@@ -90,6 +101,7 @@ return (
   <div className="grid">
     <OwlTreeArenas />
     <Area4Crates />
+    <Area4Dirt />
     <ShopLocations />
     <BossCheck />
     <ShuffledDirt />
