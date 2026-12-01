@@ -1,11 +1,12 @@
-import CratePool from '@renderer/components/pools/Crates'
-import { useGeneralThing, useForestDay, useDaySwitch, useForestNight, useNightSwitch, useSlamForest, useForestBarn, useForestSpiderBoss } from '@renderer/hooks/forest'
+import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
+import { useGeneralDirt, useForestDay, useDaySwitch, useForestNight, useNightSwitch, useSlamForest, useForestBarn, useForestSpiderBoss } from '@renderer/hooks/forest'
 import { useShuffleCrates } from '@renderer/hooks/settings'
-import { useTwirl, useClimbing, useBalloon, useDiddy, usePunch } from '@renderer/hooks/kongs'
+import { useShockwave, useTwirl, useClimbing, useBalloon, useDiddy, usePunch } from '@renderer/hooks/kongs'
 import ForestCheck from '../check'
 
 const Shuffled: React.FC = () => {
-const isBreathing = useGeneralThing()
+const isBreathing = useGeneralDirt()
+const hasShockwave = useShockwave()
 const isDay = useForestDay() && useDaySwitch()
 const isNight = useForestNight() && useNightSwitch()
 const isHinaKagiyama = useTwirl()
@@ -17,258 +18,266 @@ const canGetInThornvine = useForestBarn()
 const canReachSpiderBoss = useForestSpiderBoss()
 const hasPrimatePunch = usePunch()
   return (
-    <CratePool>
+    <RainbowCoinPool>
       <ForestCheck
-        id={25002}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Where the infamous Dirt Patch is"
+        id={35002}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Vanilla Dirt 2 (the infamous one that took 17 years to find...)"
         region="Forest Area 1"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
       />
       <ForestCheck
-        id={25007}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Near Snide's"
+        id={35007}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near Snide's"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && isDay.in}
         canGetBreak={isBreathing.out && isHinaKagiyama}
       />
       <ForestCheck
-        id={25008}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Vanilla Crate 1 (behind Diddy's barn)"
+        id={35008}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Behind Diddy's barn"
         region="Forest Area 1"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
       />
       <ForestCheck
-        id={25009}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: To the left of Diddy's barn"
+        id={35009}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: To the left of Diddy's barn"
         region="Forest Area 1"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
       />
       <ForestCheck
-        id={25010}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Next to the pad to get into Diddy's barn"
+        id={35010}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Next to the pad to get into Diddy's barn"
         region="Forest Area 1"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
       />
       <ForestCheck
-        id={25011}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Behind Lanky's attic"
+        id={35011}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Behind Lanky's attic"
         region="Forest Area 1"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
       />
       <ForestCheck
-        id={25012}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Near Area 1's Tag Barrel"
+        id={35012}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near Area 1's Tag Barrel"
         region="Forest Area 1"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
       />
       <ForestCheck
-        id={25013}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Near Chunky's well exit"
+        id={35013}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near Chunky's well exit"
         region="Forest Area 1"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
       />
       <ForestCheck
-        id={25014}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Near Diddy's winch"
+        id={35014}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near Diddy's winch"
         region="Forest Area 1"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
       />
       <ForestCheck
-        id={25015}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Near the door to the back of the main mill"
+        id={35015}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near the door to the back of the main mill"
         region="Forest Area 1"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
       />
       <ForestCheck
-        id={25016}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Next to the output area for DK's conveyor GB"
+        id={35016}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Next to the output area for DK's conveyor GB"
         region="Forest Area 1"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
       />
       <ForestCheck
-        id={25017}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: En route to Thornvine"
+        id={35017}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: En route to Thornvine"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && isNight.in}
         canGetBreak={isBreathing.out && isNight.out}
       />
       <ForestCheck
-        id={25018}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Vanilla Crate 2 (right of Thornvine)"
+        id={35018}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Right of Thornvine"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && isNight.in}
         canGetBreak={isBreathing.out && isNight.out}
       />
       <ForestCheck
-        id={25019}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Far right of Thornvine"
+        id={35019}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Far right of Thornvine"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && isNight.in}
         canGetBreak={isBreathing.out && isNight.out}
       />
       <ForestCheck
-        id={25020}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Behind Thornvine"
+        id={35020}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Behind Thornvine"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && isNight.in}
         canGetBreak={isBreathing.out && isNight.out}
       />
       <ForestCheck
-        id={25021}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Far left of Thornvine"
+        id={35021}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Far left of Thornvine"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && isNight.in}
         canGetBreak={isBreathing.out && isNight.out}
       />
       <ForestCheck
-        id={25022}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Near Thornvine"
+        id={35022}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near Thornvine"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && isNight.in}
         canGetBreak={isBreathing.out && isNight.out}
       />
       <ForestCheck
-        id={25043}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Top of the mill"
+        id={35043}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Top of the mill"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && (hasBalloon || hasClimbing)}
         canGetBreak={isBreathing.out && (hasBalloon || hasClimbing)}
       />
       <ForestCheck
-        id={25055}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Back of the winch room"
+        id={35045}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Vanilla Warp 1, at the mill"
+        region="Forest Area 1"
+        canGetLogic={isBreathing.in}
+        canGetBreak={isBreathing.out}
+      />
+      <ForestCheck
+        id={35055}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Back of the winch room"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && hasClimbing && hasDiddy && hasSlam && isNight.in}
         canGetBreak={isBreathing.out && hasClimbing && hasDiddy && hasSlam && isNight.out}
       />
       <ForestCheck
-        id={25056}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Near Thornvine"
+        id={35056}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near Thornvine"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && isNight.in}
         canGetBreak={isBreathing.out && isNight.out}
       />
       <ForestCheck
-        id={25057}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Inside Thornvine, entrance"
+        id={35057}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Inside Thornvine, entrance"
         region="Forest Area 1"
-        canGetLogic={canGetInThornvine.in}
-        canGetBreak={canGetInThornvine.out}
+        canGetLogic={canGetInThornvine.in && hasShockwave}
+        canGetBreak={canGetInThornvine.out && hasShockwave}
       />
       <ForestCheck
-        id={25058}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Inside Thornvine, near ladder"
+        id={35058}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Inside Thornvine, near ladder"
         region="Forest Area 1"
-        canGetLogic={canGetInThornvine.in}
-        canGetBreak={canGetInThornvine.out}
+        canGetLogic={canGetInThornvine.in && hasShockwave}
+        canGetBreak={canGetInThornvine.out && hasShockwave}
       />
       <ForestCheck
-        id={25059}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Inside Thornvine, next to ladder"
+        id={35059}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Inside Thornvine, next to ladder"
         region="Forest Area 1"
-        canGetLogic={canGetInThornvine.in}
-        canGetBreak={canGetInThornvine.out}
+        canGetLogic={canGetInThornvine.in && hasShockwave}
+        canGetBreak={canGetInThornvine.out && hasShockwave}
       />
       <ForestCheck
-        id={25060}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Vanilla Crate 4 (inside Thornvine, back left)"
+        id={35060}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Inside Thornvine, back left"
         region="Forest Area 1"
-        canGetLogic={canGetInThornvine.in}
-        canGetBreak={canGetInThornvine.out}
+        canGetLogic={canGetInThornvine.in && hasShockwave}
+        canGetBreak={canGetInThornvine.out && hasShockwave}
       />
       <ForestCheck
-        id={25061}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Inside front mill, at the conveyors"
-        region="Forest Area 1"
-        canGetLogic={isBreathing.in && isDay.in}
-        canGetBreak={isBreathing.out && canReachSpiderBoss.out}
-      />
-      <ForestCheck
-        id={25062}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Inside front mill, at Tiny's barrel"
+        id={35061}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Inside front mill, at the conveyors"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && isDay.in}
         canGetBreak={isBreathing.out && canReachSpiderBoss.out}
       />
       <ForestCheck
-        id={25063}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Inside front mill, near the lever cage"
+        id={35062}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Inside front mill, at Tiny's barrel"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && isDay.in}
         canGetBreak={isBreathing.out && canReachSpiderBoss.out}
       />
       <ForestCheck
-        id={25064}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Inside back mill, where Chunky's coins are in vanilla"
+        id={35063}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Inside front mill, near the lever cage"
+        region="Forest Area 1"
+        canGetLogic={isBreathing.in && isDay.in}
+        canGetBreak={isBreathing.out && canReachSpiderBoss.out}
+      />
+      <ForestCheck
+        id={35064}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Inside back mill, where Chunky's coins are in vanilla"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && isDay.in && hasPrimatePunch}
         canGetBreak={isBreathing.out && canReachSpiderBoss.out}
       />
       <ForestCheck
-        id={25072}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Near a box in Lanky's attic"
+        id={35072}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near a box in Lanky's attic"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && (hasClimbing || hasBalloon) && isNight.in}
         canGetBreak={isBreathing.out && (hasClimbing || hasBalloon) && isNight.out}
       />
       <ForestCheck
-        id={25076}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Near thatching in the mill back"
+        id={35076}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near thatching in the mill back"
         region="Forest Area 1"
         canGetLogic={isBreathing.in && isDay.in && hasPrimatePunch}
-        canGetBreak={canReachSpiderBoss.out}
+        canGetBreak={canReachSpiderBoss.out && hasShockwave}
       />
       <ForestCheck
-        id={25077}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Back of the Spider's room"
+        id={35077}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Back of the Spider's room"
         region="Forest Area 1"
-        canGetLogic={canReachSpiderBoss.in}
-        canGetBreak={canReachSpiderBoss.out}
+        canGetLogic={canReachSpiderBoss.in && hasShockwave}
+        canGetBreak={canReachSpiderBoss.out && hasShockwave}
       />
-    </CratePool>
+    </RainbowCoinPool>
   )
 }
 
-const Area1Crates: React.FC = () => (useShuffleCrates() ? <Shuffled /> : null)
-export default Area1Crates
+const Area1Dirt: React.FC = () => (useShuffleCrates() ? <Shuffled /> : null)
+export default Area1Dirt

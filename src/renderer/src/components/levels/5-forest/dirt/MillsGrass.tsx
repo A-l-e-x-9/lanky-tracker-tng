@@ -1,6 +1,6 @@
 import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
-import VanillaDirt from '@renderer/components/pools/VanillaDirt'
 import ForestCheck from '../check'
+import { useGeneralDirt } from '@renderer/hooks/forest'
 
 const MillsGrassDirt: React.FC = () => {
 const canDo = useGeneralDirt()
