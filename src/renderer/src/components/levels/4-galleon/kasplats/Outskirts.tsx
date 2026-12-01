@@ -10,6 +10,7 @@ const mechfishAgenda = useDiddyMechGb()
     <KasplatPool>
       <GalleonCheck
         id={54004}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Chunky's Vanilla Location (the &quot;cactus&quot;)"
         region="Shipyard Outskirts"
         canGetLogic={chunkyVanillaKasplat.in}
@@ -17,6 +18,7 @@ const mechfishAgenda = useDiddyMechGb()
       />
       <GalleonCheck
         id={54009}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Inside the Mechfish"
         region="Shipyard Outskirts"
         canGetLogic={mechfishAgenda.in}
@@ -24,6 +26,7 @@ const mechfishAgenda = useDiddyMechGb()
       />
       <GalleonCheck
         id={54015}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Also on the &quot;cactus&quot;"
         region="Shipyard Outskirts"
         canGetLogic={chunkyVanillaKasplat.in}

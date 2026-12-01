@@ -13,6 +13,7 @@ const hasPrimatePunch = usePunch()
     <KasplatPool>
       <GalleonCheck
         id={54002}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Lanky's Vanilla Location (the cannon game room)"
         region="Galleon Caves"
         canGetLogic={lankyVanillaKasplat.in}
@@ -20,6 +21,7 @@ const hasPrimatePunch = usePunch()
       />
       <GalleonCheck
         id={54003}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Tiny's Vanilla Location (near vanilla warp 3 in the cave)"
         region="Galleon Caves"
         canGetLogic={tinyVanillaKasplat.in}
@@ -27,6 +29,7 @@ const hasPrimatePunch = usePunch()
       />
       <GalleonCheck
         id={54006}
+        checkType="Kasplat"
         name="Shuffled Kasplat: At the vanilla Battle Arena"
         region="Galleon Caves"
         canGetLogic={isBreathing.in && hasPrimatePunch}
@@ -34,6 +37,7 @@ const hasPrimatePunch = usePunch()
       />
       <GalleonCheck
         id={54007}
+        checkType="Kasplat"
         name="Shuffled Kasplat: In front of Cranky's"
         region="Galleon Caves"
         canGetLogic={isBreathing.in}
@@ -41,6 +45,7 @@ const hasPrimatePunch = usePunch()
       />
       <GalleonCheck
         id={54012}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Just above the cave to Chunky's chests"
         region="Galleon Caves"
         canGetLogic={isBreathing.in}
@@ -48,6 +53,7 @@ const hasPrimatePunch = usePunch()
       />
       <GalleonCheck
         id={54013}
+        checkType="Kasplat"
         name="Shuffled Kasplat: At the vanilla level start"
         region="Galleon Caves"
         canGetLogic={isBreathing.in}
@@ -55,6 +61,7 @@ const hasPrimatePunch = usePunch()
       />
       <GalleonCheck
         id={54014}
+        checkType="Kasplat"
         name="Shuffled Kasplat: In Chunky's right chest"
         region="Galleon Caves"
         canGetLogic={isBreathing.in && hasPrimatePunch}

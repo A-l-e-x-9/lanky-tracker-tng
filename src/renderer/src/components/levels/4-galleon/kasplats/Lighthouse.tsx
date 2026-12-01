@@ -14,6 +14,7 @@ const hasClimbing = useClimbing()
     <KasplatPool>
       <GalleonCheck
         id={54001}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Diddy's Vanilla Location (Kevin)"
         region="Lighthouse Area"
         canGetLogic={diddyVanillaKasplat.in}
@@ -21,6 +22,7 @@ const hasClimbing = useClimbing()
       />
       <GalleonCheck
         id={54005}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Base of the Lighthouse"
         region="Lighthouse Area"
         canGetLogic={canReachLighthouseBase.in}
@@ -28,6 +30,7 @@ const hasClimbing = useClimbing()
       />
       <GalleonCheck
         id={54008}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Top of the Whomp's Fortress ripoff area"
         region="Lighthouse Area"
         canGetLogic={canGoInLighthouse.in && hasClimbing}
@@ -35,6 +38,7 @@ const hasClimbing = useClimbing()
       />
       <GalleonCheck
         id={54011}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Inside Chunky's ship"
         region="Lighthouse Area"
         canGetLogic={canDoChunkyShip.in}
