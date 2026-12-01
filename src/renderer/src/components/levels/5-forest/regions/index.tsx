@@ -23,6 +23,7 @@ import MushExteriorArenas from '../arenas/MushExterior'
 import Area3Crates from '../crates/Area3'
 import Area3Dirt from '../dirt/Area3'
 import MushExteriorFairies from '../fairies/MushExterior'
+import Area3Kasplats from '../kasplats/Area3'
 import MushInteriorChecks from './MushInterior'
 import MushInteriorArenas from '../arenas/MushInterior'
 import MushInteriorCrates from '../crates/Area3Inside'
@@ -97,6 +98,9 @@ return (
   </div>
   <div className={`grid ${isFairySeed && fairiesInRotation}`}>
     <MushExteriorFairies />
+  </div>
+  <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
+    <Area3Kasplats />
   </div>
     <MushInteriorChecks />
   <div className="grid">
