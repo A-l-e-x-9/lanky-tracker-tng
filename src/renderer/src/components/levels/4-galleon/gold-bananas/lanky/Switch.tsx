@@ -8,6 +8,7 @@ return (
 <GBPool>
   <GalleonCheck
     id={4022}
+    checkType="Golden Banana"
     name="Lanky's 2 Door Ship Room"
     region="Shipyard Outskirts"
     canGetLogic={canDo.in}

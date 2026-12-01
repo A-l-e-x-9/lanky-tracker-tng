@@ -8,6 +8,7 @@ const LankyGold: React.FC = () => {
   <GBPool>
     <GalleonCheck
       id={4021}
+      checkType="Bonus Barrel"
       name="Lanky's Gold Tower Barrel"
       region="Treasure Room"
       canGetLogic={goldGb.in}
