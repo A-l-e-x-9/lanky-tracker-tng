@@ -1,9 +1,11 @@
 import ArenaPool from '@renderer/components/pools/Arenas'
-import {  } from '@renderer/hooks/forest'
+import { useForestBean, useForestNight } from '@renderer/hooks/forest'
 import { useShuffledArenas } from '@renderer/hooks/settings'
 import ForestCheck from '../check'
 
 const Shuffled: React.FC = () => {
+const canPlantBean = useForestBean()
+const isNight = useForestNight()
   return (
     <ArenaPool>
       <ForestCheck
