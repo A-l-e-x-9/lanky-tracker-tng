@@ -1,72 +1,83 @@
-import CratePool from '@renderer/components/pools/Crates'
-import { useForestBean, useForestNight, useNightSwitch } from '@renderer/hooks/forest'
-import { useShuffleCrates } from '@renderer/hooks/settings'
+import RainbowCoinPool from '@renderer/components/pools/RainbowCoin'
+import { useBeanDirt, useForestBean, useForestNight, useNightSwitch } from '@renderer/hooks/forest'
+import { useShuffleDirt } from '@renderer/hooks/settings'
+import { useShockwave } from '@renderer/hooks/kongs'
 import ForestCheck from '../check'
 
 const Shuffled: React.FC = () => {
+const canDoVanillaDirt1 = useBeanDirt()
 const canPlantBean = useForestBean()
 const isNight = useForestNight() && useNightSwitch()
+const hasShockwave = useShockwave()
   return (
-    <CratePool>
+    <RainbowCoinPool>
       <ForestCheck
-        id={25001}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: In front of where The Bean™ is planted"
+        id={35001}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Vanilla Dirt 1 (in front of where The Bean™ is planted)"
         region="Forest Area 2"
-        canGetLogic={canPlantBean.in}
-        canGetBreak={canPlantBean.out}
+        canGetLogic={canDoVanillaDirt1.in}
+        canGetBreak={canDoVanillaDirt1.out}
       />
       <ForestCheck
-        id={25023}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Area 2's Troff 'n' Scoff"
+        id={35023}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Area 2's Troff 'n' Scoff"
         region="Forest Area 2"
-        canGetLogic={canPlantBean.in && isNight.in}
-        canGetBreak={canPlantBean.out && isNight.out}
+        canGetLogic={canPlantBean.in && isNight.in && hasShockwave}
+        canGetBreak={canPlantBean.out && isNight.out && hasShockwave}
       />
       <ForestCheck
-        id={25024}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: On the field where the Apple and Tomatoes are"
+        id={35024}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: On the field where the Apple and Tomatoes are"
         region="Forest Area 2"
-        canGetLogic={canPlantBean.in}
-        canGetBreak={canPlantBean.out}
+        canGetLogic={canPlantBean.in && hasShockwave}
+        canGetBreak={canPlantBean.out && hasShockwave}
       />
       <ForestCheck
-        id={25025}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Near Funky's"
+        id={35025}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near Funky's"
         region="Forest Area 2"
-        canGetLogic={canPlantBean.in}
-        canGetBreak={canPlantBean.out}
+        canGetLogic={canPlantBean.in && hasShockwave}
+        canGetBreak={canPlantBean.out && hasShockwave}
       />
       <ForestCheck
-        id={25026}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Near entrance to Area 2"
+        id={35026}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near entrance to Area 2"
         region="Forest Area 2"
-        canGetLogic={canPlantBean.in}
-        canGetBreak={canPlantBean.out}
+        canGetLogic={canPlantBean.in && hasShockwave}
+        canGetBreak={canPlantBean.out && hasShockwave}
       />
       <ForestCheck
-        id={25027}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Near the Beanstalk's field"
+        id={35027}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near the Beanstalk's field"
         region="Forest Area 2"
-        canGetLogic={canPlantBean.in}
-        canGetBreak={canPlantBean.out}
+        canGetLogic={canPlantBean.in && hasShockwave}
+        canGetBreak={canPlantBean.out && hasShockwave}
       />
       <ForestCheck
-        id={25028}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Area 2's Tiny Kong barrel"
+        id={35028}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Area 2's Tiny Kong barrel"
         region="Forest Area 2"
-        canGetLogic={canPlantBean.in}
-        canGetBreak={canPlantBean.out}
+        canGetLogic={canPlantBean.in && hasShockwave}
+        canGetBreak={canPlantBean.out && hasShockwave}
       />
-    </CratePool>
+      <ForestCheck
+        id={35047}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Vanilla Warp 2, at Funky's"
+        region="Forest Area 2"
+        canGetLogic={canPlantBean.in && hasShockwave}
+        canGetBreak={canPlantBean.out && hasShockwave}
+      />
+    </RainbowCoinPool>
   )
 }
 
-const Area2Crates: React.FC = () => (useShuffleCrates() ? <Shuffled /> : null)
-export default Area2Crates
+const Area2Dirt: React.FC = () => (useShuffleDirt() ? <Shuffled /> : null)
+export default Area2Dirt
