@@ -12,6 +12,7 @@ const CavernsEnemies: React.FC = () => {
     <DropPool>
       <GalleonCheck
         id={4300}
+        checkType="Enemy"
         name="Chest Room Enemy 0"
         region="Galleon Caves"
         canGetLogic={inStage.in && toughEnemy}
@@ -19,6 +20,7 @@ const CavernsEnemies: React.FC = () => {
       />
       <GalleonCheck
         id={4301}
+        checkType="Enemy"
         name="Chest Room Enemy 1"
         region="Galleon Caves"
         canGetLogic={inStage.in && toughEnemy}
@@ -26,6 +28,7 @@ const CavernsEnemies: React.FC = () => {
       />
       <GalleonCheck
         id={4302}
+        checkType="Enemy"
         name="Vine Cannon Enemy"
         region="Galleon Caves"
         canGetLogic={inStage.in && toughEnemy}
@@ -33,6 +36,7 @@ const CavernsEnemies: React.FC = () => {
       />
       <GalleonCheck
         id={4303}
+        checkType="Enemy"
         name="Cranky Cannon Enemy"
         region="Galleon Caves"
         canGetLogic={inStage.in && toughEnemy}
@@ -40,6 +44,7 @@ const CavernsEnemies: React.FC = () => {
       />
       <GalleonCheck
         id={4304}
+        checkType="Enemy"
         name="Peanut Tunnel Enemy"
         region="Galleon Caves"
         canGetLogic={inStage.in && toughEnemy}
@@ -47,6 +52,7 @@ const CavernsEnemies: React.FC = () => {
       />
       <GalleonCheck
         id={4306}
+        checkType="Enemy"
         name="Coconut Tunnel Enemy"
         region="Galleon Caves"
         canGetLogic={inStage.in && anyKong}

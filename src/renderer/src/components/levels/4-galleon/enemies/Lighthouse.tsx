@@ -15,6 +15,7 @@ const LighthouseEnemies: React.FC = () => {
     <DropPool>
       <GalleonCheck
         id={4307}
+        checkType="Enemy"
         name="Enemy 0 Inside the Lighthouse"
         region="Lighthouse Area"
         canGetLogic={((lighthouse.in && dk && canSlam) || DKPortal1 || DKPortal2) && klump}
@@ -22,6 +23,7 @@ const LighthouseEnemies: React.FC = () => {
       />
       <GalleonCheck
         id={4308}
+        checkType="Enemy"
         name="Enemy 1 Inside the Lighthouse"
         region="Lighthouse Area"
         canGetLogic={((lighthouse.in && dk && canSlam) || DKPortal1 || DKPortal2) && klump}
