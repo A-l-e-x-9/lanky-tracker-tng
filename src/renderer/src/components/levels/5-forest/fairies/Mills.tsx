@@ -1,5 +1,5 @@
 import FairyPool from '@renderer/components/pools/Fairies'
-import { useGeneralFairy, useRaftersFairy, usePlayForest, useForestDay, useForestNight, useForestDusk, useSlamForest } from '@renderer/hooks/forest'
+import { useGeneralFairy, useBarnFairy, useRaftersFairy, usePlayForest, useForestDay, useForestNight, useSlamForest, useDaySwitch, useNightSwitch, useForestSpiderBoss } from '@renderer/hooks/forest'
 import { useShuffleFairies } from '@renderer/hooks/settings'
 import { useCamera, useClimbing, useBalloon } from '@renderer/hooks/kongs'
 import ForestCheck from '../check'
@@ -7,14 +7,15 @@ import ForestCheck from '../check'
 const Shuffled: React.FC = () => {
   const hasCam = useCamera()
   const isBreathing = useGeneralFairy()
+  const vanillaFairy1 = useBarnFairy()
   const vanillaFairy2 = useRaftersFairy()
   const isInStage = usePlayForest()
   const hasBalloon = useBalloon()
   const hasClimbing = useClimbing()
-  const isDay = useForestDay()
-  const isNight = useForestNight()
-  const isDusk = useForestDusk()
+  const isDay = useForestDay() && useDaySwitch()
+  const isNight = useForestNight() && useNightSwitch()
   const hasSlam = useSlamForest()
+  const canReachSpiderBoss = useForestSpiderBoss()
   return (
     <FairyPool>
       <ForestCheck
@@ -46,40 +47,40 @@ const Shuffled: React.FC = () => {
         checkType="Fairy"
         name="Shuffled Fairy: Troff 'n' Scoff portal behind Thornvine"
         region="Forest Area 1"
-        canGetLogic={(isNight.in || isDusk.in) && isBreathing.in}
-        canGetBreak={(isNight.out || isDusk.out) && isBreathing.out}
+        canGetLogic={isNight.in && isBreathing.in}
+        canGetBreak={isNight.out && isBreathing.out}
       />
       <ForestCheck
         id={45007}
         checkType="Fairy"
         name="Shuffled Fairy: Above Thornvine path"
         region="Forest Area 1"
-        canGetLogic={(isNight.in || isDusk.in) && isBreathing.in}
-        canGetBreak={(isNight.out || isDusk.out) && isBreathing.out}
+        canGetLogic={isNight.in && isBreathing.in}
+        canGetBreak={isNight.out && isBreathing.out}
       />
       <ForestCheck
         id={45008}
         checkType="Fairy"
         name="Shuffled Fairy: In the winch room"
         region="Forest Area 1"
-        canGetLogic={isInStage.in && (isNight.in || isDusk.in) && hasClimbing && hasSlam && hasCam}
-        canGetBreak={isInStage.out && (isNight.out || isDusk.out) && hasClimbing && hasSlam && hasCam}
+        canGetLogic={isInStage.in && isNight.in && hasClimbing && hasSlam && hasCam}
+        canGetBreak={isInStage.out && isNight.out && hasClimbing && hasSlam && hasCam}
       />
       <ForestCheck
         id={45009}
         checkType="Fairy"
         name="Shuffled Fairy: In the front mill room"
         region="Forest Area 1"
-        canGetLogic={(isDay.in || isDusk.in) && isBreathing.in}
-        canGetBreak={(isDay.out || isDusk.out) && isBreathing.out}
+        canGetLogic={isDay.in && isBreathing.in}
+        canGetBreak={isDay.out && isBreathing.out}
       />
       <ForestCheck
         id={45010}
         checkType="Fairy"
         name="Shuffled Fairy: In Lanky's attic"
         region="Forest Area 1"
-        canGetLogic={isInStage.in && (hasBalloon || hasClimbing) && (isNight.in || isDusk.in) && hasCam}
-        canGetBreak={isInStage.out && (hasBalloon || hasClimbing) && (isNight.out || isDusk.out) && hasCam}
+        canGetLogic={isInStage.in && (hasBalloon || hasClimbing) && isNight.in && hasCam}
+        canGetBreak={isInStage.out && (hasBalloon || hasClimbing) && isNight.out && hasCam}
       />
       <ForestCheck
         id={45011}
