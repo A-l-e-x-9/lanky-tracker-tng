@@ -1,9 +1,15 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import ForestCheck from '../check'
-import {  } from '@renderer/hooks/forest'
-import {  } from '@renderer/hooks/kongs'
+import { usePlayForest, useForestDay, useFrontMillPortal, useSlamForest } from '@renderer/hooks/forest'
+import { useCoconut, useSlam } from '@renderer/hooks/kongs'
 
 const Area1: React.FC = () => {
+const isBreathing = usePlayForest()
+const hasCoconuts = useCoconut()
+const isDay = useForestDay()
+const hasFrontMillDKPortal = useFrontMillPortal()
+const canSlamBox = useSlam()          //have to do this stupid bullshit
+const canSlamSwitch = useSlamForest() //to account for the possibility of you having Forest's slam level set to "No Slam" in Front Mill
   return (
     <BalloonPool>
       <ForestCheck
@@ -19,8 +25,8 @@ const Area1: React.FC = () => {
         checkType="Balloon"
         name="DK's balloon in the Front Mill's lever room"
         region="Forest Area 1"
-        canGetLogic={isBreathing.in && (isDay.in || hasFrontMillDKPortal) && hasSlam && hasCoconuts}
-        canGetBreak={isBreathing.out && (isDay.out || hasFrontMillDKPortal) && hasSlam && hasCoconuts}
+        canGetLogic={isBreathing.in && (isDay.in || hasFrontMillDKPortal) && canSlamBox && canSlamSwitch && hasCoconuts}
+        canGetBreak={isBreathing.out && (isDay.out || hasFrontMillDKPortal) && canSlamBox && canSlamSwitch && hasCoconuts}
       />
       <ForestCheck
         id={56902}
