@@ -10,6 +10,7 @@ const SealRace: React.FC = () => {
     <ToughGoldenBanana>
       <GalleonCheck
         id={4003}
+        checkType="Minecart/Race"
         name="DK's Seal Race"
         region="Shipyard Outskirts"
         canGetLogic={blastGb.in}

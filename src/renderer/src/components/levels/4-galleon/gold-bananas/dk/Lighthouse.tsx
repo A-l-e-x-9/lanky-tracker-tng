@@ -8,6 +8,7 @@ const DkLighthouse: React.FC = () => {
   <GBPool>
     <GalleonCheck
       id={4001}
+      checkType="Golden Banana"
       name="Inside the Lighthouse"
       region="Lighthouse Area"
       canGetLogic={lighthouseGb.in}
