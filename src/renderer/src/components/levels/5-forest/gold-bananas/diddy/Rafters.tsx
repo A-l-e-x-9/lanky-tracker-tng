@@ -8,6 +8,7 @@ const DarkRafters: React.FC = () => {
   <GBPool>
     <ForestCheck
       id={5013}
+      checkType="Golden Banana"
       name="Diddy's Dark Rafters"
       region="Forest Area 1"
       canGetLogic={raftersGb.in}

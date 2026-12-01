@@ -15,6 +15,8 @@ const OwlRace: React.FC = () => {
   <GBPool>
       <ForestCheck
         id={5011}
+        checkType="Minecart/Race"
+        checkType2="Bonus Barrel"
         name="Diddy's Owl Race"
         region="Forest Area 4"
         canGetLogic={owlGb.in}
@@ -28,6 +30,8 @@ const OwlRace: React.FC = () => {
     <ToughGoldenBanana>
       <ForestCheck
         id={5011}
+        checkType="Minecart/Race"
+        checkType2="Bonus Barrel"
         name="Diddy's Owl Race"
         region="Forest Area 4"
         canGetLogic={owlGb.in}
