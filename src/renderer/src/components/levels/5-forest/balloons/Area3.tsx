@@ -1,13 +1,17 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import ForestCheck from '../check'
-import { useMushExteriorKasplat, useNightKasplat } from '@renderer/hooks/forest'
-import { useFeather, usePineapple } from '@renderer/hooks/kongs'
+import { usePlayForest, useMushExteriorKasplat, useNightKasplat, useForestMushroomTop, useChunkyFaceGb } from '@renderer/hooks/forest'
+import { useFeather, usePineapple, useGrape } from '@renderer/hooks/kongs'
 
 const Area3: React.FC = () => {
+const isBreathing = usePlayForest()
 const canReachMiddleOfShroom = useMushExteriorKasplat()
 const canReachChunkyKasplat = useNightKasplat()
+const canReachTopOfShroom = useForestMushroomTop()
+const canReachFacePuzzle = useChunkyFaceGb()
 const hasFeathers = useFeather()
 const hasPineapples = usePineapple()
+const hasGrapes = useGrape()
   return (
     <BalloonPool>
       <ForestCheck
@@ -47,8 +51,8 @@ const hasPineapples = usePineapple()
         checkType="Balloon"
         name="Chunky's balloon at his Face Puzzle"
         region="Inside the Giant Mushroom"
-        canGetLogic={canReachFacePuzzle.in && hasPineapples}
-        canGetBreak={canReachFacePuzzle.out && hasPineapples}
+        canGetLogic={canReachFacePuzzle.in}
+        canGetBreak={canReachFacePuzzle.out}
       />
     </BalloonPool>
   )
