@@ -316,7 +316,7 @@ main .grid {
 
 .shop-shuffler, .lzr-shuffler, .portal-shuffler, .locked-wrinkly, .slam-shuffler {display: none;}
 
-.gb-check > span:first-child, .bonus-check > span:first-child, .minecart-race-check > span:first-child, .gauntlet-miniboss-check > span:first-child, .kong-check > span:first-child, .shop-check > span:first-child, .kasplat-check > span:first-child, .medal-check > span:first-child, .half-medal-check > span:first-child, .fairy-check > span:first-child, .rainbow-coin-check > span:first-child, .crown-check > span:first-child, .wrinkly-door-check > span:first-child, .boss-check > span:first-child, .melon-crate-check > span:first-child, .pearl-check > span:first-child, .THE-BEAN > span:first-child, .co-coin-check > span:first-child, .boulder-check > span:first-child, .enemy-check > span:first-child, .time-check > span:first-child, .breakable-check > span:first-child, .balloon-check > span:first-child {background: no-repeat center left; background-size: 32px; padding-left: 35px;}
+.gb-check > span:first-child, .bonus-check > span:first-child, .minecart-race-check > span:first-child, .gauntlet-miniboss-check > span:first-child, .kong-check > span:first-child, .shop-check > span:first-child, .kasplat-check > span:first-child, .medal-check > span:first-child, .half-medal-check > span:first-child, .fairy-check > span:first-child, .rainbow-coin-check > span:first-child, .crown-check > span:first-child, .wrinkly-door-check > span:first-child, .boss-check > span:first-child, .melon-crate-check > span:first-child, .pearl-check > span:first-child, .THE-BEAN > span:first-child, .co-coin-check > span:first-child, .boulder-check > span:first-child, .enemy-check > span:first-child, .breakable-check > span:first-child, .balloon-check > span:first-child {background: no-repeat center left; background-size: 32px; padding-left: 35px;}
 .gb-check > span:first-child {background-image: url('./images/GB.png');}
 .bonus-check > span:first-child {background-image: url('./images/bonus.png');}
 .minecart-race-check > span:first-child {background-image: url('./images/rabbit.png');}
@@ -337,7 +337,6 @@ main .grid {
 .co-coin-check > span:first-child {background-image: url('./images/n64rw_coin.png');}
 .boulder-check > span:first-child {background-image: url('./images/chunky.png');}
 .enemy-check > span:first-child {background-image: url('./images/beaver.png');}
-.time-check > span:first-child {background-image: url('./images/forest-money-shot.png');}
 .breakable-check > span:first-child {background-image: url('./images/slam1.png');}
 .balloon-check > span:first-child {background-image: url('./images/balloon.png');}
 

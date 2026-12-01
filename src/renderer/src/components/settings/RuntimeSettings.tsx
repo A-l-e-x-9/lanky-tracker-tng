@@ -96,8 +96,8 @@ const RuntimeSettings: React.FC = () => {
         <span className="check-icon" onClick={() => setSetting('galleonHighTide', !galleonHighTide)} title={galleonHighTide ? "High: The Cannon Game, Lighthouse, Seal Race, and Gold Towers are available, as is Snide's" : "Low: Diddy's, Lanky's, and Chunky's 5DS rooms can be reached, as can Kevin"}>
           {galleonHighTide ? '🠱' : '🠳'}
         </span>
-        <p className={forestTimeInRotation ? "foolish"}>Current Forest Time:</p>
-        <span className={forestTimeInRotaton ? "foolish dont-click" : "check-icon"} onClick={forestTimeInRotation ? handleClick} onContextMenu={forestTimeInRotation ? handleContextClick} onWheel={forestTimeInRotation ? handleWheel} title={forestTime === -1 ? 'All time-specific barriers are closed. Only available if Forest time is in the rotation.' : forestTime === 0 ? "Day: The Main Mill of Area 1 is available, as are Snide's and the Rabbit" : forestTime === 1 ? "Night: Area 1's smaller mill rooms and Thornvine Barn are open, as are Chunky's Kasplat and the Owl Race" : "Dusk: All time-specific barriers are open."}>
+        <p className={forestTimeInRotation ? "foolish" : ""}>Current Forest Time:</p>
+        <span className={forestTimeInRotaton ? "foolish dont-click" : "check-icon"} onClick={forestTimeInRotation ? handleClick} onContextMenu={forestTimeInRotation ? handleContextClick : } onWheel={forestTimeInRotation ? handleWheel : } title={forestTime === -1 ? 'All time-specific barriers are closed. Only available if Forest time is in the rotation.' : forestTime === 0 ? "Day: The Main Mill of Area 1 is available, as are Snide's and the Rabbit" : forestTime === 1 ? "Night: Area 1's smaller mill rooms and Thornvine Barn are open, as are Chunky's Kasplat and the Owl Race" : "Dusk: All time-specific barriers are open."}>
           {timeToString(forestTime)}
         </span>
         <p className={`${shopShuffler}`}>Shuffled Shops:</p>
