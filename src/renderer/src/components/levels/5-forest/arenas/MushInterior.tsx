@@ -1,15 +1,17 @@
 import ArenaPool from '@renderer/components/pools/Arenas'
-import { useGeneralThing, useForestMushroomTop, useLankyMushGb } from '@renderer/hooks/forest'
+import { useGeneralThing, useForestMushroomTop, useLankyMushGb, useSlamForest } from '@renderer/hooks/forest'
 import { useShuffledArenas } from '@renderer/hooks/settings'
 import ForestCheck from '../check'
-import { useTwirl, useDk } from '@renderer/hooks/kongs'
+import { useTwirl, useDk, useChunky } from '@renderer/hooks/kongs'
 
 const Shuffled: React.FC = () => {
 const isBreathing = useGeneralThing()
 const canGetNearTopOfShroom = useForestMushroomTop()
 const isHinaKagiyama = useTwirl()
 const hasDK = useDk()
+const hasChunky = useChunky()
 const canReachLankysShroomTopGBs = useLankyMushGb()
+const hasSlam = useSlamForest()
   return (
     <ArenaPool>
       <ForestCheck
