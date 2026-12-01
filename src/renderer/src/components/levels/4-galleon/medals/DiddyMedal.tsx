@@ -17,6 +17,7 @@ const DiddyMedal: React.FC = () => {
     <BananaMedalPool>
     <GalleonCheck
       id={4101}
+      checkType="Medal"
       name="Diddy's Medal"
       region="Banana Medals"
       canGetLogic={inLogic >= cbCount}
@@ -26,6 +27,7 @@ const DiddyMedal: React.FC = () => {
     <HalfMedalPool>
     <GalleonCheck
       id={4201}
+      checkType="Half-Medal"
       name="Diddy's Half-Medal"
       region="Banana Medals"
       canGetLogic={inLogic >= halfMedal}
