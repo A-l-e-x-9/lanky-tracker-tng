@@ -15,4 +15,4 @@ const GalleonBalloons: React.FC = () => {
   )
 }
 
-export default FactoryBalloons
+export default GalleonBalloons

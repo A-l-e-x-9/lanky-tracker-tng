@@ -6,7 +6,7 @@ import { usePineapple } from '@renderer/hooks/kongs'
 const StartBalloons: React.FC = () => {
 const isBreathing = useGeneralThing()
 const canReach = useFoyerFromStorage()
-const hasAGun = usePineapple()
+const hasPineapples = usePineapple()
   return (
     <BalloonPool>
       <FactoryCheck
