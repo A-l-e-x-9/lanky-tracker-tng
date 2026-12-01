@@ -11,6 +11,7 @@ const hasShockwave = useShockwave()
     <RainbowCoinPool>
       <GalleonCheck
         id={34035}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 2, near the 2DS"
         region="Shipyard Outskirts"
         canGetLogic={canReachShipyard.in && hasShockwave}
@@ -18,6 +19,7 @@ const hasShockwave = useShockwave()
       />
       <GalleonCheck
         id={34038}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 4, in the shipyard"
         region="Shipyard Outskirts"
         canGetLogic={canReachShipyard.in && hasShockwave}
@@ -25,6 +27,7 @@ const hasShockwave = useShockwave()
       />
       <GalleonCheck
         id={34041}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 5, in the shipyard"
         region="Shipyard Outskirts"
         canGetLogic={canReachShipyard.in && hasShockwave}
