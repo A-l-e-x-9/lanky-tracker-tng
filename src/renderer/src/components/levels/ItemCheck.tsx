@@ -139,6 +139,9 @@ const ItemCheck: React.FC<ItemCheckProps> = (props) => {
     case 'Balloon':
       rowNames.push('balloon-check')
       break
+    case 'Minecart/Race' && checkType2 === 'Bonus Barrel':
+      rowNames.push('minecart-bonus-check')
+      break
     default: //Push nothing.
   }
   

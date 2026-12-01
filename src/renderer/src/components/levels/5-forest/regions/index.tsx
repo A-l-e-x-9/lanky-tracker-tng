@@ -16,6 +16,7 @@ import CenterArenas from '../arenas/Center'
 import CentralCrates from '../crates/Central'
 import CentralDirt from '../dirt/Central'
 import CenterFairies from '../fairies/Center'
+import CentralKasplats from '../kasplats/Central'
 import MushExteriorChecks from './MushExterior'
 import MushExteriorArenas from '../arenas/MushExterior'
 import Area3Crates from '../crates/Area3'
@@ -36,9 +37,6 @@ import MillsArenas from '../arenas/Mills'
 import Area1Crates from '../crates/Area1'
 import Area1Dirt from '../dirt/Area1'
 import MillsFairies from '../fairies/Mills'
-import ShuffledDirt from '../dirt/Shuffled'
-import ShuffledFairies from '../fairies/Shuffled'
-import ShuffledKasplats from '../kasplats/Shuffled'
 import Area1Boxes from '../breakable/Area1'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
@@ -63,6 +61,9 @@ return (
   </div>
   <div className={`grid ${isFairySeed && fairiesInRotation}`}>
     <CenterFairies />
+  </div>
+  <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
+    <CentralKasplats />
   </div>
     <MillsChecks />
   <div className="grid">
@@ -106,13 +107,6 @@ return (
     <Area4Fairies />
     <ShopLocations />
     <BossCheck />
-    <ShuffledDirt />
-  </div>
-  <div className={`grid ${isFairySeed && fairiesInRotation}`}>
-    <ShuffledFairies />
-  </div>
-  <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
-    <ShuffledKasplats />
   </div>
 </>
 )
