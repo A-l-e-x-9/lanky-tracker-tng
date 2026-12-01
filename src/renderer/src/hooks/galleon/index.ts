@@ -244,8 +244,6 @@ export const useGalleonCavernTop = (): LogicBool => {
 /**
  * Do we have access to the Cannon Game area in Galleon?
  * @returns true if we have access to the Cannon Game area in Galleon.
- 
- Alex addition: See if Cannons affects this check. I currently don't think it does...
  */
 export const useGalleonCannon = (): LogicBool => {
   const canPlay = usePlayGalleon()

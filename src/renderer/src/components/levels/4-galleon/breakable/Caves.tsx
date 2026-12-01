@@ -8,6 +8,7 @@ const falconPunch = useChunkyChestGb()
     <BreakablePool>
       <GalleonCheck
         id={46700}
+        checkType="Other Breakable"
         name="Chunky's middle chest"
         region="Galleon Caves"
         canGetLogic={falconPunch.in}

@@ -8,6 +8,7 @@ const canDo = useLankyChestGb()
     <BreakablePool>
       <GalleonCheck
         id={46701}
+        checkType="Other Breakable"
         name="Chest to the left of Enguarde's crate"
         region="Lighthouse Area"
         canGetLogic={canDo.in}
@@ -15,6 +16,7 @@ const canDo = useLankyChestGb()
       />
       <GalleonCheck
         id={46702}
+        checkType="Other Breakable"
         name="Chest to the right of Enguarde's crate"
         region="Lighthouse Area"
         canGetLogic={canDo.in}
@@ -22,6 +24,7 @@ const canDo = useLankyChestGb()
       />
       <GalleonCheck
         id={46703}
+        checkType="Other Breakable"
         name="Chest next to &quot;The Hole&quot;"
         region="Lighthouse Area"
         canGetLogic={canDo.in}
@@ -29,6 +32,7 @@ const canDo = useLankyChestGb()
       />
       <GalleonCheck
         id={46704}
+        checkType="Other Breakable"
         name="Chest near the Lighthouse platform's base"
         region="Lighthouse Area"
         canGetLogic={canDo.in}

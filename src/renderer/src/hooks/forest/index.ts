@@ -41,7 +41,7 @@ import {
   useBalloon,
   useCannons
 } from '../kongs'
-import { useBananaportAll, useForestTime, useHardShooting, useAutoBonus } from '../settings'
+import { useBananaportAll, useForestTime, useHardShooting, useAutoBonus, useForestTimeSwitches } from '../settings'
 import { LogicBool, useSwitchsanityGun } from '../world'
 
 /**
@@ -96,11 +96,10 @@ export const useArea4Portal = (): boolean =>
   useDonkStore(useShallow((state) => state.shuffledForestPortals.area4Portal))
 /*end shuffled DK Portals*/
 
-//ALEX EDIT: This whole section needs an overhaul to account for Season 6 allowing the time to be in the rotation.
 /**
  * Do we have access to Fungi Forest during the daytime?
  * @returns true if we do.
- *
+ */
 export const useForestDay = (): LogicBool => {
   const inStage = usePlayForest()
   const anyGun = useAnyGun()
@@ -124,7 +123,7 @@ export const useForestDay = (): LogicBool => {
 /**
  * Do we have access to Fungi Forest during the nighttime?
  * @returns true if we do.
- *
+ */
 export const useForestNight = (): LogicBool => {
   const inStage = usePlayForest()
   const anyGun = useAnyGun()
@@ -145,32 +144,48 @@ export const useForestNight = (): LogicBool => {
   }
 }
 
-/**
- * Is it dusk in Forest? AKA, are all time gates removed?
- *
- * This is only possible via changing the seed settings.
- * @returns true if it's dusk.
- *
-export const useForestDusk = (): LogicBool => {
-  const inStage = usePlayForest()
-  const dusk = useForestTime() == 2
-  return {
-    in: inStage.in && dusk,
-    out: inStage.out && dusk
+/*New feature introduced by Alex: If we are playing a Season 6 seed with "Time of Day" in rotation, do we actually have the Day and Night switches? If we don't, all time-sensitive checks will be locked regardless of what your Forest time is.*/
+export const useDaySwitch = (): LogicBool => { //should be boolean; making LogicBool for the sake of its usage...
+  const forestTimeInRotation = useForestTimeSwitches()
+  const hasDay = useDonkStore(useShallow((state) => state.forestTime.day))
+  if (forestTimeInRotation) {
+    return {
+      in: hasDay,
+      out: hasDay
+    }
+  } else {
+    return {
+      in: true,
+      out: true //If ToD is NOT in the rotation, then do this so that only your Forest time locks a day barrier, as in the vanilla game.
+    }
   }
-}*/
-//end section needing overhaul
+}
+
+export const useNightSwitch = (): LogicBool => {
+  const forestTimeInRotation = useForestTimeSwitches()
+  const hasNight = useDonkStore(useShallow((state) => state.forestTime.night))
+  if (forestTimeInRotation) {
+    return {
+      in: hasNight,
+      out: hasNight
+    }
+  } else {
+    return {
+      in: true,
+      out: true //If ToD is NOT in the rotation, then do this so that only your Forest time locks a night barrier, as in the vanilla game.
+    }
+  }
+}
 
 /**
  * Can we access the spider boss room?
  * @returns true if we can access the spider boss room.
  */
 export const useForestSpiderBoss = (): LogicBool => {
-  const night = useForestNight()
-  const dusk = useForestDusk()
+  const night = useForestNight() && useNightSwitch()
   const mini = useMini()
   const punch = usePunch()
-  const day = useForestDay()
+  const day = useForestDay() && useDaySwitch()
   const DKPortal1 = useBackMillPortal()
   const DKPortal2 = useFrontMillPortal()
   return {
@@ -290,7 +305,7 @@ export const useChunkyAppleGb = (): LogicBool => {
 
 export const useChunkyMillGb = (): LogicBool => {
   const inStage = usePlayForest()
-  const day = useForestDay()
+  const day = useForestDay() && useDaySwitch()
   const boulderTech = useBoulderTech()
   const punch = usePunch()
   const grab = useGrab()
@@ -313,7 +328,7 @@ export const useDiddyTopGb = (): LogicBool => {
 
 export const useDiddyOwlGb = (): LogicBool => {
   const owlTree = useForestOwl()
-  const night = useForestNight()
+  const night = useForestNight() && useNightSwitch()
   const guitar = useGuitar()
   const rocket = useRocket()
   return {
@@ -324,7 +339,7 @@ export const useDiddyOwlGb = (): LogicBool => {
 
 export const useDiddyCageGb = (): LogicBool => {
   const inStage = usePlayForest()
-  const isNight = useForestNight()
+  const isNight = useForestNight() && useNightSwitch()
   const hasClimbing = useClimbing()
   const hasSlam = useSlamForest()
   const charge = useCharge()
@@ -338,7 +353,7 @@ export const useDiddyCageGb = (): LogicBool => {
 
 export const useDiddyRaftersGb = (): LogicBool => {
   const inStage = usePlayForest()
-  const night = useForestNight()
+  const night = useForestNight() && useNightSwitch()
   const spring = useSpring()
   const guitar = useGuitar()
   const highGrab = useHighGrab()
@@ -373,8 +388,8 @@ export const useDkMushGb = (): LogicBool => {
 
 export const useDkMillGb = (): LogicBool => {
   const inStage = usePlayForest()
-  const day = useForestDay()
-  const night = useForestNight()
+  const day = useForestDay() && useDaySwitch()
+  const night = useForestNight() && useNightSwitch()
   const canSlam = useSlamForest()
   const grab = useGrab()
   const DKPortal = useFrontMillPortal()
@@ -386,7 +401,7 @@ export const useDkMillGb = (): LogicBool => {
 
 export const useForestBarn = (): LogicBool => {
   const inStage = usePlayForest()
-  const night = useForestNight()
+  const night = useForestNight() && useNightSwitch()
   const canSlam = useSlamForest()
   const dk = useDk()
   const strong = useStrong()
@@ -411,7 +426,7 @@ export const useDkBarnGb = (): LogicBool => {
 
 export const useLankyMillGb = (): LogicBool => {
   const inStage = usePlayForest()
-  const night = useForestNight()
+  const night = useForestNight() && useNightSwitch()
   const canSlam = useSlamForest()
   const homing = useHoming()
   const hardShooting = useHardShooting()
@@ -451,7 +466,7 @@ export const useLankyRaceGb = (): LogicBool => {
 
 Thanks to an extremely infamous Season 3 tournament race where CharlesJarls choked the huge lead he had by spending, like, AN HOUR doing this banana with DK over and over and over again (which inspired this from me in response: https://github.com/A-l-e-x-9/lanky-tracker-tng/blob/main/src/renderer/src/assets/images/fucking-dumbass.png; CharlesJarls is NOW regarded as one of the greatest DK64 Rando speedrunners of all time, but damn, did he have one hell of a bad start!), 2Dos patched this banana so that you are now required to have Sprint! The "new" Lanky Race GB?*/
 export const useLankyRaceGb = (): LogicBool => {
-  const isDay = useForestDay()
+  const isDay = useForestDay() && useDaySwitch()
   const owl = useForestOwl()
   const trombone = useTrombone()
   const sprint = useSprint()
@@ -515,11 +530,9 @@ export const useGeneralThing = (): LogicBool => {
 export const useArena = (): LogicBool => {
   const top = useForestMushroomTop()
   const anyKong = useAnyKong()
-  const night = useForestNight()
-  const dusk = useForestDusk()
-  const hasClimbing = useClimbing()
+  const night = useForestNight() && useNightSwitch()
   return {
-    in: top.in && (night.in || dusk.in) && hasClimbing && anyKong,
+    in: top.in && night.in && anyKong,
     out: top.out && anyKong //In logic: climbing the ladder down. Out of logic: jumping off the top and curling back.
   }
 }
@@ -573,11 +586,10 @@ export const useGeneralFairy = (): LogicBool => {
 export const useBarnKasplat = (): LogicBool => {
   const inStage = usePlayForest()
   const isBreathing = useAnyKong()
-  const night = useForestNight()
-  const dusk = useForestDusk()
+  const night = useForestNight() && useNightSwitch()
   return {
-    in: inStage.in && isBreathing && (night.in || dusk.in),
-    out: inStage.out && isBreathing && (night.out || dusk.out)
+    in: inStage.in && isBreathing && night.in,
+    out: inStage.out && isBreathing && night.out
   }
 }
 
@@ -595,10 +607,9 @@ export const useNightKasplat = (): LogicBool => {
   const anyKong = useAnyKong()
   const DKPortal = useShroomLevel2Portal()
   const hasVines = useVine()
-  const isNight = useForestNight()
-  const isDusk = useForestDusk()
+  const isNight = useForestNight() && useNightSwitch()
   return {
-    in: (inStage.in || (DKPortal && hasVines && (isNight || isDusk))) && anyKong,
+    in: (inStage.in || (DKPortal && hasVines && isNight)) && anyKong,
     out: (inStage.out || DKPortal) && anyKong
   }
 }
@@ -634,7 +645,7 @@ export const useMushExteriorKasplat = (): LogicBool => {
 }
 
 export const useMillFrontKegs = (): LogicBool => {
-  const canEnterMills = useForestDay()
+  const canEnterMills = useForestDay() && useDaySwitch()
   const DKPortal = useFrontMillPortal()
   const hasChunky = useChunky()
   const hasBarrels = useBarrel()
@@ -645,7 +656,7 @@ export const useMillFrontKegs = (): LogicBool => {
 }
 
 export const useMillBackKeg = (): LogicBool => {
-  const canEnterMills = useForestDay()
+  const canEnterMills = useForestDay() && useDaySwitch()
   const hasPrimatePunch = usePunch()
   const hasMiniMonkey = useMini()
   const DKPortal1 = useFrontMillPortal()

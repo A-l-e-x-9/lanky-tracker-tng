@@ -3,6 +3,7 @@ import { useShallow } from 'zustand/react/shallow'
 import DiddyGold from '../gold-bananas/diddy/Gold'
 import LankyGold from '../gold-bananas/lanky/Gold'
 import TreasureClams from '../gold-bananas/tiny/Clams'
+import GoldBalloons from '../balloons/TreasureRoom'
 import DkKasplat from '../kasplats/Dk'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
@@ -16,13 +17,16 @@ return (
   <>
   <div className="grid">
     <DiddyGold />
-    <LankyGold />
-  </div>
-  <div className={`grid ${isPearlSeed && pearlsInRotation}`}>
-    <TreasureClams />
   </div>
   <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
     <DkKasplat />
+  </div>
+  <div className="grid">
+    <LankyGold />
+    <GoldBalloons />
+  </div>
+  <div className={`grid ${isPearlSeed && pearlsInRotation}`}>
+    <TreasureClams />
   </div>
   </>
 )

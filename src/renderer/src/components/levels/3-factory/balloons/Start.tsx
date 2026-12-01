@@ -1,12 +1,12 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import FactoryCheck from '../check'
 import { useGeneralThing, useFoyerFromStorage } from '@renderer/hooks/factory'
-import { useAnyGun } from '@renderer/hooks/kongs'
+import { usePineapple } from '@renderer/hooks/kongs'
 
 const StartBalloons: React.FC = () => {
 const isBreathing = useGeneralThing()
 const canReach = useFoyerFromStorage()
-const hasAGun = useAnyGun()
+const hasAGun = usePineapple()
   return (
     <BalloonPool>
       <FactoryCheck
@@ -14,8 +14,8 @@ const hasAGun = useAnyGun()
         checkType="Balloon"
         name="Chunky's balloon at the top of the hatch to Prod Room"
         region="Factory Start Area"
-        canGetLogic={isBreathing.in && canReach.in && hasAGun}
-        canGetBreak={isBreathing.out && canReach.out && hasAGun}
+        canGetLogic={isBreathing.in && canReach.in && hasPineapples}
+        canGetBreak={isBreathing.out && canReach.out && hasPineapples}
       />
     </BalloonPool>
   )

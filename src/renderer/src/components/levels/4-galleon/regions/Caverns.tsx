@@ -8,6 +8,7 @@ import GalleonChest from '../gold-bananas/chunky/Chest'
 import LankyKasplat from '../kasplats/Lanky'
 import TinyKasplat from '../kasplats/Tiny'
 import MiddleChest from '../breakable/Caves'
+import CaveBalloons from '../balloons/Cave'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 const CavernsChecks: React.FC = () => {
@@ -34,6 +35,7 @@ return (
     <TinyKasplat />
   </div>
   <div className="grid">
+    <CaveBalloons />
     <CavernsEnemies />
   </div>
   </>

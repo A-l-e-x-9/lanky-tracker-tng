@@ -29,6 +29,7 @@ import MiddleChest from './breakable/Caves'
 import EnguardeChests from './breakable/Lighthouse'
 import Chests5DS from './breakable/Outskirts'
 import Chests2DS from './breakable/Lanky2DSRoom'
+import GalleonBalloons from './balloons'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 const ClassicChecks: React.FC = () => {
@@ -64,6 +65,7 @@ return (
     <EnguardeChests />
     <Chests5DS />
     <Chests2DS />
+    <GalleonBalloons />
     <DkMedal />
     <DiddyMedal />
     <LankyMedal />

@@ -9,6 +9,7 @@ import EnguardeChest from '../gold-bananas/lanky/Chest'
 import MermaidReward from '../gold-bananas/tiny/Mermaid'
 import DiddyKasplat from '../kasplats/Diddy'
 import EnguardeChests from '../breakable/Lighthouse'
+import LighthouseBalloons from '../balloons/Lighthouse'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 const LighthouseChecks: React.FC = () => {
@@ -20,7 +21,9 @@ return (
   <div className="grid">
     <DkLighthouse />
     <VanillaLighthouseDirt />
+    <LighthouseEnemies />
     <DiddyLighthouse />
+    <LighthousBalloons />
     <EnguardeChests />
     <EnguardeChest />
     <MermaidReward />
@@ -28,9 +31,6 @@ return (
   </div>
     <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
     <DiddyKasplat />
-  </div>
-  <div className="grid">
-    <LighthouseEnemies />
   </div>
   </>
 )

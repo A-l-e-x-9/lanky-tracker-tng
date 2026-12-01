@@ -10,6 +10,7 @@ import Tiny2Ship from '../gold-bananas/tiny/Switch'
 import ChunkyKasplat from '../kasplats/Chunky'
 import Chests5DS from '../breakable/Outskirts'
 import Chests2DS from '../breakable/Lanky2DSRoom'
+import ShipyardBalloons from '../balloons/Shipyard'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 const OutskirtsChecks: React.FC = () => {
@@ -33,6 +34,7 @@ return (
   </div>
   <div className="grid">
     <Chests5DS />
+    <ShipyardBalloons />
   </div>
   </>
 )
