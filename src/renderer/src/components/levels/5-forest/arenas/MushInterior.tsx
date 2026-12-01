@@ -14,6 +14,7 @@ const canReachLankysShroomTopGBs = useLankyMushGb()
     <ArenaPool>
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: At switch to Tiny's Bonus Barrel"
         region="Inside the Giant Mushroom"
         canGetLogic={isBreathing.in}
@@ -21,6 +22,7 @@ const canReachLankysShroomTopGBs = useLankyMushGb()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: At the gun switches for the Check of Legends"
         region="Inside the Giant Mushroom"
         canGetLogic={isBreathing.in}
@@ -28,6 +30,7 @@ const canReachLankysShroomTopGBs = useLankyMushGb()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: At the bottom-most Check of Legends Barrel Cannon"
         region="Inside the Giant Mushroom"
         canGetLogic={isBreathing.in}
@@ -35,6 +38,7 @@ const canReachLankysShroomTopGBs = useLankyMushGb()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near the vines to the Night Door"
         region="Inside the Giant Mushroom"
         canGetLogic={canGetNearTopOfShroom.in}
@@ -42,6 +46,7 @@ const canReachLankysShroomTopGBs = useLankyMushGb()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: At the second Check of Legends Barrel Cannon"
         region="Inside the Giant Mushroom"
         canGetLogic={canGetNearTopOfShroom.in && isHinaKagiyama}
@@ -49,6 +54,7 @@ const canReachLankysShroomTopGBs = useLankyMushGb()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: At the third Check of Legends Barrel Cannon"
         region="Inside the Giant Mushroom"
         canGetLogic={canGetNearTopOfShroom.in}
@@ -56,6 +62,7 @@ const canReachLankysShroomTopGBs = useLankyMushGb()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: At top viney platform"
         region="Inside the Giant Mushroom"
         canGetLogic={canGetNearTopOfShroom.in}
@@ -63,6 +70,7 @@ const canReachLankysShroomTopGBs = useLankyMushGb()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Back of Lanky's Zinger room"
         region="Inside the Giant Mushroom"
         canGetLogic={canReachLankysShroomTopGBs.in}
@@ -70,10 +78,19 @@ const canReachLankysShroomTopGBs = useLankyMushGb()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Back of Lanky's mushroom slam room"
         region="Inside the Giant Mushroom"
         canGetLogic={canReachLankysShroomTopGBs.in}
         canGetBreak={canReachLankysShroomTopGBs.out}
+      />
+      <ForestCheck
+        id={15000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: At Chunky's face puzzle"
+        region="Inside the Giant Mushroom"
+        canGetLogic={canGetNearTopOfShroom.in && hasChunky && hasSlam}
+        canGetBreak={canGetNearTopOfShroom.out && hasChunky && hasSlam}
       />
     </ArenaPool>
   )

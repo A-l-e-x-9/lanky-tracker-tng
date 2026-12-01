@@ -9,6 +9,7 @@ const ForestCheck: React.FC<LevelCheckProps> = (props) => {
     <>
       <ItemCheck
         id={props.id}
+        checkType={props.checkType}
         name={props.name}
         level="Fungi Forest"
         region={props.region}

@@ -9,6 +9,7 @@ const isBreathing = useGeneralThing()
     <ArenaPool>
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near the well entrance"
         region="Forest Central Area"
         canGetLogic={isBreathing.in}
@@ -16,6 +17,7 @@ const isBreathing = useGeneralThing()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Behind the clock"
         region="Forest Central Area"
         canGetLogic={isBreathing.in}
@@ -23,6 +25,7 @@ const isBreathing = useGeneralThing()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In front of the clock"
         region="Forest Central Area"
         canGetLogic={isBreathing.in}
@@ -30,6 +33,7 @@ const isBreathing = useGeneralThing()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near the blue tunnel to Area 1"
         region="Forest Central Area"
         canGetLogic={isBreathing.in}
@@ -37,6 +41,7 @@ const isBreathing = useGeneralThing()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 1, central area"
         region="Forest Central Area"
         canGetLogic={isBreathing.in}
@@ -44,6 +49,7 @@ const isBreathing = useGeneralThing()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 2, central area"
         region="Forest Central Area"
         canGetLogic={isBreathing.in}
@@ -51,6 +57,7 @@ const isBreathing = useGeneralThing()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 3, central area"
         region="Forest Central Area"
         canGetLogic={isBreathing.in}
@@ -58,6 +65,7 @@ const isBreathing = useGeneralThing()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 4, central area"
         region="Forest Central Area"
         canGetLogic={isBreathing.in}

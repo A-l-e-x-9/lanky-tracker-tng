@@ -17,6 +17,7 @@ const canDoIceCastle = useLankyCastleGb()
     <ArenaPool>
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: On top of the Ice Castle"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in && hasBalloon}
@@ -24,6 +25,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 3 from Tiny's Mini room"
         region="Crystal Caves Main"
         canGetLogic={canDoShrinkGB.in}
@@ -31,6 +33,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near ice wall to big boulder"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -38,6 +41,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In front of Cranky's"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -45,6 +49,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: A yellow rock below the Ice Castle"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -52,6 +57,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: A blue rock below the Ice Castle"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -59,6 +65,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Tag Barrel at the Ice Castle"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -66,6 +73,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near the Ice Castle"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -73,6 +81,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near the small boulder"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -80,6 +89,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near ice wall to Snide's"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -87,6 +97,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near vanilla level entrance"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -94,6 +105,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near starting Gorilla Gone room"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -101,6 +113,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near Lanky's Kasplat"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -108,6 +121,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near Funky's"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -115,6 +129,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near Funky's, under Jetbarrel"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -122,6 +137,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 1 at level start"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -129,6 +145,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 2 at level start"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -136,6 +153,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 4 on spire near Cranky's"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in && (hasDK || hasJetbarrel || isHinaKagiyama)}
@@ -143,6 +161,7 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Ice Castle, left"
         region="Crystal Caves Main"
         canGetLogic={canDoIceCastle.in}
@@ -150,10 +169,71 @@ const canDoIceCastle = useLankyCastleGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Ice Castle, right"
         region="Crystal Caves Main"
         canGetLogic={canDoIceCastle.in}
         canGetBreak={canDoIceCastle.out}
+      />
+      <CavesCheck
+        id={16000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: In Tiny's Mini Monkey cave near Cranky's"
+        region="Crystal Caves Main"
+        canGetLogic={canDoShrinkGB.in}
+        canGetBreak={canDoShrinkGB.out}
+      />
+      <CavesCheck
+        id={16000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: In giant boulder room"
+        region="Crystal Caves Main"
+        canGetLogic={hasPunch || canGetPastIceWalls}
+      />
+      <CavesCheck
+        id={16000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: Near Snide's"
+        region="Crystal Caves Main"
+        canGetLogic={hasPunch || canGetPastIceWalls}
+      />
+      <CavesCheck
+        id={16000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: Under the small boulder"
+        region="Crystal Caves Main"
+        canGetLogic={hasChunky && hasBarrels}
+      />
+      <CavesCheck
+        id={16000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: In starting Gorilla Gone room"
+        region="Crystal Caves Main"
+        canGetLogic={hasChunky && hasBarrels}
+      />
+      <CavesCheck
+        id={16000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: In the Warp 4/Monkeyport cave"
+        region="Crystal Caves Main"
+        canGetLogic={canReachWarp4.in}
+        canGetBreak={canReachWarp4.out}
+      />
+      <CavesCheck
+        id={16000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: Vanilla Warp 4, near Funky's"
+        region="Crystal Caves Main"
+        canGetLogic={canReachWarp4.in}
+        canGetBreak={canReachWarp4.out}
+      />
+      <CavesCheck
+        id={16000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: Vanilla Warp 5, near Funky's"
+        region="Crystal Caves Main"
+        canGetLogic={canDoLankyKasplat.in}
+        canGetBreak={canDoLankyKasplat.out}
       />
     </ArenaPool>
   )

@@ -1,6 +1,7 @@
 import useDonkStore from '@renderer/store'
 import { useShallow } from 'zustand/react/shallow'
 import BeanstalkChecks from './Beanstalk'
+import BeanstalkArenas from '../arenas/Beanstalk'
 import BossCheck from '../boss'
 import ChunkyMedal from '../medals/ChunkyMedal'
 import DiddyMedal from '../medals/DiddyMedal'
@@ -18,10 +19,10 @@ import MushInteriorChecks from './MushInterior'
 import MushInteriorArenas from '../arenas/MushInterior'
 import MushInteriorFairies from '../fairies/MushInterior'
 import OwlChecks from './Owl'
+import OwlTreeArenas from '../arenas/OwlTree'
 import MillsChecks from './Mills'
 import MillsArenas from '../arenas/Mills'
 import MillsFairies from '../fairies/Mills'
-import ShuffledArenas from '../arenas/Shuffled'
 import ShuffledCrates from '../crates/Shuffled'
 import ShuffledDirt from '../dirt/Shuffled'
 import ShuffledFairies from '../fairies/Shuffled'
@@ -59,6 +60,7 @@ return (
   </div>
   <div className="grid">
     <BeanstalkChecks />
+    <BeanstalkArenas />
   </div>
     <MushExteriorChecks />
   <div className="grid">
@@ -76,9 +78,9 @@ return (
   </div>
     <OwlChecks />
   <div className="grid">
+    <OwlTreeArenas />
     <ShopLocations />
     <BossCheck />
-    <ShuffledArenas />
     <ShuffledCrates />
     <ShuffledDirt />
   </div>

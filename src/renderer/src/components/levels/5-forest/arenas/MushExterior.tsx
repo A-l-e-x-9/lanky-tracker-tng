@@ -17,6 +17,7 @@ const canReachVanillaArena = useArena()
     <ArenaPool>
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Arena (at the top of the Giant Mushroom)"
         region="Forest Area 3"
         canGetLogic={canReachVanillaArena.in}
@@ -24,6 +25,7 @@ const canReachVanillaArena = useArena()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near the Giant Mushroom"
         region="Forest Area 3"
         canGetLogic={isBreathing.in}
@@ -31,6 +33,7 @@ const canReachVanillaArena = useArena()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near the yellow tunnel"
         region="Forest Area 3"
         canGetLogic={isBreathing.in}
@@ -38,6 +41,7 @@ const canReachVanillaArena = useArena()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 3, bottom of the Giant Mushroom"
         region="Forest Area 3"
         canGetLogic={isBreathing.in}
@@ -45,6 +49,7 @@ const canReachVanillaArena = useArena()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 5, bottom of the Giant Mushroom"
         region="Forest Area 3"
         canGetLogic={isBreathing.in}
@@ -52,6 +57,7 @@ const canReachVanillaArena = useArena()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: At the ladder to DK's Baboon Blast pad"
         region="Forest Area 3"
         canGetLogic={isBreathing.in && (hasClimbing || hasJetbarrel)}
@@ -59,6 +65,7 @@ const canReachVanillaArena = useArena()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near DK's Baboon Blast pad"
         region="Forest Area 3"
         canGetLogic={isBreathing.in && hasClimbing}
@@ -66,6 +73,7 @@ const canReachVanillaArena = useArena()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Above ladder past DK's Baboon Blast pad"
         region="Forest Area 3"
         canGetLogic={isBreathing.in && hasClimbing}
@@ -73,6 +81,7 @@ const canReachVanillaArena = useArena()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Top of the Giant Mushroom"
         region="Forest Area 3"
         canGetLogic={canReachTopOfShroom.in}
@@ -80,6 +89,7 @@ const canReachVanillaArena = useArena()
       />
       <ForestCheck
         id={15000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 5, top of the Giant Mushroom"
         region="Forest Area 3"
         canGetLogic={canGetNearTopOfShroom.in}

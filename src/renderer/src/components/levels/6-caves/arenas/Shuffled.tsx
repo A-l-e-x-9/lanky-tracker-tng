@@ -24,8 +24,10 @@ const hasSax = useSax()
 const hasGuitar = useGuitar()
   return (
     <ArenaPool>
+      <MainArenas />
       <CavesCheck
         id={16001}
+        checkType="Crown"
         name="Shuffled Battle Arena: In the Giant Kosha's area"
         region="Caves Igloo"
         canGetLogic={canDoKoshaGB.in && hasMonkeyport}
@@ -33,6 +35,7 @@ const hasGuitar = useGuitar()
       />
       <CavesCheck
         id={16002}
+        checkType="Crown"
         name="Shuffled Battle Arena: In Tiny's Monkeyport igloo"
         region="Caves Igloo"
         canGetLogic={canDoTinyIglooGB.in}
@@ -40,6 +43,7 @@ const hasGuitar = useGuitar()
       />
       <CavesCheck
         id={16003}
+        checkType="Crown"
         name="Shuffled Battle Arena: In the Giant Kosha igloo"
         region="Caves Igloo"
         canGetLogic={canDoKoshaGB.in}
@@ -47,64 +51,14 @@ const hasGuitar = useGuitar()
       />
       <CavesCheck
         id={16004}
+        checkType="Crown"
         name="Shuffled Battle Arena: On a pillar near the Monkeyport igloo"
         region="Caves Igloo"
         canGetLogic={hasJetbarrel || isHinaKagiyama}
       />
       <CavesCheck
-        id={16008}
-        name="Shuffled Battle Arena: In Tiny's Mini Monkey cave near Cranky's"
-        region="Crystal Caves Main"
-        canGetLogic={canDoShrinkGB.in}
-        canGetBreak={canDoShrinkGB.out}
-      />
-      <CavesCheck
-        id={16010}
-        name="Shuffled Battle Arena: In giant boulder room"
-        region="Crystal Caves Main"
-        canGetLogic={hasPunch || canGetPastIceWalls}
-      />
-      <CavesCheck
-        id={16019}
-        name="Shuffled Battle Arena: Near Snide's"
-        region="Crystal Caves Main"
-        canGetLogic={hasPunch || canGetPastIceWalls}
-      />
-      <CavesCheck
-        id={16020}
-        name="Shuffled Battle Arena: Under the small boulder"
-        region="Crystal Caves Main"
-        canGetLogic={hasChunky && hasBarrels}
-      />
-      <CavesCheck
-        id={16023}
-        name="Shuffled Battle Arena: In starting Gorilla Gone room"
-        region="Crystal Caves Main"
-        canGetLogic={hasChunky && hasBarrels}
-      />
-      <CavesCheck
-        id={16027}
-        name="Shuffled Battle Arena: In the Warp 4/Monkeyport cave"
-        region="Crystal Caves Main"
-        canGetLogic={canReachWarp4.in}
-        canGetBreak={canReachWarp4.out}
-      />
-      <CavesCheck
-        id={16047}
-        name="Shuffled Battle Arena: Vanilla Warp 4, near Funky's"
-        region="Crystal Caves Main"
-        canGetLogic={canReachWarp4.in}
-        canGetBreak={canReachWarp4.out}
-      />
-      <CavesCheck
-        id={16049}
-        name="Shuffled Battle Arena: Vanilla Warp 5, near Funky's"
-        region="Crystal Caves Main"
-        canGetLogic={canDoLankyKasplat.in}
-        canGetBreak={canDoLankyKasplat.out}
-      />
-      <CavesCheck
         id={16050}
+        checkType="Crown"
         name="Shuffled Battle Arena: Behind DK's 5DI maze"
         region="Caves Igloo"
         canGetLogic={canReachIgloo.in && hasBongoes}
@@ -112,6 +66,7 @@ const hasGuitar = useGuitar()
       />
       <CavesCheck
         id={16052}
+        checkType="Crown"
         name="Shuffled Battle Arena: A high platform in Lanky's 5DI room"
         region="Caves Igloo"
         canGetLogic={canDoLanky5DI.in}
@@ -119,6 +74,7 @@ const hasGuitar = useGuitar()
       />
       <CavesCheck
         id={16053}
+        checkType="Crown"
         name="Shuffled Battle Arena: Opposite Tiny's 5DI room entrance"
         region="Caves Igloo"
         canGetLogic={canReachIgloo.in && hasSax}
@@ -126,12 +82,14 @@ const hasGuitar = useGuitar()
       />
       <CavesCheck
         id={16056}
+        checkType="Crown"
         name="Shuffled Battle Arena: Inside Tiny's 5DC room"
         region="Caves Cabins"
         canGetLogic={hasSax}
       />
       <CavesCheck
         id={16057}
+        checkType="Crown"
         name="Shuffled Battle Arena: Inside Diddy's upper 5DC room"
         region="Caves Cabins"
         canGetLogic={hasGuitar}

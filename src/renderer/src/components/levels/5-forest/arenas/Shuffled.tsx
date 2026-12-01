@@ -1,214 +1,23 @@
 import ArenaPool from '@renderer/components/pools/Arenas'
-import { useGeneralThing, useForestBean, useForestDay, useForestNight, useForestOwl, useForestMushroomTop, useTinyAntGb, useSlamForest, useForestBarn, useForestSpiderBoss } from '@renderer/hooks/forest'
-import { useShuffledArenas } from '@renderer/hooks/settings'
-import { useRocket, useChunky, usePunch } from '@renderer/hooks/kongs'
 import ForestCheck from '../check'
 import CenterArenas from './Center'
+import MillsArenas from './Mills'
+import BeanstalkArenas from './Beanstalk'
 import MushExteriorArenas from './MushExterior'
+import MushInteriorArenas from './MushInterior'
+import OwlTreeArenas from './OwlTree'
 
-const Shuffled: React.FC = () => {
-const isBreathing = useGeneralThing()
-const canPlantBean = useForestBean()
-const isDay = useForestDay()
-const isNight = useForestNight()
-const hasJetbarrel = useRocket()
-const hasChunky = useChunky()
-const canReachArea4 = useForestOwl()
-const canGetNearTopOfShroom = useForestMushroomTop()
-const canReachStump = useTinyAntGb()
-const hasSlam = useSlamForest()
-const canGetInThornvine = useForestBarn()
-const canReachSpiderBoss = useForestSpiderBoss()
-const hasPrimatePunch = usePunch()
+const ShuffledArenas: React.FC = () => {
   return (
     <ArenaPool>
       <CenterArenas />
+      <MillsArenas />
+      <BeanstalkArenas />
       <MushExteriorArenas />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: In front of where The Bean™ is planted"
-        region="Forest Area 2"
-        canGetLogic={canPlantBean.in}
-        canGetBreak={canPlantBean.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Area 2's Troff 'n' Scoff"
-        region="Forest Area 2"
-        canGetLogic={canPlantBean.in && isNight.in}
-        canGetBreak={canPlantBean.out && isNight.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: On the field where the Apple and Tomatoes are"
-        region="Forest Area 2"
-        canGetLogic={canPlantBean.in}
-        canGetBreak={canPlantBean.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Near Funky's"
-        region="Forest Area 2"
-        canGetLogic={canPlantBean.in}
-        canGetBreak={canPlantBean.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Near entrance to Area 2"
-        region="Forest Area 2"
-        canGetLogic={canPlantBean.in}
-        canGetBreak={canPlantBean.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Near the Beanstalk's field"
-        region="Forest Area 2"
-        canGetLogic={canPlantBean.in}
-        canGetBreak={canPlantBean.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Area 2's Tiny Kong barrel"
-        region="Forest Area 2"
-        canGetLogic={canPlantBean.in}
-        canGetBreak={canPlantBean.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Behind the Rabbit"
-        region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Next to the Rabbit's house"
-        region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Under the big tree"
-        region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Also under the big tree"
-        region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Near the big tree"
-        region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Near the big tree's Jetbarrel"
-        region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Grass near the big tree's Jetbarrel"
-        region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Top of the big tree"
-        region="Forest Area 4"
-        canGetLogic={canReachArea4.in && hasJetbarrel}
-        canGetBreak={canReachArea4.out && hasJetbarrel}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Vanilla Warp 2, at Funky's"
-        region="Forest Area 2"
-        canGetLogic={canPlantBean.in}
-        canGetBreak={canPlantBean.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Vanilla Warp 4, at the big tree"
-        region="Forest Area 4"
-        canGetLogic={canReachArea4.in}
-        canGetBreak={canReachArea4.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Inside the tree stump"
-        region="Forest Area 4"
-        canGetLogic={canReachStump.in}
-        canGetBreak={canReachStump.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Inside Thornvine, entrance"
-        region="Forest Area 1"
-        canGetLogic={canGetInThornvine.in}
-        canGetBreak={canGetInThornvine.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Inside Thornvine, near ladder"
-        region="Forest Area 1"
-        canGetLogic={canGetInThornvine.in}
-        canGetBreak={canGetInThornvine.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Inside Thornvine, next to ladder"
-        region="Forest Area 1"
-        canGetLogic={canGetInThornvine.in}
-        canGetBreak={canGetInThornvine.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Inside Thornvine, back left"
-        region="Forest Area 1"
-        canGetLogic={canGetInThornvine.in}
-        canGetBreak={canGetInThornvine.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Inside back mill, where Chunky's coins are in vanilla"
-        region="Forest Area 1"
-        canGetLogic={isBreathing.in && isDay.in && hasPrimatePunch}
-        canGetBreak={isBreathing.out && canReachSpiderBoss.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: At Chunky's face puzzle"
-        region="Inside the Giant Mushroom"
-        canGetLogic={canGetNearTopOfShroom.in && hasChunky && hasSlam}
-        canGetBreak={canGetNearTopOfShroom.out && hasChunky && hasSlam}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Near thatching in the mill back"
-        region="Forest Area 1"
-        canGetLogic={isBreathing.in && isDay.in && hasPrimatePunch}
-        canGetBreak={canReachSpiderBoss.out}
-      />
-      <ForestCheck
-        id={15000}
-        name="Shuffled Battle Arena: Back of the Spider's room"
-        region="Forest Area 1"
-        canGetLogic={canReachSpiderBoss.in}
-        canGetBreak={canReachSpiderBoss.out}
-      />
+      <MushInteriorArenas />
+      <OwlTreeArenas />
     </ArenaPool>
   )
 }
 
-const ShuffledArenas: React.FC = () => (useShuffledArenas() ? <Shuffled /> : null)
 export default ShuffledArenas

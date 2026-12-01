@@ -339,5 +339,3 @@ main .grid {
 .enemy-check > span:first-child {background-image: url('./images/beaver.png');}
 .breakable-check > span:first-child {background-image: url('./images/slam1.png');}
 .balloon-check > span:first-child {background-image: url('./images/balloon.png');}
-
-.dont-click {cursor: not-allowed;}

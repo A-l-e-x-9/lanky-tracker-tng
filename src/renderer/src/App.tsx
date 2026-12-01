@@ -5,15 +5,13 @@ import Ending from './components/settings/Ending'
 import LevelTable from './components/settings/LevelTable'
 import RuntimeSettings from './components/settings/RuntimeSettings'
 import SwitchsanitySelector from './components/settings/Switchsanity'
-import { currentMonth } from './assets/month-changer'
 import Kontracts from './components/settings/kontracts'
 
 const App = (): JSX.Element => {
-const isItOctober = currentMonth === 9 ? 'font-changer' : ''
   return (
     <>
       <main>
-        <article className={isItOctober}>
+        <article>
           <MoveTable />
           <Kontracts />
           <LevelTable />
