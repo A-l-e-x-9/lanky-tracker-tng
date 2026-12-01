@@ -25,6 +25,7 @@ const MillsEnemies: React.FC = () => {
     <DropPool>
       <ForestCheck
         id={5304}
+        checkType="Enemy"
         name="Enemy Near Snide's"
         region="Forest Area 1"
         canGetLogic={inStage.in && (day.in || (night.in && klump))}
@@ -32,6 +33,7 @@ const MillsEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5305}
+        checkType="Enemy"
         name="Enemy Near the Infamous Dirt Patch"
         region="Forest Area 1"
         canGetLogic={inStage.in && zinger.in}
@@ -39,6 +41,7 @@ const MillsEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5306}
+        checkType="Enemy"
         name="Enemy Near the Dark Attic"
         region="Forest Area 1"
         canGetLogic={inStage.in && ((day.in && klump) || night.in)}
@@ -46,6 +49,7 @@ const MillsEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5307}
+        checkType="Enemy"
         name="Enemy Near the Well Exit"
         region="Forest Area 1"
         canGetLogic={inStage.in && zinger.in}
@@ -53,6 +57,7 @@ const MillsEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5308}
+        checkType="Enemy"
         name="Enemy Near the Blue Tunnel"
         region="Forest Area 1"
         canGetLogic={inStage.in && ((day.in && klump) || night.in)}
@@ -60,6 +65,7 @@ const MillsEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5309}
+        checkType="Enemy"
         name="Enemy in the Front Mill"
         region="Forest Area 1"
         canGetLogic={day.in && zinger.in}
@@ -67,6 +73,7 @@ const MillsEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5310}
+        checkType="Enemy"
         name="Enemy in the Back Mill"
         region="Forest Area 1"
         canGetLogic={day.in && (punch || hasMiniMonkey) && zinger.in}
@@ -74,6 +81,7 @@ const MillsEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5311}
+        checkType="Enemy"
         name="Enemy in the Winch Room"
         region="Forest Area 1"
         canGetLogic={inStage.in && diddy && hasClimbing && canSlam && zinger.in}
@@ -81,6 +89,7 @@ const MillsEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5312}
+        checkType="Enemy"
         name="Enemy at Thornvine Barn Area Entrance"
         region="Forest Area 1"
         canGetLogic={inStage.in && ((day.in && klump) || night.in)}
@@ -88,6 +97,7 @@ const MillsEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5313}
+        checkType="Enemy"
         name="Thornvine Outside Enemy 0"
         region="Forest Area 1"
         canGetLogic={inStage.in && ((day.in && klump) || night.in)}
@@ -95,6 +105,7 @@ const MillsEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5314}
+        checkType="Enemy"
         name="Thornvine Outside Enemy 1"
         region="Forest Area 1"
         canGetLogic={inStage.in && ((day.in && klump) || night.in)}
@@ -102,6 +113,7 @@ const MillsEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5315}
+        checkType="Enemy"
         name="Thornvine Outside Enemy 2"
         region="Forest Area 1"
         canGetLogic={inStage.in && zinger.in}
@@ -109,6 +121,7 @@ const MillsEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5316}
+        checkType="Enemy"
         name="Enemy Inside Thornvine Barn"
         region="Forest Area 1"
         canGetLogic={((night.in && strong && canSlam) || DKPortal) && klump}

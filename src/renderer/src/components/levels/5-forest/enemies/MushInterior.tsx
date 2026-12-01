@@ -16,6 +16,7 @@ const MushInteriorEnemies: React.FC = () => {
     <DropPool>
       <ForestCheck
         id={5336}
+        checkType="Enemy"
         name="Enemy Near the Mushroom Night Door"
         region="Inside the Giant Mushroom"
         canGetLogic={inStage.in && klump}
@@ -23,6 +24,7 @@ const MushInteriorEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5337}
+        checkType="Enemy"
         name="Enemy Near Kasplat 0"
         region="Inside the Giant Mushroom"
         canGetLogic={inStage.in && zinger.in}
@@ -30,6 +32,7 @@ const MushInteriorEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5338}
+        checkType="Enemy"
         name="Enemy Near Kasplat 1"
         region="Inside the Giant Mushroom"
         canGetLogic={inStage.in && zinger.in}
@@ -37,6 +40,7 @@ const MushInteriorEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5339}
+        checkType="Enemy"
         name="Enemy 0 in Lanky's Mushroom Bounce Room"
         region="Inside the Giant Mushroom"
         canGetLogic={roof.in && lanky && canSlam && zinger.in}
@@ -44,6 +48,7 @@ const MushInteriorEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5340}
+        checkType="Enemy"
         name="Enemy 1 in Lanky's Mushroom Bounce Room"
         region="Inside the Giant Mushroom"
         canGetLogic={roof.in && lanky && canSlam && zinger.in}
@@ -51,6 +56,7 @@ const MushInteriorEnemies: React.FC = () => {
       />
       <ForestCheck
         id={5341}
+        checkType="Enemy"
         name="Enemy in Chunky's Face Puzzle Room"
         region="Inside the Giant Mushroom"
         canGetLogic={inStage.in && chunky && canSlam && zinger.in}
