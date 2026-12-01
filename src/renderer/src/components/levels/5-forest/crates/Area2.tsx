@@ -1,21 +1,12 @@
 import CratePool from '@renderer/components/pools/Crates'
-import { useForestBean, useForestDay, useForestNight, useNightSwitch, useForestOwl, useForestMushroomTop, useTinyAntGb, useSlamForest, useForestBarn, useForestSpiderBoss, useLankyMushGb } from '@renderer/hooks/forest'
+import { useForestBean, useForestNight, useNightSwitch, useLankyMushGb } from '@renderer/hooks/forest'
 import { useShuffleCrates } from '@renderer/hooks/settings'
-import { useBalloon, useDiddy, usePunch, useDk } from '@renderer/hooks/kongs'
+import { useDk } from '@renderer/hooks/kongs'
 import ForestCheck from '../check'
 
 const Shuffled: React.FC = () => {
 const canPlantBean = useForestBean()
 const isNight = useForestNight() && useNightSwitch()
-const canReachArea4 = useForestOwl()
-const hasBalloon = useBalloon()
-const canGetNearTopOfShroom = useForestMushroomTop()
-const canReachStump = useTinyAntGb()
-const hasDiddy = useDiddy()
-const hasSlam = useSlamForest()
-const canGetInThornvine = useForestBarn()
-const canReachSpiderBoss = useForestSpiderBoss()
-const hasPrimatePunch = usePunch()
 const hasDK = useDk()
 const canReachLankysShroomTopGBs = useLankyMushGb()
   return (
