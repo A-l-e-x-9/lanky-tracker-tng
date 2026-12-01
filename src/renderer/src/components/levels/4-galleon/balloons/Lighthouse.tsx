@@ -58,8 +58,8 @@ const highGrab = useHighGrab()
         checkType="Balloon"
         name="Tiny's balloon in front of Snide's"
         region="Lighthouse Area"
-        canGetLogic={canReachLighthouseArea.in && (highTide || (hasAllBananaports && hasCannons && hasVines) && hasFeathers)}
-        canGetBreak={canReachLighthouseArea.out && (highGrab || hasJetbarrel || hasChunkyShip) && hasFeathers)}
+        canGetLogic={canReachLighthouseArea.in && (highTide || (hasAllBananaports && hasCannons && hasVines)) && hasFeathers}
+        canGetBreak={canReachLighthouseArea.out && (highGrab || hasJetbarrel || hasChunkyShip) && hasFeathers}
       />
     </BalloonPool>
   )

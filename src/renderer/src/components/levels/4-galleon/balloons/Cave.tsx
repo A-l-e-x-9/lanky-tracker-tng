@@ -50,4 +50,4 @@ const highGrab = useHighGrab()
   )
 }
 
-export default CaveBalloons\
+export default CaveBalloons
