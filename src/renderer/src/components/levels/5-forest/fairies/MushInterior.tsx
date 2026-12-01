@@ -12,6 +12,7 @@ const Shuffled: React.FC = () => {
     <FairyPool>
       <ForestCheck
         id={45016}
+        checkType="Fairy"
         name="Shuffled Fairy: Lower area"
         region="Inside the Giant Mushroom"
         canGetLogic={isBreathing.in}
@@ -19,6 +20,7 @@ const Shuffled: React.FC = () => {
       />
       <ForestCheck
         id={45017}
+        checkType="Fairy"
         name="Shuffled Fairy: Upper area"
         region="Inside the Giant Mushroom"
         canGetLogic={canReachShroomTop.in && hasCam}

@@ -18,7 +18,16 @@ const Shuffled: React.FC = () => {
   return (
     <FairyPool>
       <ForestCheck
+        id={45000}
+        checkType="Fairy"
+        name="Shuffled Fairy: Vanilla Location #1 (Thornvine Barn)"
+        region="Forest Area 1"
+        canGetLogic={vanillaFairy1.in}
+        canGetBreak={vanillaFairy1.out}
+      />
+      <ForestCheck
         id={45001}
+        checkType="Fairy"
         name="Shuffled Fairy: Vanilla Location #2 (Diddy's dark room)"
         region="Forest Area 1"
         canGetLogic={vanillaFairy2.in}
@@ -26,6 +35,7 @@ const Shuffled: React.FC = () => {
       />
       <ForestCheck
         id={45005}
+        checkType="Fairy"
         name="Shuffled Fairy: Above the main mill"
         region="Forest Area 1"
         canGetLogic={isInStage.in && (hasBalloon || hasClimbing) && hasCam}
@@ -33,6 +43,7 @@ const Shuffled: React.FC = () => {
       />
       <ForestCheck
         id={45006}
+        checkType="Fairy"
         name="Shuffled Fairy: Troff 'n' Scoff portal behind Thornvine"
         region="Forest Area 1"
         canGetLogic={(isNight.in || isDusk.in) && isBreathing.in}
@@ -40,6 +51,7 @@ const Shuffled: React.FC = () => {
       />
       <ForestCheck
         id={45007}
+        checkType="Fairy"
         name="Shuffled Fairy: Above Thornvine path"
         region="Forest Area 1"
         canGetLogic={(isNight.in || isDusk.in) && isBreathing.in}
@@ -47,6 +59,7 @@ const Shuffled: React.FC = () => {
       />
       <ForestCheck
         id={45008}
+        checkType="Fairy"
         name="Shuffled Fairy: In the winch room"
         region="Forest Area 1"
         canGetLogic={isInStage.in && (isNight.in || isDusk.in) && hasClimbing && hasSlam && hasCam}
@@ -54,6 +67,7 @@ const Shuffled: React.FC = () => {
       />
       <ForestCheck
         id={45009}
+        checkType="Fairy"
         name="Shuffled Fairy: In the front mill room"
         region="Forest Area 1"
         canGetLogic={(isDay.in || isDusk.in) && isBreathing.in}
@@ -61,10 +75,27 @@ const Shuffled: React.FC = () => {
       />
       <ForestCheck
         id={45010}
+        checkType="Fairy"
         name="Shuffled Fairy: In Lanky's attic"
         region="Forest Area 1"
         canGetLogic={isInStage.in && (hasBalloon || hasClimbing) && (isNight.in || isDusk.in) && hasCam}
         canGetBreak={isInStage.out && (hasBalloon || hasClimbing) && (isNight.out || isDusk.out) && hasCam}
+      />
+      <ForestCheck
+        id={45011}
+        checkType="Fairy"
+        name="Shuffled Fairy: In the back mill room"
+        region="Forest Area 1"
+        canGetLogic={canReachSpiderBoss.in && hasCam}
+        canGetBreak={canReachSpiderBoss.out && hasCam}
+      />
+      <ForestCheck
+        id={45012}
+        checkType="Fairy"
+        name="Shuffled Fairy: Not afraid of spiders"
+        region="Forest Area 1"
+        canGetLogic={canReachSpiderBoss.in && hasCam}
+        canGetBreak={canReachSpiderBoss.out && hasCam}
       />
     </FairyPool>
   )
