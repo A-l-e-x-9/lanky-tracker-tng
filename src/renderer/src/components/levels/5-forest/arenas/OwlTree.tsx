@@ -1,10 +1,10 @@
 import ArenaPool from '@renderer/components/pools/Arenas'
-import {  } from '@renderer/hooks/forest'
+import { useForestOwl } from '@renderer/hooks/forest'
 import { useShuffledArenas } from '@renderer/hooks/settings'
 import ForestCheck from '../check'
-import {  } from '@renderer/hooks/kongs'
 
 const Shuffled: React.FC = () => {
+const canReachArea4 = useForestOwl()
   return (
     <ArenaPool>
       <ForestCheck
