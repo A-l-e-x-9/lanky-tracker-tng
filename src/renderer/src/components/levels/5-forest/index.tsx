@@ -66,6 +66,7 @@ return (
     <TinyMedal />
     <ChunkyMedal />
     <BoulderLocations />
+    <ForestBalloons />
     <BossCheck />
     <ForestShops />
     <DropPool>
