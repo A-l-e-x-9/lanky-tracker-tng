@@ -1,7 +1,7 @@
 import CratePool from '@renderer/components/pools/Crates'
-import { useGeneralThing, useForestMushroomTop, useSlamForest, useForestSpiderBoss, useLankyMushGb } from '@renderer/hooks/forest'
+import { useGeneralThing, useForestMushroomTop, useSlamForest, useLankyMushGb } from '@renderer/hooks/forest'
 import { useShuffleCrates } from '@renderer/hooks/settings'
-import { useTwirl, useChunky, usePunch, useDk } from '@renderer/hooks/kongs'
+import { useTwirl, useChunky, useDk } from '@renderer/hooks/kongs'
 import ForestCheck from '../check'
 
 const Shuffled: React.FC = () => {
@@ -10,8 +10,6 @@ const isHinaKagiyama = useTwirl()
 const hasChunky = useChunky()
 const canGetNearTopOfShroom = useForestMushroomTop()
 const hasSlam = useSlamForest()
-const canReachSpiderBoss = useForestSpiderBoss()
-const hasPrimatePunch = usePunch()
 const hasDK = useDk()
 const canReachLankysShroomTopGBs = useLankyMushGb()
   return (

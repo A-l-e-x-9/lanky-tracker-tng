@@ -1,18 +1,10 @@
 import CratePool from '@renderer/components/pools/Crates'
-import { useGeneralThing, useArena, useForestBean, useForestDay, useForestNight, useForestMushroomRoof, useForestOwl, useForestMushroomTop, useTinyAntGb, useSlamForest, useForestBarn, useForestSpiderBoss, useLankyMushGb } from '@renderer/hooks/forest'
+import { useForestBean, useForestDay, useForestNight, useForestMushroomRoof, useForestOwl, useForestMushroomTop, useTinyAntGb, useSlamForest, useForestBarn, useForestSpiderBoss, useLankyMushGb } from '@renderer/hooks/forest'
 import { useShuffleCrates } from '@renderer/hooks/settings'
 import { useTwirl, useClimbing, useRocket, useChunky, useBalloon, useDiddy, usePunch, useDk } from '@renderer/hooks/kongs'
 import ForestCheck from '../check'
-import CentralCrates from './Central'
-import Area1Crates from './Area1'
-import Area2Crates from './Area2'
-import Area3Crates from './Area3'
-import MushInteriorCrates from './Area3Inside'
-import Area4Crates from './Area4'
 
 const Shuffled: React.FC = () => {
-const isBreathing = useGeneralThing()
-const canReachVanillaArena = useArena()
 const canPlantBean = useForestBean()
 const isDay = useForestDay()
 const isNight = useForestNight()
@@ -76,7 +68,6 @@ const canReachLankysShroomTopGBs = useLankyMushGb()
       />
       <ForestCheck
         id={25040}
-        checkType="Melon Crate"
         name="Shuffled Melon Crate: Near the big tree's Jetbarrel"
         region="Forest Area 4"
         canGetLogic={canReachArea4.in}
