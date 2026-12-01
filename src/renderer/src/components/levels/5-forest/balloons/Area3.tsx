@@ -1,9 +1,13 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import ForestCheck from '../check'
-import {  } from '@renderer/hooks/forest'
-import {  } from '@renderer/hooks/kongs'
+import { useMushExteriorKasplat, useNightKasplat } from '@renderer/hooks/forest'
+import { useFeather, usePineapple } from '@renderer/hooks/kongs'
 
 const Area3: React.FC = () => {
+const canReachMiddleOfShroom = useMushExteriorKasplat()
+const canReachChunkyKasplat = useNightKasplat()
+const hasFeathers = useFeather()
+const hasPineapples = usePineapple()
   return (
     <BalloonPool>
       <ForestCheck

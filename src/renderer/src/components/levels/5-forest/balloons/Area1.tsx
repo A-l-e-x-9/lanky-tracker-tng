@@ -1,7 +1,7 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import ForestCheck from '../check'
 import { usePlayForest, useForestDay, useForestNight, useFrontMillPortal, useSlamForest, useDaySwitch, useNightSwitch } from '@renderer/hooks/forest'
-import { useCoconut, useSlam, usePeanut, useClimbing } from '@renderer/hooks/kongs'
+import { useCoconut, useSlam, usePeanut, useClimbing, useFeather } from '@renderer/hooks/kongs'
 
 const Area1: React.FC = () => {
 const isBreathing = usePlayForest()
@@ -13,6 +13,7 @@ const canSlamBox = useSlam()          //have to do this stupid bullshit
 const canSlamSwitch = useSlamForest() //to account for the possibility of you having Forest's slam level set to "No Slam" in Front Mill
 const hasPeanuts = usePeanut()
 const hasClimbing = useClimbing()
+const hasFeathers = useFeather()
   return (
     <BalloonPool>
       <ForestCheck
