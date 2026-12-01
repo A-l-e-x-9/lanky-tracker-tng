@@ -8,6 +8,7 @@ const DiddyLighthouse: React.FC = () => {
   <GBPool>
     <GalleonCheck
       id={4010}
+      checkType="Golden Banana"
       name="Top of the Lighthouse"
       region="Lighthouse Area"
       canGetLogic={shipGb.in}

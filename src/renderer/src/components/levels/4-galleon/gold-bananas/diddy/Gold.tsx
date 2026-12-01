@@ -8,6 +8,7 @@ const DiddyGold: React.FC = () => {
   <GBPool>
     <GalleonCheck
       id={4011}
+      checkType="Bonus Barrel"
       name="Diddy's Gold Tower Barrel"
       region="Treasure Room"
       canGetLogic={goldGb.in}

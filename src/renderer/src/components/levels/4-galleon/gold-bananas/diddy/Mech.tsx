@@ -8,6 +8,7 @@ const Mechfish: React.FC = () => {
   <GBPool>
     <GalleonCheck
       id={4012}
+      checkType="Golden Banana"
       name="The Mechfish Agenda"
       region="Shipyard Outskirts"
       canGetLogic={mechGb.in}
