@@ -8,6 +8,7 @@ const CannonGame: React.FC = () => {
   <GBPool>
     <GalleonCheck
       id={4041}
+      checkType="Golden Banana"
       name="Chunky's Cannon Game"
       region="Galleon Caves"
       canGetLogic={cannonGb.in}
