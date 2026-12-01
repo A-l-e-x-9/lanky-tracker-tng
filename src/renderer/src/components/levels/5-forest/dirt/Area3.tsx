@@ -1,5 +1,5 @@
 import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
-import { useGeneralDirt, useArena, useForestMushroomRoof } from '@renderer/hooks/forest'
+import { useGeneralDirt, useArena, useForestMushroomRoof, useForestMushroomTop } from '@renderer/hooks/forest'
 import { useShuffleDirt } from '@renderer/hooks/settings'
 import { useTwirl, useClimbing, useRocket, useChunky, useShockwave } from '@renderer/hooks/kongs'
 import ForestCheck from '../check'
@@ -13,6 +13,7 @@ const hasClimbing = useClimbing()
 const hasJetbarrel = useRocket()
 const hasChunky = useChunky()
 const canReachTopOfShroom = useForestMushroomRoof()
+const canGetNearTopOfShroom = useForestMushroomTop()
   return (
     <RainbowCoinPool>
       <ForestCheck

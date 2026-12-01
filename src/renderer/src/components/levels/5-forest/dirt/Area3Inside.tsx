@@ -1,11 +1,12 @@
-import CratePool from '@renderer/components/pools/Crates'
-import { useGeneralThing, useForestMushroomTop, useSlamForest, useLankyMushGb } from '@renderer/hooks/forest'
-import { useShuffleCrates } from '@renderer/hooks/settings'
-import { useTwirl, useChunky, useDk } from '@renderer/hooks/kongs'
+import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
+import { useGeneralDirt, useForestMushroomTop, useSlamForest, useLankyMushGb } from '@renderer/hooks/forest'
+import { useShuffleDirt } from '@renderer/hooks/settings'
+import { useTwirl, useChunky, useDk, useShockwave } from '@renderer/hooks/kongs'
 import ForestCheck from '../check'
 
 const Shuffled: React.FC = () => {
-const isBreathing = useGeneralThing()
+const isBreathing = useGeneralDirt()
+const hasShockwave = useShockwave()
 const isHinaKagiyama = useTwirl()
 const hasChunky = useChunky()
 const canGetNearTopOfShroom = useForestMushroomTop()
@@ -13,90 +14,90 @@ const hasSlam = useSlamForest()
 const hasDK = useDk()
 const canReachLankysShroomTopGBs = useLankyMushGb()
   return (
-    <CratePool>
+    <RainbowCoinPool>
       <ForestCheck
-        id={25065}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: At switch to Tiny's Bonus Barrel"
+        id={35065}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: At switch to Tiny's Bonus Barrel"
         region="Inside the Giant Mushroom"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
       />
       <ForestCheck
-        id={25066}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: At the gun switches for the Check of Legends"
+        id={35066}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: At the gun switches for the Check of Legends"
         region="Inside the Giant Mushroom"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
       />
       <ForestCheck
-        id={25067}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: At the bottom-most Check of Legends Barrel Cannon"
+        id={35067}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: At the bottom-most Check of Legends Barrel Cannon"
         region="Inside the Giant Mushroom"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
       />
       <ForestCheck
-        id={25068}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Near the vines to the Night Door"
+        id={35068}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Near the vines to the Night Door"
         region="Inside the Giant Mushroom"
-        canGetLogic={canGetNearTopOfShroom.in}
-        canGetBreak={canGetNearTopOfShroom.out}
+        canGetLogic={canGetNearTopOfShroom.in && hasShockwave}
+        canGetBreak={canGetNearTopOfShroom.out && hasShockwave}
       />
       <ForestCheck
-        id={25069}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: At the second Check of Legends Barrel Cannon"
+        id={35069}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: At the second Check of Legends Barrel Cannon"
         region="Inside the Giant Mushroom"
-        canGetLogic={canGetNearTopOfShroom.in && isHinaKagiyama}
-        canGetBreak={canGetNearTopOfShroom.out && hasDK}
+        canGetLogic={canGetNearTopOfShroom.in && isHinaKagiyama && hasShockwave}
+        canGetBreak={canGetNearTopOfShroom.out && hasDK && hasShockwave}
       />
       <ForestCheck
-        id={25070}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: At the third Check of Legends Barrel Cannon"
+        id={35070}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: At the third Check of Legends Barrel Cannon"
         region="Inside the Giant Mushroom"
-        canGetLogic={canGetNearTopOfShroom.in}
-        canGetBreak={canGetNearTopOfShroom.out}
+        canGetLogic={canGetNearTopOfShroom.in && hasShockwave}
+        canGetBreak={canGetNearTopOfShroom.out && hasShockwave}
       />
       <ForestCheck
-        id={25071}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: At top viney platform"
+        id={35071}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: At top viney platform"
         region="Inside the Giant Mushroom"
-        canGetLogic={canGetNearTopOfShroom.in}
-        canGetBreak={canGetNearTopOfShroom.out}
+        canGetLogic={canGetNearTopOfShroom.in && hasShockwave}
+        canGetBreak={canGetNearTopOfShroom.out && hasShockwave}
       />
       <ForestCheck
-        id={25073}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Back of Lanky's Zinger room"
+        id={35073}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Back of Lanky's Zinger room"
         region="Inside the Giant Mushroom"
-        canGetLogic={canReachLankysShroomTopGBs.in}
-        canGetBreak={canReachLankysShroomTopGBs.out}
+        canGetLogic={canReachLankysShroomTopGBs.in && hasShockwave}
+        canGetBreak={canReachLankysShroomTopGBs.out && hasShockwave}
       />
       <ForestCheck
-        id={25074}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: Back of Lanky's mushroom slam room"
+        id={35074}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: Back of Lanky's mushroom slam room"
         region="Inside the Giant Mushroom"
-        canGetLogic={canReachLankysShroomTopGBs.in}
-        canGetBreak={canReachLankysShroomTopGBs.out}
+        canGetLogic={canReachLankysShroomTopGBs.in && hasShockwave}
+        canGetBreak={canReachLankysShroomTopGBs.out && hasShockwave}
       />
       <ForestCheck
-        id={25075}
-        checkType="Melon Crate"
-        name="Shuffled Melon Crate: At Chunky's face puzzle"
+        id={35075}
+        checkType="Rainbow Coin"
+        name="Shuffled Dirt Patch: At Chunky's face puzzle"
         region="Inside the Giant Mushroom"
-        canGetLogic={canGetNearTopOfShroom.in && hasChunky && hasSlam}
-        canGetBreak={canGetNearTopOfShroom.out && hasChunky && hasSlam}
+        canGetLogic={canGetNearTopOfShroom.in && hasChunky && hasSlam && hasShockwave}
+        canGetBreak={canGetNearTopOfShroom.out && hasChunky && hasSlam && hasShockwave}
       />
-    </CratePool>
+    </RainbowCoinPool>
   )
 }
 
-const MushInteriorCrates: React.FC = () => (useShuffleCrates() ? <Shuffled /> : null)
-export default MushInteriorCrates
+const MushInteriorDirt: React.FC = () => (useShuffleCrates() ? <Shuffled /> : null)
+export default MushInteriorDirt
