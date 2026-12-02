@@ -14,7 +14,32 @@ const canDoLanky5DI = useLankyIglooGb()
   return (
     <CratePool>
       <CavesCheck
+        id={26001}
+        checkType="Melon Crate"
+        name="Shuffled Melon Crate: In the Giant Kosha's area"
+        region="Caves Igloo"
+        canGetLogic={canDoKoshaGB.in && hasMonkeyport}
+        canGetBreak={canDoKoshaGB.out && hasMonkeyport}
+      />
+      <CavesCheck
+        id={26002}
+        checkType="Melon Crate"
+        name="Shuffled Melon Crate: In Tiny's Monkeyport igloo"
+        region="Caves Igloo"
+        canGetLogic={canDoTinyIglooGB.in}
+        canGetBreak={canDoTinyIglooGB.out}
+      />
+      <CavesCheck
+        id={26003}
+        checkType="Melon Crate"
+        name="Shuffled Melon Crate: In the Giant Kosha igloo"
+        region="Caves Igloo"
+        canGetLogic={canDoKoshaGB.in}
+        canGetBreak={canDoKoshaGB.out}
+      />
+      <CavesCheck
         id={26007}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In front of the 5DI"
         region="Caves Igloo"
         canGetLogic={isBreathing.in}
@@ -22,6 +47,7 @@ const canDoLanky5DI = useLankyIglooGb()
       />
       <CavesCheck
         id={26041}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Vanilla Warp 1 at igloos"
         region="Caves Igloo"
         canGetLogic={isBreathing.in}
@@ -29,6 +55,7 @@ const canDoLanky5DI = useLankyIglooGb()
       />
       <CavesCheck
         id={26044}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Vanilla Warp 3 at igloos"
         region="Caves Igloo"
         canGetLogic={isBreathing.in}
@@ -36,6 +63,7 @@ const canDoLanky5DI = useLankyIglooGb()
       />
       <CavesCheck
         id={26050}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Behind DK's 5DI maze"
         region="Caves Igloo"
         canGetLogic={canReachIgloo.in && hasBongoes}
@@ -43,6 +71,7 @@ const canDoLanky5DI = useLankyIglooGb()
       />
       <CavesCheck
         id={26051}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In Diddy's 5DI room"
         region="Caves Igloo"
         canGetLogic={canReachIgloo.in && hasGuitar}
@@ -50,6 +79,7 @@ const canDoLanky5DI = useLankyIglooGb()
       />
       <CavesCheck
         id={26052}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: A high platform in Lanky's 5DI room"
         region="Caves Igloo"
         canGetLogic={canDoLanky5DI.in}
@@ -57,6 +87,7 @@ const canDoLanky5DI = useLankyIglooGb()
       />
       <CavesCheck
         id={26053}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Opposite Tiny's 5DI room entrance"
         region="Caves Igloo"
         canGetLogic={canReachIgloo.in && hasSax}
