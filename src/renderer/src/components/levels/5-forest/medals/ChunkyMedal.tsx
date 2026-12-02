@@ -17,6 +17,7 @@ const ChunkyMedal: React.FC = () => {
     <BananaMedalPool>
     <ForestCheck
       id={5104}
+      checkType="Medal"
       name="Chunky's Medal"
       region="Banana Medals"
       canGetLogic={inLogic >= cbCount}
@@ -26,6 +27,7 @@ const ChunkyMedal: React.FC = () => {
     <HalfMedalPool>
     <ForestCheck
       id={5204}
+      checkType="Half-Medal"
       name="Chunky's Half-Medal"
       region="Banana Medals"
       canGetLogic={inLogic >= halfMedal}
