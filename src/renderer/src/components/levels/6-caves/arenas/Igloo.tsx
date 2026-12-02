@@ -1,10 +1,14 @@
 import ArenaPool from '@renderer/components/pools/Arenas'
-import { useGeneralThing } from '@renderer/hooks/caves'
+import { useGeneralThing, useChunkyClearGb, useTinyIglooGb } from '@renderer/hooks/caves'
+import { useMonkeyport } from '@renderer/hooks/kongs'
 import { useShuffledArenas } from '@renderer/hooks/settings'
 import CavesCheck from '../check'
 
 const Shuffled: React.FC = () => {
 const isBreathing = useGeneralThing()
+const canDoKoshaGB = useChunkyClearGb()
+const hasMonkeyport = useMonkeyport()
+const canDoTinyIglooGB = useTinyIglooGb()
   return (
     <ArenaPool>
       <CavesCheck
