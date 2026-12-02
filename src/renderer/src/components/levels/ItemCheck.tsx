@@ -6,8 +6,8 @@ import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 export type LevelCheckProps = {
   id: number
-  checkType: SelectableCheckTypes
-  checkType2?: SelectableCheckTypes
+  checkType: selectableCheckTypes
+  checkType2?: selectableCheckTypes
   name: string
   region?: SelectableRegionValues
   canGetLogic?: boolean
@@ -59,18 +59,18 @@ const ItemCheck: React.FC<ItemCheckProps> = (props) => {
     rowNames.push('checked')
   }
   if (isFoolish
-  || (isCoCoinCheck && props.checkType === 'Company Coin' && !coCoinsInRotation)
-  || (isMedalCheck && props.checkType === 'Medal' && !medalsInRotation)
-  || ((isBossCheck || isKRoolsChallenge || (isKeyCheck && !keysInRotation)) && props.checkType === 'Boss')
-  || (isKillTheWabbit && props.id === 6042)
-  || (isBonusSeed || isKRoolsChallenge) && props.checkType === 'Bonus Barrel'
-  || (isDKArcadeSeed && props.id === 3005)
-  || (isToyMonsterSeed && props.id === 3040)) {
+  || (isCoCoinCheck && checkType === 'Company Coin' && !coCoinsInRotation)
+  || (isMedalCheck && checkType === 'Medal' && !medalsInRotation)
+  || ((isBossCheck || isKRoolsChallenge || (isKeyCheck && !keysInRotation)) && checkType === 'Boss')
+  || (isKillTheWabbit && id === 6042)
+  || (isBonusSeed || isKRoolsChallenge) && checkType === 'Bonus Barrel'
+  || (isDKArcadeSeed && id === 3005)
+  || (isToyMonsterSeed && id === 3040)) {
     rowNames.push('foolish')
   } else if (isHoard) {
     rowNames.push('woth')
   } else {
-    switch (props.checkType) {
+    switch (checkType) {
       case 'Golden Banana':
         rowNames.push('gb-check')
         break
