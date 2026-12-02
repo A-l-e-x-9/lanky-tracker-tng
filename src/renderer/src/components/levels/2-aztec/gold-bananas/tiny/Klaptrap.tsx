@@ -10,7 +10,7 @@ const TinyKlaptrap: React.FC = () => {
   <Miniboss>
     <AztecCheck
       id={2030}
-      checkType="Miniboss/Gauntlet"
+      checkType="Gauntlet/Miniboss"
       name="Tiny's Klaptrap Gauntlet"
       region="Tiny Temple"
       canGetLogic={klaptrapGb.in}
