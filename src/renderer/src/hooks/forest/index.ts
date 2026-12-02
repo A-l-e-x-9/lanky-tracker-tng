@@ -189,8 +189,8 @@ export const useForestSpiderBoss = (): LogicBool => {
   const DKPortal1 = useBackMillPortal()
   const DKPortal2 = useFrontMillPortal()
   return {
-    in: (day.in && punch && night.in && mini) || (dusk.in && (punch || mini)) || (DKPortal1 && night.in),
-    out: (day.out && punch && night.out && mini) || (dusk.out && (punch || mini)) || (DKPortal2 && mini && night.out)
+    in: (day.in && punch && night.in && mini) || (DKPortal1 && night.in),
+    out: (day.out && punch && night.out && mini) || (DKPortal2 && mini && night.out)
   }
 }
 

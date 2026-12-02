@@ -6,8 +6,8 @@ import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 export type LevelCheckProps = {
   id: number
-  checkType: selectableCheckTypes
-  checkType2?: selectableCheckTypes
+  checkType: SelectableCheckTypes
+  checkType2?: SelectableCheckTypes
   name: string
   region?: SelectableRegionValues
   canGetLogic?: boolean
@@ -69,80 +69,82 @@ const ItemCheck: React.FC<ItemCheckProps> = (props) => {
     rowNames.push('foolish')
   } else if (isHoard) {
     rowNames.push('woth')
-  } else switch (props.checkType) {
-    case 'Golden Banana':
-      rowNames.push('gb-check')
-      break
-    case 'Bonus Barrel':
-      rowNames.push('bonus-check')
-      break
-    case 'Minecart/Race':
-      rowNames.push('minecart-race-check')
-      break
-    case 'Gauntlet/Miniboss':
-      rowNames.push('gauntlet-miniboss-check')
-      break
-    case 'Kong':
-      rowNames.push('kong-check')
-      break
-    case 'Shop':
-      rowNames.push('shop-check')
-      break
-    case 'Kasplat':
-      rowNames.push('kasplat-check')
-      break
-    case 'Medal':
-      rowNames.push('medal-check')
-      break
-    case 'Half-Medal':
-      rowNames.push('half-medal-check')
-      break
-    case 'Fairy':
-      rowNames.push('fairy-check')
-      break
-    case 'Rainbow Coin':
-      rowNames.push('rainbow-coin-check')
-      break
-    case 'Crown':
-      rowNames.push('crown-check')
-      break
-    case 'Wrinkly Door':
-      rowNames.push('wrinkly-door-check')
-      break
-    case 'Boss':
-      rowNames.push('boss-check')
-      break
-    case 'Melon Crate':
-      rowNames.push('melon-crate-check')
-      break
-    case 'Pearl':
-      rowNames.push('pearl-check')
-      break
-    case 'The Bean™':
-      rowNames.push('THE-BEAN')
-      break
-    case 'Company Coin':
-      rowNames.push('co-coin-check')
-      break
-    case 'Boulder':
-      rowNames.push('boulder-check')
-      break
-    case 'Enemy':
-      rowNames.push('enemy-check')
-      break
-    case 'Fungi Forest Time':
-      rowNames.push('time-check')
-      break
-    case 'Other Breakable':
-      rowNames.push('breakable-check')
-      break
-    case 'Balloon':
-      rowNames.push('balloon-check')
-      break
-    case 'Minecart/Race' && checkType2 === 'Bonus Barrel':
-      rowNames.push('minecart-bonus-check')
-      break
-    default: //Push nothing.
+  } else {
+    switch (props.checkType) {
+      case 'Golden Banana':
+        rowNames.push('gb-check')
+        break
+      case 'Bonus Barrel':
+        rowNames.push('bonus-check')
+        break
+      case 'Minecart/Race':
+        rowNames.push('minecart-race-check')
+        break
+      case 'Gauntlet/Miniboss':
+        rowNames.push('gauntlet-miniboss-check')
+        break
+      case 'Kong':
+        rowNames.push('kong-check')
+        break
+      case 'Shop':
+        rowNames.push('shop-check')
+        break
+      case 'Kasplat':
+        rowNames.push('kasplat-check')
+        break
+      case 'Medal':
+        rowNames.push('medal-check')
+        break
+      case 'Half-Medal':
+        rowNames.push('half-medal-check')
+        break
+      case 'Fairy':
+        rowNames.push('fairy-check')
+        break
+      case 'Rainbow Coin':
+        rowNames.push('rainbow-coin-check')
+        break
+      case 'Crown':
+        rowNames.push('crown-check')
+        break
+      case 'Wrinkly Door':
+        rowNames.push('wrinkly-door-check')
+        break
+      case 'Boss':
+        rowNames.push('boss-check')
+        break
+      case 'Melon Crate':
+        rowNames.push('melon-crate-check')
+        break
+      case 'Pearl':
+        rowNames.push('pearl-check')
+        break
+      case 'The Bean™':
+        rowNames.push('THE-BEAN')
+        break
+      case 'Company Coin':
+        rowNames.push('co-coin-check')
+        break
+      case 'Boulder':
+        rowNames.push('boulder-check')
+        break
+      case 'Enemy':
+        rowNames.push('enemy-check')
+        break
+      case 'Fungi Forest Time':
+        rowNames.push('time-check')
+        break
+      case 'Other Breakable':
+        rowNames.push('breakable-check')
+        break
+      case 'Balloon':
+        rowNames.push('balloon-check')
+        break
+      case 'Minecart/Race' && checkType2 === 'Bonus Barrel':
+        rowNames.push('minecart-bonus-check')
+        break
+      default: //Push nothing.
+    }
   }
   
   const classNames = rowNames.join(' ')
