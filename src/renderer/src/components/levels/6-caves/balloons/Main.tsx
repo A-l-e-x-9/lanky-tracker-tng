@@ -1,11 +1,13 @@
+import useDonkStore from '@renderer/store'
+import { useShallow } from 'zustand/react/shallow'
 import BalloonPool from '@renderer/components/pools/Balloons'
 import CavesCheck from '../check'
-import { useGeneralThing, useCavesMiniFunky, useTinyCaveGb } from '@renderer/hooks/caves'
-import { useCoconut, usePeanut, useGrape, useFeather, usePineapple } from '@renderer/hooks/kongs'
+import { useGeneralThing, useCavesMiniFunky, useTinyCaveGb, useIceWalls } from '@renderer/hooks/caves'
+import { useCoconut, usePeanut, useGrape, useFeather, usePineapple, usePunch, useCharge } from '@renderer/hooks/kongs'
 
 const MainBalloons: React.FC = () => {
 const isBreathing = useGeneralThing()
-const canReachTinyRoom = useTinyCaveGb()
+const canReachTinyMiniRoom = useTinyCaveGb()
 const canReachW4Room = useCavesMiniFunky()
 const hasCoconuts = useCoconut()
 const hasPeanuts = usePeanut()
