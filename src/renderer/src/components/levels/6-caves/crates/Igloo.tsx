@@ -1,7 +1,7 @@
 import CratePool from '@renderer/components/pools/Crates'
-import { useGeneralThing, useCavesIgloo, useLankyIglooGb } from '@renderer/hooks/caves'
+import { useGeneralThing, useCavesIgloo, useLankyIglooGb, useChunkyClearGb } from '@renderer/hooks/caves'
 import { useShuffleCrates } from '@renderer/hooks/settings'
-import { useBongos, useSax, useGuitar } from '@renderer/hooks/kongs'
+import { useBongos, useSax, useGuitar, useMonkeyport } from '@renderer/hooks/kongs'
 import CavesCheck from '../check'
 
 const Shuffled: React.FC = () => {
@@ -11,6 +11,8 @@ const hasBongoes = useBongos()
 const hasSax = useSax()
 const hasGuitar = useGuitar()
 const canDoLanky5DI = useLankyIglooGb()
+const canDoKoshaGB = useChunkyClearGb()
+const hasMonkeyport = useMonkeyport()
   return (
     <CratePool>
       <CavesCheck
