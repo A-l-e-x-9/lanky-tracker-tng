@@ -8,6 +8,7 @@ const TransparentIgloo: React.FC = () => {
   <GBPool>
     <CavesCheck
       id={6041}
+      checkType="Golden Banana"
       name="Chunky's Transparent Igloo to the Giant Kosha"
       region="Caves Igloo"
       canGetLogic={clearGb.in}

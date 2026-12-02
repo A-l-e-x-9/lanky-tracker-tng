@@ -8,6 +8,7 @@ return (
 <GBPool>
   <CavesCheck
     id={6040}
+    checkType="Golden Banana"
     name="Chunky's Gorilla Gone Room Near the Start"
     region="Crystal Caves Main"
     canGetLogic={canDo.in}

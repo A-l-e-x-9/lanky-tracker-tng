@@ -13,6 +13,7 @@ return (
 <GBPool>
   <CavesCheck
     id={6042}
+    checkType="Boss"
     name="Chunky's 5-Door Igloo Room"
     region="Caves Igloo"
     canGetLogic={thatFuckingRabbit.in}
@@ -26,6 +27,7 @@ return (
 <Miniboss>
   <CavesCheck
     id={6042}
+    checkType="Gauntlet/Miniboss"
     name="Chunky's 5-Door Igloo Room"
     region="Caves Igloo"
     canGetLogic={thatFuckingRabbit.in}
