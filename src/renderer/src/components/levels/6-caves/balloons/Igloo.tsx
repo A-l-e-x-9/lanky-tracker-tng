@@ -1,9 +1,21 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import CavesCheck from '../check'
-import {  } from '@renderer/hooks/caves'
-import {  } from '@renderer/hooks/kongs'
+import { useCavesIgloo } from '@renderer/hooks/caves'
+import { useBongos, useGuitar, useTrombone, useSax, useTriangle, useCoconut, usePeanut, useGrape, useFeather, usePineapple, useBalloon } from '@renderer/hooks/kongs'
 
 const IglooBalloons: React.FC = () => {
+const canGetInto5DI = useCavesIgloo()
+const hasBongoes = useBongos()
+const hasCoconuts = useCoconut()
+const hasGuitar = useGuitar()
+const hasPeanuts = usePeanut()
+const hasTrombone = useTrombone()
+const hasGrapes = useGrape()
+const hasBalloon = useBalloon()
+const hasSax = useSax()
+const hasFeathers = useFeather()
+const hasTriangle = useTriangle()
+const hasPineapples = usePineapple()
   return (
     <BalloonPool>
       <CavesCheck
