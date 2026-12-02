@@ -4,9 +4,6 @@ import IglooKasplats from './Igloo'
 import CabinKasplats from './Cabins'
 
 const Shuffled: React.FC = () => {
-const isBreathing = useGeneralThing()
-const canDoGiantKoshaGB = useChunkyClearGb()
-const hasMonkeyport = useMonkeyport()
   return (
     <KasplatPool>
       <MainKasplats />

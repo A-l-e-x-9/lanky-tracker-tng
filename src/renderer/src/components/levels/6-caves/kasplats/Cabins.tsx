@@ -12,6 +12,7 @@ const hasBongoes = useBongos()
     <KasplatPool>
       <CavesCheck
         id={56003}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Tiny's Vanilla Location (a high platform near Candy's)"
         region="Caves Cabins"
         canGetLogic={tinyVanillaKasplat.in}
@@ -19,6 +20,7 @@ const hasBongoes = useBongos()
       />
       <CavesCheck
         id={56008}
+        checkType="Kasplat"
         name="Shuffled Kasplat: At warp 5, 5DC-side"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -26,6 +28,7 @@ const hasBongoes = useBongos()
       />
       <CavesCheck
         id={56009}
+        checkType="Kasplat"
         name="Shuffled Kasplat: Across the river from Candy's"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -33,6 +36,7 @@ const hasBongoes = useBongos()
       />
       <CavesCheck
         id={56017}
+        checkType="Kasplat"
         name="Shuffled Kasplat: In DK's 5DC room"
         region="Caves Cabins"
         canGetLogic={isBreathing.in && hasBongoes}
