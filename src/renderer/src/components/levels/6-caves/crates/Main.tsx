@@ -1,9 +1,9 @@
 import useDonkStore from '@renderer/store'
 import { useShallow } from 'zustand/react/shallow'
 import CratePool from '@renderer/components/pools/Crates'
-import { useGeneralThing, useCavesPillar, useLankyCastleGb, useTinyCaveGb, useIceWalls } from '@renderer/hooks/caves'
+import { useGeneralThing, useCavesPillar, useLankyCastleGb, useTinyCaveGb, useIceWalls, useCavesMiniFunky } from '@renderer/hooks/caves'
 import { useShuffleCrates } from '@renderer/hooks/settings'
-import { useRocket, useTwirl, useDk, useBalloon, useHighGrab, usePunch, useCharge } from '@renderer/hooks/kongs'
+import { useRocket, useTwirl, useDk, useBalloon, useHighGrab, usePunch, useCharge, useChunky, useBarrel } from '@renderer/hooks/kongs'
 import CavesCheck from '../check'
 
 const Shuffled: React.FC = () => {
@@ -16,8 +16,11 @@ const canDoIceCastle = useLankyCastleGb()
 const hasBalloon = useBalloon()
 const canHighGrab = useHighGrab()
 const canDoShrinkGB = useTinyCaveGb()
+const canReachWarp4 = useCavesMiniFunky()
 const hasPunch = usePunch()
 const hasCharge = useCharge()
+const hasChunky = useChunky()
+const hasBarrels = useBarrel()
 const canGetPastIceWalls = useIceWalls()
 const boulderSwitchsanity = useDonkStore(useShallow((state) => state.switchsanitySwitches.cavesBoulder))
 const snideSwitchsanity = useDonkStore(useShallow((state) => state.switchsanitySwitches.cavesSnide))
