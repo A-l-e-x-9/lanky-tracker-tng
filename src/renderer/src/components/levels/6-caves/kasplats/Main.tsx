@@ -1,5 +1,5 @@
 import KasplatPool from '@renderer/components/pools/Kasplats'
-import { useGeneralThing, useIceCastleKasplat, usePillarKasplat, useFunkyKasplat, useCanAccessSnide, useTinyCaveGb, useSlam } from '@renderer/hooks/caves'
+import { useGeneralThing, useIceCastleKasplat, usePillarKasplat, useFunkyKasplat, useCanAccessSnide, useTinyCaveGb, useSlamCaves } from '@renderer/hooks/caves'
 import { useShuffleKasplats } from '@renderer/hooks/settings'
 import { useAnyGun, useAnyMusic, useDive, useBalloon, useHighGrab } from '@renderer/hooks/kongs'
 import CavesCheck from '../check'

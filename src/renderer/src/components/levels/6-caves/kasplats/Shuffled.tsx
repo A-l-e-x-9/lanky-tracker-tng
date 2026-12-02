@@ -3,7 +3,7 @@ import MainKasplats from './Main'
 import IglooKasplats from './Igloo'
 import CabinKasplats from './Cabins'
 
-const Shuffled: React.FC = () => {
+const ShuffledKasplats: React.FC = () => {
   return (
     <KasplatPool>
       <MainKasplats />
@@ -13,5 +13,4 @@ const Shuffled: React.FC = () => {
   )
 }
 
-const ShuffledKasplats: React.FC = () => (useShuffleKasplats() ? <Shuffled /> : null)
 export default ShuffledKasplats
