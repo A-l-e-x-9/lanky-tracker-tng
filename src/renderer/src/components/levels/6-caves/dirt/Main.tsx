@@ -1,9 +1,9 @@
-//import useDonkStore from '@renderer/store'
-//import { useShallow } from 'zustand/react/shallow'
+import useDonkStore from '@renderer/store'
+import { useShallow } from 'zustand/react/shallow'
 import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
-import {  } from '@renderer/hooks/caves'
+import { useTinyCaveGb, useIceWalls, useCavesMiniFunky, useCavesPillar, useLankyCastleGb } from '@renderer/hooks/caves'
 import { useShuffleDirt } from '@renderer/hooks/settings'
-import {  } from '@renderer/hooks/kongs'
+import { usePunch, useCharge, useHighGrab, useChunky, useBarrel, useDk } from '@renderer/hooks/kongs'
 import CavesCheck from '../check'
 
 const Shuffled: React.FC = () => {
@@ -19,6 +19,7 @@ const [didCheck] = useDonkStore(useShallow((state) => [state.checks]))
 const hasDK = useDk()
 const canDoLankyKasplat = useCavesPillar()
 const canDoIceCastle = useLankyCastleGb()
+const [snidesanity, moshiMoshiModo] = useDonkStore(useShallow((state) => [state.switchsanitySwitches.cavesSnide, state.switchsanitySwitches.cavesBoulder]))
   return (
     <RainbowCoinPool>
       <CavesCheck
@@ -42,7 +43,7 @@ const canDoIceCastle = useLankyCastleGb()
         checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In giant boulder room"
         region="Crystal Caves Main"
-        canGetLogic={(hasPunch || canGetPastIceWalls) && hasShockwave}
+        canGetLogic={((moshiMoshiModo === 0 ? hasCharge : hasPunch) || canGetPastIceWalls) && hasShockwave}
       />
       <CavesCheck
         id={36011}
@@ -113,7 +114,7 @@ const canDoIceCastle = useLankyCastleGb()
         checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near Snide's"
         region="Crystal Caves Main"
-        canGetLogic={(hasPunch || canGetPastIceWalls) && hasShockwave}
+        canGetLogic={((snidesanity === 0 ? hasCharge : hasPunch) || canGetPastIceWalls) && hasShockwave}
       />
       <CavesCheck
         id={36021}
