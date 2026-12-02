@@ -1,7 +1,7 @@
 import ArenaPool from '@renderer/components/pools/Arenas'
 import { useGeneralThing, useDkRotateGb } from '@renderer/hooks/caves'
 import { useShuffledArenas } from '@renderer/hooks/settings'
-import { useRocket, useBalloon, useBongos, useTrombone } from '@renderer/hooks/kongs'
+import { useRocket, useBalloon, useBongos, useTrombone, useGuitar, useSax } from '@renderer/hooks/kongs'
 import CavesCheck from '../check'
 
 const Shuffled: React.FC = () => {
@@ -11,6 +11,8 @@ const hasBalloon = useBalloon()
 const hasBongoes = useBongos()
 const hasTrombone = useTrombone()
 const canReachVanillaArena = useDkRotateGb()
+const hasGuitar = useGuitar()
+const hasSax = useSax()
   return (
     <ArenaPool>
       <CavesCheck
