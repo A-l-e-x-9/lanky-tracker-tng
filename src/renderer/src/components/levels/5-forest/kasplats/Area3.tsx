@@ -1,5 +1,5 @@
 import KasplatPool from '@renderer/components/pools/Kasplats'
-import { useGeneralThing, useMushExteriorKasplat, useNightKasplat, useForestMushroomTop, useForestMushroomRoof, useSlamForest } from '@renderer/hooks/forest'
+import { useGeneralThing, useMushExteriorKasplat, useNightKasplat, useForestMushroomTop, useForestMushroomRoof } from '@renderer/hooks/forest'
 import { useShuffleKasplats } from '@renderer/hooks/settings'
 import { useAnyGun, useAnyMusic, useOrange, useDive } from '@renderer/hooks/kongs'
 import ForestCheck from '../check'
@@ -68,5 +68,5 @@ const hasDiving = useDive()
   )
 }
 
-const Area2Kasplats: React.FC = () => (useShuffleKasplats() ? <Shuffled /> : null)
-export default Area2Kasplats
+const Area3Kasplats: React.FC = () => (useShuffleKasplats() ? <Shuffled /> : null)
+export default Area3Kasplats

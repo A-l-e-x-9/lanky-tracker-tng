@@ -3,6 +3,7 @@ import CentralKasplats from './Central'
 import Area1Kasplats from './Area1'
 import Area2Kasplats from './Area2'
 import Area3Kasplats from './Area3'
+import MushInteriorKasplats from './Area3Inside'
 
 const ShuffledKasplats: React.FC = () => {
   return (
@@ -11,14 +12,7 @@ const ShuffledKasplats: React.FC = () => {
     <Area1Kasplats />
     <Area2Kasplats />
     <Area3Kasplats />
-      <ForestCheck
-        id={55001}
-        checkType="Kasplat"
-        name="Shuffled Kasplat: Diddy's Vanilla Location (halfway up the Giant Shroom)"
-        region="Inside the Giant Mushroom"
-        canGetLogic={diddyVanillaKasplat.in}
-        canGetBreak={diddyVanillaKasplat.out}
-      />
+    <MushInteriorKasplats />
       <ForestCheck
         id={55002}
         checkType="Kasplat"
@@ -42,22 +36,6 @@ const ShuffledKasplats: React.FC = () => {
         region="Forest Area 4"
         canGetLogic={canReachArea4.in}
         canGetBreak={canReachArea4.out}
-      />
-      <ForestCheck
-        id={55017}
-        checkType="Kasplat"
-        name="Shuffled Kasplat: In Lanky's mushroom slam room"
-        region="Inside the Giant Mushroom"
-        canGetLogic={canReachLankyRooms.in}
-        canGetBreak={canReachLankyRooms.out}
-      />
-      <ForestCheck
-        id={55020}
-        checkType="Kasplat"
-        name="Shuffled Kasplat: In Chunky's face puzzle room"
-        region="Inside the Giant Mushroom"
-        canGetLogic={canReachTopOfShroom.in && hasChunky && hasSlam}
-        canGetBreak={canReachTopOfShroom.out && hasChunky && hasSlam}
       />
     </KasplatPool>
   )
