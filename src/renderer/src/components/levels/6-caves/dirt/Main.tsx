@@ -3,7 +3,7 @@ import { useShallow } from 'zustand/react/shallow'
 import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
 import { useGeneralDirt, useTinyCaveGb, useIceWalls, useCavesMiniFunky, useCavesPillar, useLankyCastleGb } from '@renderer/hooks/caves'
 import { useShuffleDirt } from '@renderer/hooks/settings'
-import { useShockwave, usePunch, useCharge, useHighGrab, useChunky, useBarrel, useDk } from '@renderer/hooks/kongs'
+import { useShockwave, usePunch, useCharge, useHighGrab, useChunky, useBarrel, useDk, useBalloon, useTwirl, useRocket } from '@renderer/hooks/kongs'
 import CavesCheck from '../check'
 
 const Shuffled: React.FC = () => {
@@ -22,6 +22,9 @@ const hasDK = useDk()
 const canDoLankyKasplat = useCavesPillar()
 const canDoIceCastle = useLankyCastleGb()
 const [snidesanity, moshiMoshiModo] = useDonkStore(useShallow((state) => [state.switchsanitySwitches.cavesSnide, state.switchsanitySwitches.cavesBoulder]))
+const hasBalloon = useBalloon()
+const hasJetbarrel = useRocket()
+const isHinaKagiyama = useTwirl()
   return (
     <RainbowCoinPool>
       <CavesCheck
