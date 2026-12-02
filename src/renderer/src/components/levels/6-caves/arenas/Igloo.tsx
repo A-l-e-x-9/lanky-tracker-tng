@@ -1,6 +1,6 @@
 import ArenaPool from '@renderer/components/pools/Arenas'
-import { useGeneralThing, useChunkyClearGb, useTinyIglooGb, useCavesIgloo, useLankyIglooGb } from '@renderer/hooks/caves'
-import { useMonkeyport, useRocket, useTwirl, useBongo } from '@renderer/hooks/kongs'
+import { useGeneralThing, useChunkyClearGb, useTinyIglooGb, useCavesIgloo, useLankyIglooGb, useIceWalls } from '@renderer/hooks/caves'
+import { useMonkeyport, useRocket, useTwirl, useBongos, useSax, usePunch, useChunky, useBarrels } from '@renderer/hooks/kongs'
 import { useShuffledArenas } from '@renderer/hooks/settings'
 import CavesCheck from '../check'
 
@@ -11,9 +11,14 @@ const hasMonkeyport = useMonkeyport()
 const canDoTinyIglooGB = useTinyIglooGb()
 const hasJetbarrel = useRocket()
 const isHinaKagiyama = useTwirl()
-const hasBongoes = useBongo()
+const hasBongoes = useBongos()
 const canReachIgloo = useCavesIgloo()
 const canDoLanky5DI = useLankyIglooGb()
+const hasSax = useSax()
+const hasPunch = usePunch()
+const canGetPastIceWalls = useIceWalls()
+const hasChunky = useChunky()
+const hasBarrels = useBarrels()
   return (
     <ArenaPool>
       <CavesCheck
