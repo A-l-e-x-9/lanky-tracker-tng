@@ -1,7 +1,9 @@
+import useDonkStore from '@renderer/store'
+import { useShallow } from 'zustand/react/shallow'
 import CratePool from '@renderer/components/pools/Crates'
-import { useGeneralThing, useCavesPillar, useLankyCastleGb, useTinyCaveGb } from '@renderer/hooks/caves'
+import { useGeneralThing, useCavesPillar, useLankyCastleGb, useTinyCaveGb, useIceWalls } from '@renderer/hooks/caves'
 import { useShuffleCrates } from '@renderer/hooks/settings'
-import { useRocket, useTwirl, useDk, useBalloon, useHighGrab } from '@renderer/hooks/kongs'
+import { useRocket, useTwirl, useDk, useBalloon, useHighGrab, usePunch, useCharge } from '@renderer/hooks/kongs'
 import CavesCheck from '../check'
 
 const Shuffled: React.FC = () => {
@@ -14,6 +16,12 @@ const canDoIceCastle = useLankyCastleGb()
 const hasBalloon = useBalloon()
 const canHighGrab = useHighGrab()
 const canDoShrinkGB = useTinyCaveGb()
+const hasPunch = usePunch()
+const hasCharge = useCharge()
+const canGetPastIceWalls = useIceWalls()
+const boulderSwitchsanity = useDonkStore(useShallow((state) => state.switchsanitySwitches.cavesBoulder))
+const snideSwitchsanity = useDonkStore(useShallow((state) => state.switchsanitySwitches.cavesSnide))
+const [didCheck] = useDonkStore(useShallow((state) => [state.checks]))
   return (
     <CratePool>
       <CavesCheck
@@ -37,8 +45,8 @@ const canDoShrinkGB = useTinyCaveGb()
         checkType="Melon Crate"
         name="Shuffled Melon Crate: In giant boulder room"
         region="Crystal Caves Main"
-        canGetLogic={isBreathing.in && (hasPunch || canGetPastIceWalls)}
-        canGetBreak={isBreathing.out && (hasPunch || canGetPastIceWalls)}
+        canGetLogic={isBreathing.in && ((boulderSwitchsanity === 0 ? hasCharge : hasPunch) || canGetPastIceWalls)}
+        canGetBreak={isBreathing.out && ((boulderSwitchsanity === 0 ? hasCharge : hasPunch) || canGetPastIceWalls)}
       />
       <CavesCheck
         id={26012}
@@ -101,7 +109,7 @@ const canDoShrinkGB = useTinyCaveGb()
         checkType="Melon Crate"
         name="Shuffled Melon Crate: Near Snide's"
         region="Crystal Caves Main"
-        canGetLogic={hasPunch || canGetPastIceWalls}
+        canGetLogic={(snideSwitchsanity === 0 ? hasCharge : hasPunch) || canGetPastIceWalls}
       />
       <CavesCheck
         id={26021}
