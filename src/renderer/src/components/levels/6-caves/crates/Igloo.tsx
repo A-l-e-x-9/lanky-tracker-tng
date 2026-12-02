@@ -1,5 +1,5 @@
 import CratePool from '@renderer/components/pools/Crates'
-import { useGeneralThing, useCavesIgloo, useLankyIglooGb, useChunkyClearGb } from '@renderer/hooks/caves'
+import { useGeneralThing, useCavesIgloo, useLankyIglooGb, useChunkyClearGb, useTinyPortGb } from '@renderer/hooks/caves'
 import { useShuffleCrates } from '@renderer/hooks/settings'
 import { useBongos, useSax, useGuitar, useMonkeyport } from '@renderer/hooks/kongs'
 import CavesCheck from '../check'
@@ -13,6 +13,7 @@ const hasGuitar = useGuitar()
 const canDoLanky5DI = useLankyIglooGb()
 const canDoKoshaGB = useChunkyClearGb()
 const hasMonkeyport = useMonkeyport()
+const canDoTinyIglooGB = useTinyPortGb()
   return (
     <CratePool>
       <CavesCheck
