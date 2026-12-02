@@ -8,6 +8,7 @@ const KKCheck: React.FC<LevelCheckProps> = (props) => {
     <>
       <ItemCheck
         id={props.id}
+        checkType="Enemy"
         name={props.name}
         level="Krem Kapture"
         region=""

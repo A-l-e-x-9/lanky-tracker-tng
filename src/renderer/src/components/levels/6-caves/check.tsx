@@ -9,6 +9,7 @@ const CavesCheck: React.FC<LevelCheckProps> = (props) => {
     <>
       <ItemCheck
         id={props.id}
+        checkType={props.checkType}
         name={props.name}
         level="Crystal Caves"
         region={props.region}

@@ -15,6 +15,7 @@ const canReachVanillaArena = useDkRotateGb()
     <ArenaPool>
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Arena (in DK's rotating cabin)"
         region="Caves Cabins"
         canGetLogic={canReachVanillaArena.in}
@@ -22,6 +23,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Opposite DK's 5DC room entrance"
         region="Caves Cabins"
         canGetLogic={isBreathing.in && hasBongoes}
@@ -29,6 +31,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Called to the carpet of Lanky's cabin"
         region="Caves Cabins"
         canGetLogic={isBreathing.in && hasBalloon && hasTrombone}
@@ -36,6 +39,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near the headphones"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -43,6 +47,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Ledge near headphones"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -50,6 +55,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near Lanky's cabin"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -57,6 +63,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Left of the rotating cabin"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -64,6 +71,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Next to the rotating cabin"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -71,6 +79,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Right of the rotating cabin"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -78,6 +87,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Cabin Kasplat pillar"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -85,6 +95,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near cabin area Jetbarrel"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -92,6 +103,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near Tiny's 5DC room"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -99,6 +111,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near 5DC Tag Barrel"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -106,6 +119,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Near Diddy's upper 5DC room"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -113,6 +127,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Also near Diddy's upper 5DC room, closer to door"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -120,6 +135,7 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 2 at DK's rotating cabin"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -127,10 +143,25 @@ const canReachVanillaArena = useDkRotateGb()
       />
       <CavesCheck
         id={16000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Warp 5 at 5DC"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
+      />
+      <CavesCheck
+        id={16000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: Inside Tiny's 5DC room"
+        region="Caves Cabins"
+        canGetLogic={hasSax}
+      />
+      <CavesCheck
+        id={16000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: Inside Diddy's upper 5DC room"
+        region="Caves Cabins"
+        canGetLogic={hasGuitar}
       />
     </ArenaPool>
   )
