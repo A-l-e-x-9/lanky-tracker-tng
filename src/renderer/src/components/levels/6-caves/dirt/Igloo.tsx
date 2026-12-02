@@ -3,7 +3,7 @@
 import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
 import { useGeneralDirt, useKoshaDirt, useChunkyClearGb, useTinyPortGb, useCavesIgloo, useLankyIglooGb } from '@renderer/hooks/caves'
 import { useShuffleDirt } from '@renderer/hooks/settings'
-import { useTwirl, useShockwave } from '@renderer/hooks/kongs'
+import { useTwirl, useShockwave, useRocket, useBongos, useGuitar, useSax } from '@renderer/hooks/kongs'
 import CavesCheck from '../check'
 
 const Shuffled: React.FC = () => {
@@ -15,6 +15,10 @@ const canDoTinyIglooGB = useTinyPortGb()
 const isHinaKagiyama = useTwirl()
 const canReachIgloo = useCavesIgloo()
 const canDoLanky5DI = useLankyIglooGb()
+const hasJetbarrel = useRocket()
+const hasBongoes = useBongos()
+const hasGuitar = useGuitar()
+const hasSax = useSax()
   return (
     <RainbowCoinPool>
       <CavesCheck

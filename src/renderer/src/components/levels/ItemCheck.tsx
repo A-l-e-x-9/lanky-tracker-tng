@@ -69,6 +69,8 @@ const ItemCheck: React.FC<ItemCheckProps> = (props) => {
     rowNames.push('foolish')
   } else if (isHoard) {
     rowNames.push('woth')
+  } else if (checkType === 'Minecart/Race' && checkType2 === 'Bonus Barrel') {
+        rowNames.push('minecart-bonus-check')
   } else {
     switch (checkType) {
       case 'Golden Banana':
@@ -131,17 +133,11 @@ const ItemCheck: React.FC<ItemCheckProps> = (props) => {
       case 'Enemy':
         rowNames.push('enemy-check')
         break
-      case 'Fungi Forest Time':
-        rowNames.push('time-check')
-        break
       case 'Other Breakable':
         rowNames.push('breakable-check')
         break
       case 'Balloon':
         rowNames.push('balloon-check')
-        break
-      case 'Minecart/Race' && checkType2 === 'Bonus Barrel':
-        rowNames.push('minecart-bonus-check')
         break
       default: //Push nothing.
     }
