@@ -18,6 +18,20 @@ const hasGuitar = useGuitar()
         canGetBreak={chunkyVanillaKasplat.out}
       />
       <CavesCheck
+        id={56007}
+        name="Shuffled Kasplat: Guarding the Monkeyport pad to the giant Kosha"
+        region="Caves Igloo"
+        canGetLogic={canDoGiantKoshaGB.in}
+        canGetBreak={canDoGiantKoshaGB.out}
+      />
+      <CavesCheck
+        id={56015}
+        name="Shuffled Kasplat: Guarding the giant Kosha"
+        region="Caves Igloo"
+        canGetLogic={canDoGiantKoshaGB.in && hasMonkeyport}
+        canGetBreak={canDoGiantKoshaGB.out && hasMonkeyport}
+      />
+      <CavesCheck
         id={56016}
         name="Shuffled Kasplat: In Diddy's 5DI room"
         region="Caves Igloo"

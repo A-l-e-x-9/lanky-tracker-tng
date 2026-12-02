@@ -21,11 +21,39 @@ const hasDiving = useDive()
         canGetBreak={DKVanillaKasplat.out}
       />
       <CavesCheck
+        id={56001}
+        name="Shuffled Kasplat: Diddy's Vanilla Location (in Tiny's room near Funky's)"
+        region="Crystal Caves Main"
+        canGetLogic={diddyVanillaKasplat.in}
+        canGetBreak={diddyVanillaKasplat.out}
+      />
+      <CavesCheck
         id={56002}
         name="Shuffled Kasplat: Lanky's Vanilla Location (a high platform near Funky's)"
         region="Crystal Caves Main"
         canGetLogic={lankyVanillaKasplat.in}
         canGetBreak={lankyVanillaKasplat.out}
+      />
+      <CavesCheck
+        id={56005}
+        name="Shuffled Kasplat: Why doesn't Snide kill this one himself?"
+        region="Crystal Caves Main"
+        canGetLogic={isBreathing.in && canReachSnide}
+        canGetBreak={isBreathing.out && canReachSnide}
+      />
+      <CavesCheck
+        id={56006}
+        name="Shuffled Kasplat: Stuck in Tiny's cave near the 5DI"
+        region="Crystal Caves Main"
+        canGetLogic={canDoTinyMiniGB.in}
+        canGetBreak={canDoTinyMiniGB.out}
+      />
+      <CavesCheck
+        id={56010}
+        name="Shuffled Kasplat: In the big rock room"
+        region="Crystal Caves Main"
+        canGetLogic={isBreathing.in && canReachSnide}
+        canGetBreak={isBreathing.out && canReachSnide}
       />
       <CavesCheck
         id={56011}
@@ -47,6 +75,19 @@ const hasDiving = useDive()
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
+      />
+      <CavesCheck
+        id={56014}
+        name="Shuffled Kasplat: In Lanky's beetle race! D:"
+        region="Crystal Caves Main"
+        canGetBreak={(isBreathing.in || isBreathing.out) && hasSlam && (hasBalloon || canHighGrab)}
+      />
+      <CavesCheck
+        id={56018}
+        name="Shuffled Kasplat: In Chunky's cave at the start"
+        region="Crystal Caves Main"
+        canGetLogic={isBreathing.in && canReachSnide}
+        canGetBreak={isBreathing.out && canReachSnide}
       />
       <CavesCheck
         id={56019}

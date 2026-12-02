@@ -8,6 +8,7 @@ const MonkeyportIgloo: React.FC = () => {
   <GBPool>
     <CavesCheck
       id={6031}
+      checkType="Golden Banana"
       name="Tiny's Monkeyport Igloo"
       region="Caves Igloo"
       canGetLogic={portGb.in}
