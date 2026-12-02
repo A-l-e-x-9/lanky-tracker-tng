@@ -3,7 +3,7 @@ import ForestCheck from '../check'
 import { usePlayForest, useMushExteriorKasplat, useNightKasplat, useForestMushroomTop, useChunkyFaceGb } from '@renderer/hooks/forest'
 import { useFeather, usePineapple, useGrape } from '@renderer/hooks/kongs'
 
-const Area3: React.FC = () => {
+export const Area3: React.FC = () => {
 const isBreathing = usePlayForest()
 const canReachMiddleOfShroom = useMushExteriorKasplat()
 const canReachChunkyKasplat = useNightKasplat()

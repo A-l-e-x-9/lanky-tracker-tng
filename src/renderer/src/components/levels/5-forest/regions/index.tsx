@@ -113,6 +113,9 @@ return (
   <div className={`grid ${isFairySeed && fairiesInRotation}`}>
     <MushInteriorFairies />
   </div>
+  <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
+    <MushInteriorKasplats />
+  </div>
     <OwlChecks />
   <div className="grid">
     <OwlTreeArenas />

@@ -3,7 +3,7 @@ import ForestCheck from '../check'
 import { usePlayForest, useForestDay, useForestNight, useFrontMillPortal, useSlamForest, useDaySwitch, useNightSwitch } from '@renderer/hooks/forest'
 import { useCoconut, useSlam, usePeanut, useClimbing, useFeather } from '@renderer/hooks/kongs'
 
-const Area1: React.FC = () => {
+export const Area1: React.FC = () => {
 const isBreathing = usePlayForest()
 const hasCoconuts = useCoconut()
 const isDay = useForestDay() && useDaySwitch()
