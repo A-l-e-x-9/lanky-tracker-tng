@@ -1,12 +1,14 @@
 //import useDonkStore from '@renderer/store'
 //import { useShallow } from 'zustand/react/shallow'
 import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
-import { useKoshaDirt } from '@renderer/hooks/caves'
+import { useGeneralDirt, useKoshaDirt, useChunkyClearGb, useTinyPortGb, useCavesIgloo, useLankyIglooGb } from '@renderer/hooks/caves'
 import { useShuffleDirt } from '@renderer/hooks/settings'
-import {  } from '@renderer/hooks/kongs'
+import { useTwirl, useShockwave } from '@renderer/hooks/kongs'
 import CavesCheck from '../check'
 
 const Shuffled: React.FC = () => {
+const isBreathing = useGeneralDirt()
+const hasShockwave = useShockwave()
 const vanillaDirt = useKoshaDirt()
 const canDoKoshaGB = useChunkyClearGb()
 const canDoTinyIglooGB = useTinyPortGb()

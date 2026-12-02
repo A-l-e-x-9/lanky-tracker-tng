@@ -1,7 +1,7 @@
 import { useShallow } from 'zustand/react/shallow'
 
 import useDonkStore from '@renderer/store'
-import { Level, SelectableRegionValues } from '@renderer/store/common'
+import { Level, SelectableRegionValues, selectableCheckTypes } from '@renderer/store/common'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 export type LevelCheckProps = {
