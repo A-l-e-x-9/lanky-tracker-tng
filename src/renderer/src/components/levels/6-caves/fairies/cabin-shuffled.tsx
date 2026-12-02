@@ -1,14 +1,13 @@
 import FairyPool from '@renderer/components/pools/Fairies'
 import { useGeneralFairy, useCabinFairy, useCavesLankyCabin } from '@renderer/hooks/caves'
 import { useShuffleFairies } from '@renderer/hooks/settings'
-import { useCamera, useGuitar, useTriangle } from '@renderer/hooks/kongs'
+import { useCamera, useTriangle } from '@renderer/hooks/kongs'
 import CavesCheck from '../check'
 
 const Shuffled: React.FC = () => {
   const hasCam = useCamera()
   const isBreathing = useGeneralFairy()
   const vanillaFairy1 = useCabinFairy()
-  const hasGuitar = useGuitar()
   const canReachLankyCabin = useCavesLankyCabin()
   const hasTriangle = useTriangle()
   return (
