@@ -8,6 +8,7 @@ const DkIgloo: React.FC = () => {
   <GBPool>
     <CavesCheck
       id={6002}
+      checkType="Golden Banana"
       name="DK's 5 Door Igloo"
       region="Caves Igloo"
       canGetLogic={iglooGb.in}
