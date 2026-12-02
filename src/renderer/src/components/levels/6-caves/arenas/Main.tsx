@@ -1,7 +1,7 @@
 import ArenaPool from '@renderer/components/pools/Arenas'
-import { useGeneralThing, useTinyCaveGb, useLankyCastleGb } from '@renderer/hooks/caves'
+import { useGeneralThing, useTinyCaveGb, useLankyCastleGb, useIceWalls } from '@renderer/hooks/caves'
 import { useShuffledArenas } from '@renderer/hooks/settings'
-import { useBalloon, useHighGrab, useDk, useRocket, useTwirl } from '@renderer/hooks/kongs'
+import { useBalloon, useHighGrab, useDk, useRocket, useTwirl, usePunch, useChunky, useBarrel } from '@renderer/hooks/kongs'
 import CavesCheck from '../check'
 
 const Shuffled: React.FC = () => {
@@ -13,6 +13,10 @@ const hasDK = useDk()
 const hasJetbarrel = useRocket()
 const isHinaKagiyama = useTwirl()
 const canDoIceCastle = useLankyCastleGb()
+const hasPunch = usePunch()
+const canGetPastIceWalls = useIceWalls()
+const hasChunky = useChunky()
+const hasBarrels = useBarrel()
   return (
     <ArenaPool>
       <CavesCheck
