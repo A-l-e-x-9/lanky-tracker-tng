@@ -65,7 +65,7 @@ const Shuffled: React.FC = () => {
         name="Shuffled Fairy: Inside the giant boulder room"
         region="Crystal Caves Main"
         canGetLogic={((fishingRod === 0 ? hasCharge : hasPunch) || wallsAlreadyPunched) && isBreathing.in}
-        canGetBreak={((fishingRod === 0 ? hasCharge : hasPunch) || wallsAlreadyPunched) || wallsAlreadyPunched) && isBreathing.out}
+        canGetBreak={((fishingRod === 0 ? hasCharge : hasPunch) || wallsAlreadyPunched) && isBreathing.out}
       />
       <CavesCheck
         id={46008}
