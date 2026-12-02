@@ -11,6 +11,7 @@ import RotatingCabin from '../gold-bananas/dk/Rotate'
 import SprintCabin from '../gold-bananas/lanky/Cabin'
 import TinyCabin from '../gold-bananas/tiny/Cabin'
 import TinyKasplat from '../kasplats/Tiny'
+import CabinBalloons from '../balloons/Cabin'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 const CabinsChecks: React.FC = () => {
@@ -41,6 +42,7 @@ return (
   </div>
   <div className="grid">
     <CabinsEnemies />
+    <CabinBalloons />
   </div>
   </>
 )

@@ -11,6 +11,7 @@ import LankyIgloo from '../gold-bananas/lanky/Igloo'
 import TinyIgloo from '../gold-bananas/tiny/Igloo'
 import MonkeyportIgloo from '../gold-bananas/tiny/Port'
 import ChunkyKasplat from '../kasplats/Chunky'
+import IglooBalloons from '../balloons/Igloo'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 const IglooChecks: React.FC = () => {
@@ -41,6 +42,7 @@ return (
   </div>
   <div className="grid">
     <IglooEnemies />
+    <IglooBalloons />
   </div>
   </>
 )

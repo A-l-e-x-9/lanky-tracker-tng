@@ -26,6 +26,7 @@ import ShuffledArenas from './arenas/Shuffled'
 import ShuffledCrates from './crates/Shuffled'
 import ShuffledDirt from './dirt/Shuffled'
 import ShuffledKasplats from './kasplats/Shuffled'
+import CavesBalloons from './balloons'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 const ClassicChecks: React.FC = () => {
@@ -61,6 +62,7 @@ return (
     <TinyMedal />
     <ChunkyMedal />
     <BoulderLocations />
+    <CavesBalloons />
     <BossCheck />
     <CavesShops />
     <DropPool>

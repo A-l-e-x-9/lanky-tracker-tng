@@ -39,6 +39,7 @@ const hasTriangle = useTriangle()
     <RainbowCoinPool>
       <CavesCheck
         id={36000}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Inside DK's rotating cabin"
         region="Caves Cabins"
         canGetLogic={canReachVanillaArena.in && hasShockwave}
@@ -46,6 +47,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36001}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Dirt (in the Giant Kosha's area)"
         region="Caves Igloo"
         canGetLogic={vanillaDirt.in}
@@ -53,6 +55,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36002}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In Tiny's Monkeyport igloo"
         region="Caves Igloo"
         canGetLogic={canDoTinyIglooGB.in && hasShockwave}
@@ -60,6 +63,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36003}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In the Giant Kosha igloo"
         region="Caves Igloo"
         canGetLogic={canDoKoshaGB.in && hasShockwave}
@@ -67,6 +71,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36004}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: On a pillar near the Monkeyport igloo"
         region="Caves Igloo"
         canGetLogic={isBreathing.in && (hasJetbarrel || isHinaKagiyama)}
@@ -74,6 +79,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36005}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: On top of the 5DI"
         region="Caves Igloo"
         canGetLogic={isBreathing.in}
@@ -81,6 +87,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36006}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Under the 5DI area's Tag Barrel"
         region="Caves Igloo"
         canGetLogic={isBreathing.in}
@@ -88,6 +95,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36008}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In Tiny's Mini Monkey cave near Cranky's"
         region="Crystal Caves Main"
         canGetLogic={canDoShrinkGB.in && hasShockwave}
@@ -95,6 +103,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36009}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near ice wall to big boulder"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -102,12 +111,14 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36010}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In giant boulder room"
         region="Crystal Caves Main"
         canGetLogic={(hasPunch || canGetPastIceWalls) && hasShockwave}
       />
       <CavesCheck
         id={36011}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In front of Cranky's"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -115,6 +126,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36012}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: A yellow rock below the Ice Castle"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -122,6 +134,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36013}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: A blue rock below the Ice Castle"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -129,6 +142,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36014}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Tag Barrel at the Ice Castle"
         region="Forest Area 1"
         canGetLogic={isBreathing.in}
@@ -136,6 +150,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36015}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near the Ice Castle"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -143,6 +158,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36016}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: On top of the Ice Castle"
         region="Crystal Caves Main"
         canGetLogic={hasBalloon && hasShockwave}
@@ -150,6 +166,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36017}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near the small boulder"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -157,6 +174,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36018}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near ice wall to Snide's"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -164,12 +182,14 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36019}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near Snide's"
         region="Crystal Caves Main"
         canGetLogic={(hasPunch || canGetPastIceWalls) && hasShockwave}
       />
       <CavesCheck
         id={36021}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near vanilla level entrance"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -177,6 +197,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36022}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near starting Gorilla Gone room"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -184,12 +205,14 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36023}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In starting Gorilla Gone room"
         region="Crystal Caves Main"
         canGetLogic={(hasChunky && hasBarrels) && hasShockwave}
       />
       <CavesCheck
         id={36024}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near Lanky's Kasplat"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -197,6 +220,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36025}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near Funky's"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -204,6 +228,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36026}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near Funky's, under Jetbarrel"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -211,6 +236,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36027}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In the Warp 4/Monkeyport cave"
         region="Crystal Caves Main"
         canGetLogic={canReachWarp4.in}
@@ -218,6 +244,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36028}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near the headphones"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -225,6 +252,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36029}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Ledge near headphones"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -232,6 +260,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36030}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near Lanky's cabin"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -239,6 +268,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36031}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Left of the rotating cabin"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -246,6 +276,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36032}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Next to the rotating cabin"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -253,6 +284,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36033}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Right of the rotating cabin"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -260,6 +292,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36034}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: At the pillar the Cabin Kasplat is on in vanilla"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -267,6 +300,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36035}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near cabin area Jetbarrel"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -274,6 +308,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36036}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near Tiny's 5DC room"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -281,6 +316,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36037}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near 5DC Tag Barrel"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -288,6 +324,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36038}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Near Diddy's upper 5DC room"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -295,6 +332,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36039}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Also near Diddy's upper 5DC room, closer to door"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -302,6 +340,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36040}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 1 at level start"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -309,6 +348,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36041}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 1 at igloos"
         region="Caves Igloo"
         canGetLogic={isBreathing.in}
@@ -316,6 +356,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36042}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 2 at level start"
         region="Crystal Caves Main"
         canGetLogic={isBreathing.in}
@@ -323,6 +364,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36043}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 2 at DK's rotating cabin"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -330,6 +372,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36044}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 3 at igloos"
         region="Caves Igloo"
         canGetLogic={isBreathing.in}
@@ -337,18 +380,21 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36045}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 3 from Tiny's Mini room"
         region="Crystal Caves Main"
         canGetLogic={didCheck[6030] && hasShockwave}
       />
       <CavesCheck
         id={36046}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 4 on spire near Cranky's"
         region="Crystal Caves Main"
         canGetLogic={(hasDK || hasJetbarrel || isHinaKagiyama) && hasShockwave}
       />
       <CavesCheck
         id={36047}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 4, near Funky's"
         region="Crystal Caves Main"
         canGetLogic={canReachWarp4.in && hasShockwave}
@@ -356,6 +402,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36048}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 5 at 5DC"
         region="Caves Cabins"
         canGetLogic={isBreathing.in}
@@ -363,6 +410,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36049}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Vanilla Warp 5, near Funky's"
         region="Crystal Caves Main"
         canGetLogic={canDoLankyKasplat.in && hasShockwave}
@@ -370,6 +418,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36050}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Behind DK's 5DI maze"
         region="Caves Igloo"
         canGetLogic={canReachIgloo.in && hasBongoes && hasShockwave}
@@ -377,6 +426,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36051}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In Diddy's 5DI room"
         region="Caves Igloo"
         canGetLogic={canReachIgloo.in && hasGuitar && hasShockwave}
@@ -384,6 +434,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36052}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: A high platform in Lanky's 5DI room"
         region="Caves Igloo"
         canGetLogic={canDoLanky5DI.in && hasShockwave}
@@ -391,6 +442,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36053}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Opposite Tiny's 5DI room entrance"
         region="Caves Igloo"
         canGetLogic={canReachIgloo.in && hasSax && hasShockwave}
@@ -398,12 +450,14 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36054}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Opposite DK's 5DC room entrance"
         region="Caves Cabins"
         canGetLogic={hasBongoes && hasShockwave}
       />
       <CavesCheck
         id={36055}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: In the back left corner of Chunky's 5DC room"
         region="Caves Cabins"
         canGetLogic={canDoChunky5DC.in && hasShockwave}
@@ -411,18 +465,21 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36056}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Inside Tiny's 5DC room"
         region="Caves Cabins"
         canGetLogic={hasSax && hasShockwave}
       />
       <CavesCheck
         id={36057}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Inside Diddy's upper 5DC room"
         region="Caves Cabins"
         canGetLogic={hasGuitar && hasShockwave}
       />
       <CavesCheck
         id={36058}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Called to the carpet of Lanky's cabin"
         region="Caves Cabins"
         canGetLogic={hasBalloon && hasTrombone && hasShockwave}
@@ -430,6 +487,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36059}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Ice Castle, left"
         region="Crystal Caves Main"
         canGetLogic={canDoIceCastle.in && hasShockwave}
@@ -437,6 +495,7 @@ const hasTriangle = useTriangle()
       />
       <CavesCheck
         id={36060}
+        checkType="Rainbow Coin"
         name="Shuffled Dirt Patch: Ice Castle, right"
         region="Crystal Caves Main"
         canGetLogic={canDoIceCastle.in && hasShockwave}

@@ -12,6 +12,7 @@ import DkKasplat from '../kasplats/Dk'
 import LankyKasplat from '../kasplats/Lanky'
 import KooshyKomeiji from '../boulders/SmallRock'
 import Okuu from '../boulders/BeegRock'
+import MainBalloons from '../balloons/Main'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 const MainChecks: React.FC = () => {
@@ -37,6 +38,7 @@ return (
   </div>
   <div className="grid">
     <MainEnemies />
+    <MainBalloons />
   </div>
   </>
 )
