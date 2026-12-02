@@ -1,12 +1,14 @@
 import useDonkStore from '@renderer/store'
 import { useShallow } from 'zustand/react/shallow'
 import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
-import { useTinyCaveGb, useIceWalls, useCavesMiniFunky, useCavesPillar, useLankyCastleGb } from '@renderer/hooks/caves'
+import { useGeneralDirt, useTinyCaveGb, useIceWalls, useCavesMiniFunky, useCavesPillar, useLankyCastleGb } from '@renderer/hooks/caves'
 import { useShuffleDirt } from '@renderer/hooks/settings'
-import { usePunch, useCharge, useHighGrab, useChunky, useBarrel, useDk } from '@renderer/hooks/kongs'
+import { useShockwave, usePunch, useCharge, useHighGrab, useChunky, useBarrel, useDk } from '@renderer/hooks/kongs'
 import CavesCheck from '../check'
 
 const Shuffled: React.FC = () => {
+const isBreathing = useGeneralDirt()
+const hasShockwave = useShockwave()
 const canDoShrinkGB = useTinyCaveGb()
 const hasPunch = usePunch()
 const hasCharge = useCharge()
