@@ -13,6 +13,7 @@ const IglooEnemies: React.FC = () => {
     <DropPool>
       <CavesCheck
         id={6309}
+        checkType="Enemy"
         name="DK's 5-Door Igloo Right Enemy"
         region="Caves Igloo"
         canGetLogic={igloo.in && bongos && kosha}
@@ -20,6 +21,7 @@ const IglooEnemies: React.FC = () => {
       />
       <CavesCheck
         id={6310}
+        checkType="Enemy"
         name="DK's 5-Door Igloo Left Enemy"
         region="Caves Igloo"
         canGetLogic={igloo.in && bongos && kosha}
@@ -27,6 +29,7 @@ const IglooEnemies: React.FC = () => {
       />
       <CavesCheck
         id={6316}
+        checkType="Enemy"
         name="Enemy in Tiny's 5-Door Igloo"
         region="Caves Igloo"
         canGetLogic={igloo.in && sax && kosha}

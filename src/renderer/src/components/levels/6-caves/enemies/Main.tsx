@@ -15,6 +15,7 @@ const MainEnemies: React.FC = () => {
     <DropPool>
       <CavesCheck
         id={6300}
+        checkType="Enemy"
         name="Enemy at the Start"
         region="Crystal Caves Main"
         canGetLogic={inStage.in && anyKong}
@@ -22,6 +23,7 @@ const MainEnemies: React.FC = () => {
       />
       <CavesCheck
         id={6301}
+        checkType="Enemy"
         name="Enemy Near the Ice Castle"
         region="Crystal Caves Main"
         canGetLogic={inStage.in && !angery && anyKong}
@@ -29,6 +31,7 @@ const MainEnemies: React.FC = () => {
       />
       <CavesCheck
         id={6304}
+        checkType="Enemy"
         name="Enemy Near Funky's"
         region="Crystal Caves Main"
         canGetLogic={inStage.in && !angery && zinger.in}
@@ -36,6 +39,7 @@ const MainEnemies: React.FC = () => {
       />
       <CavesCheck
         id={6306}
+        checkType="Enemy"
         name="Enemy Near Tiny's Bonus Room"
         region="Crystal Caves Main"
         canGetLogic={inStage.in && !angery && kosha}
@@ -43,6 +47,7 @@ const MainEnemies: React.FC = () => {
       />
       <CavesCheck
         id={6305}
+        checkType="Enemy"
         name="Enemy Near Snide's"
         region="Crystal Caves Main"
         canGetLogic={inStage.in && !angery && kosha}

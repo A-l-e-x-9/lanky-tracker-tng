@@ -16,6 +16,7 @@ const CabinsEnemies: React.FC = () => {
     <DropPool>
       <CavesCheck
         id={6302}
+        checkType="Enemy"
         name="Enemy Outside 5 Door Cabin"
         region="Caves Cabins"
         canGetLogic={inStage.in && !angery && zinger.in}
@@ -23,6 +24,7 @@ const CabinsEnemies: React.FC = () => {
       />
       <CavesCheck
         id={6303}
+        checkType="Enemy"
         name="Enemy Outside Lanky's Cabin"
         region="Caves Cabins"
         canGetLogic={inStage.in && !angery && anyKong && zinger.in}
@@ -30,6 +32,7 @@ const CabinsEnemies: React.FC = () => {
       />
       <CavesCheck
         id={6307}
+        checkType="Enemy"
         name="Enemy at Headphones Below Lanky's Cabin"
         region="Caves Cabins"
         canGetLogic={inStage.in && !angery && anyKong && kosha}
@@ -37,6 +40,7 @@ const CabinsEnemies: React.FC = () => {
       />
       <CavesCheck
         id={6317}
+        checkType="Enemy"
         name="Enemy Inside Lanky Cabin, Near the Pad and Barrel"
         region="Caves Cabins"
         canGetLogic={lankyCabin.in && kosha}
@@ -51,6 +55,7 @@ export default CabinsEnemies
 /*Major Alex edit: According to the Plandomizer, this enemy is not eligible for Dropsanity. Not sure I buy that, so keeping it here for posterity instead of outright deleting the entry.
       <CavesCheck
         id={6318}
+        checkType="Enemy"
         name="Caves Enemy: Lanky Cabin Inside Near Switch"
         region="Caves Cabins"
         canGetLogic={lankyCabin.in && kosha}
