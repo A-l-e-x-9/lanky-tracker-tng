@@ -2,7 +2,7 @@ import useDonkStore from '@renderer/store'
 import { useShallow } from 'zustand/react/shallow'
 import BalloonPool from '@renderer/components/pools/Balloons'
 import CavesCheck from '../check'
-import { useGeneralThing, useCavesMiniFunky, useTinyCaveGb, useIceWalls } from '@renderer/hooks/caves'
+import { useGeneralThing, useCavesMiniFunky, useTinyCaveGb, useIceWalls, useSlamCaves } from '@renderer/hooks/caves'
 import { useCoconut, usePeanut, useGrape, useFeather, usePineapple, usePunch, useCharge } from '@renderer/hooks/kongs'
 
 const MainBalloons: React.FC = () => {
@@ -14,6 +14,7 @@ const hasPeanuts = usePeanut()
 const hasGrapes = useGrape()
 const hasFeathers = useFeather()
 const hasPineapples = usePineapple()
+const hasSlam = useSlamCaves()
 
 const tenshiWall = useIceWalls()
 const gonesanity = useDonkStore(useShallow((state) => state.switchsanitySwitches.cavesGone))
@@ -32,16 +33,14 @@ const canBreakKooshyWall = tenshiWall || (kkhta === 0 && falconKick) || (kkhta =
         checkType="Balloon"
         name="DK's balloon in the fridge (Chunky's Gone room)"
         region="Crystal Caves Main"
-        canGetLogic={canBreakGoneWall.in && hasCoconuts}
-        canGetBreak={canBreakGoneWall.out && hasCoconuts}
+        canGetLogic={canBreakGoneWall && hasCoconuts}
       />
       <CavesCheck
         id={66901}
         checkType="Balloon"
         name="DK's balloon in the big rock room"
         region="Crystal Caves Main"
-        canGetLogic={canBreakKooshyWall.in && hasCoconuts}
-        canGetBreak={canBreakKooshyWall.out && hasCoconuts}
+        canGetLogic={canBreakKooshyWall && hasCoconuts}
       />
       <CavesCheck
         id={66903}
@@ -72,8 +71,7 @@ const canBreakKooshyWall = tenshiWall || (kkhta === 0 && falconKick) || (kkhta =
         checkType="Balloon"
         name="Chunky's balloon by Snide's"
         region="Crystal Caves Main"
-        canGetLogic={canBreakSnideWall.in && hasPineapples}
-        canGetBreak={canBreakSnideWall.out && hasPineapples}
+        canGetLogic={canBreakSnideWall && hasPineapples}
       />
       <CavesCheck
         id={66914}
