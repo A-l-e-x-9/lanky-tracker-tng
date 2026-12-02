@@ -8,6 +8,7 @@ return (
 <GBPool>
   <CavesCheck
     id={6021}
+    checkType="Golden Banana"
     name="Ice Castle Slamming"
     region="Crystal Caves Main"
     canGetLogic={canDo.in}

@@ -8,6 +8,7 @@ const SprintCabin: React.FC = () => {
   <GBPool>
     <CavesCheck
       id={6023}
+      checkType="Golden Banana"
       name="Lanky's Sprint Cabin"
       region="Caves Cabins"
       canGetLogic={cabinGb.in}

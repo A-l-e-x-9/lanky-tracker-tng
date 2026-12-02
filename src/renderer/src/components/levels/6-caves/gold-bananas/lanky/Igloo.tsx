@@ -10,6 +10,7 @@ const LankyIgloo: React.FC = () => {
   <Miniboss>
     <CavesCheck
       id={6022}
+      checkType="Golden Banana"
       name="Lanky's 5 Door Igloo"
       region="Caves Igloo"
       canGetLogic={iglooGb.in}
