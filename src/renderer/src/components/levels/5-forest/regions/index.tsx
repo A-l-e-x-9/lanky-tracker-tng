@@ -35,6 +35,7 @@ import OwlTreeArenas from '../arenas/OwlTree'
 import Area4Crates from '../crates/Area4'
 import Area4Dirt from '../dirt/Area4'
 import Area4Fairies from '../fairies/Area4'
+import Area4Kasplats from '../kasplats/Area4'
 import MillsChecks from './Mills'
 import MillsArenas from '../arenas/Mills'
 import Area1Crates from '../crates/Area1'
@@ -118,6 +119,11 @@ return (
     <Area4Crates />
     <Area4Dirt />
     <Area4Fairies />
+  </div>
+  <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
+    <Area4Kasplats />
+  </div>
+  <div className="grid">
     <ShopLocations />
     <BossCheck />
   </div>
