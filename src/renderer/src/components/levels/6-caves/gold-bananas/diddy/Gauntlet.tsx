@@ -10,6 +10,7 @@ const DiddyGauntletCabin: React.FC = () => {
   <Miniboss>
     <CavesCheck
       id={6012}
+      checkType="Gauntlet/Miniboss"
       name="Diddy's Lower 5-Door Cabin"
       region="Caves Cabins"
       canGetLogic={cabinGauntlet.in}

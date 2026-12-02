@@ -8,6 +8,7 @@ return (
 <GBPool>
   <CavesCheck
     id={6011}
+    checkType="Golden Banana"
     name="Diddy's 5 Door Igloo"
     region="Caves Igloo"
     canGetLogic={canDo.in}
