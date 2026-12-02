@@ -11,6 +11,7 @@ const heartThrobbingAdventure = useSatoriKomeiji()
     <BoulderPool>
         <CavesCheck
           id={6008}
+          checkType="Boulder"
           name="Small Boulder Near Ice Castle"
           region="Crystal Caves Main"
           canGetLogic={heartThrobbingAdventure.in}
