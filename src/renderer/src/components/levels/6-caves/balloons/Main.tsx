@@ -1,9 +1,28 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import CavesCheck from '../check'
-import {  } from '@renderer/hooks/caves'
-import {  } from '@renderer/hooks/kongs'
+import { useGeneralThing, useCavesMiniFunky, useTinyCaveGb } from '@renderer/hooks/caves'
+import { useCoconut, usePeanut, useGrape, useFeather, usePineapple } from '@renderer/hooks/kongs'
 
 const MainBalloons: React.FC = () => {
+const isBreathing = useGeneralThing()
+const canReachTinyRoom = useTinyCaveGb()
+const canReachW4Room = useCavesMiniFunky()
+const hasCoconuts = useCoconut()
+const hasPeanuts = usePeanut()
+const hasGrapes = useGrape()
+const hasFeathers = useFeather()
+const hasPineapples = usePineapple()
+
+const tenshiWall = useIceWalls()
+const gonesanity = useDonkStore(useShallow((state) => state.switchsanitySwitches.cavesGone))
+const snidesanity = useDonkStore(useShallow((state) => state.switchsanitySwitches.cavesSnide))
+const kkhta = useDonkStore(useShallow((state) => state.switchsanitySwitches.cavesBoulder))
+const falconPunch = usePunch()
+const falconKick = useCharge()
+const canBreakGoneWall = tenshiWall || (gonesanity === 0 && falconKick) || (gonesanity === 1 && falconPunch)
+const canBreakSnideWall = tenshiWall || (snidesanity === 0 && falconKick) || (snidesanity === 1 && falconPunch)
+const canBreakKooshyWall = tenshiWall || (kkhta === 0 && falconKick) || (kkhta === 1 && falconPunch)
+
   return (
     <BalloonPool>
       <CavesCheck
