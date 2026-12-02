@@ -1,5 +1,5 @@
 import CratePool from '@renderer/components/pools/Crates'
-import { useGeneralThing, useCavesPillar, useLankyCastleGb } from '@renderer/hooks/caves'
+import { useGeneralThing, useCavesPillar, useLankyCastleGb, useTinyCaveGb } from '@renderer/hooks/caves'
 import { useShuffleCrates } from '@renderer/hooks/settings'
 import { useRocket, useTwirl, useDk, useBalloon, useHighGrab } from '@renderer/hooks/kongs'
 import CavesCheck from '../check'
@@ -13,6 +13,7 @@ const canDoLankyKasplat = useCavesPillar()
 const canDoIceCastle = useLankyCastleGb()
 const hasBalloon = useBalloon()
 const canHighGrab = useHighGrab()
+const canDoShrinkGB = useTinyCaveGb()
   return (
     <CratePool>
       <CavesCheck
