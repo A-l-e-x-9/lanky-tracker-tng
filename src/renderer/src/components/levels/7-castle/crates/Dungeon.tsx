@@ -25,6 +25,12 @@ const hasDK = useDk()
         canGetBreak={isBreathing.out}
       />
       <CastleCheck
+        id={27041}
+        name="Shuffled Melon Crate: In a dungeon Primate Punch gate"
+        region="Castle Dungeon"
+        canGetLogic={hasPunch}
+      />
+      <CastleCheck
         id={27058}
         name="Shuffled Melon Crate: Near the upper cave's pit"
         region="Castle Dungeon"

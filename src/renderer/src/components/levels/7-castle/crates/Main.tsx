@@ -206,6 +206,73 @@ const hasJetbarrel = useRocket()
         canGetLogic={isBreathing.in}
         canGetBreak={isBreathing.out}
       />
+      <CastleCheck
+        id={27004}
+        name="Shuffled Melon Crate: Next to lowest Troff 'n' Scoff"
+        region="Creepy Castle Main"
+        canGetLogic={isBreathing.in && hasClimbing}
+        canGetBreak={isBreathing.out}
+      />
+      <CastleCheck
+        id={27005}
+        name="Shuffled Melon Crate: Right of crypt area entrance"
+        region="Creepy Castle Main"
+        canGetLogic={isBreathing.in && hasClimbing}
+        canGetBreak={isBreathing.out}
+      />
+      <CastleCheck
+        id={27006}
+        name="Shuffled Melon Crate: Lowest ledge near a ladder"
+        region="Creepy Castle Main"
+        canGetLogic={isBreathing.in && hasClimbing}
+        canGetBreak={isBreathing.out}
+      />
+      <CastleCheck
+        id={27007}
+        name="Shuffled Melon Crate: Graveyard, behind &quot;useless&quot; stone"
+        region="Creepy Castle Main"
+        canGetLogic={isBreathing.in && hasClimbing}
+        canGetBreak={isBreathing.out}
+      />
+      <CastleCheck
+        id={27008}
+        name="Shuffled Melon Crate: Near Tiny's Kasplat"
+        region="Creepy Castle Main"
+        canGetLogic={isBreathing.in && hasClimbing}
+        canGetBreak={isBreathing.out}
+      />
+      <CastleCheck
+        id={27009}
+        name="Shuffled Melon Crate: Near crypt entrance"
+        region="Creepy Castle Main"
+        canGetLogic={isBreathing.in && hasClimbing}
+        canGetBreak={isBreathing.out}
+      />
+      <CastleCheck
+        id={27010}
+        name="Shuffled Melon Crate: On the &quot;useless&quot; stone"
+        region="Creepy Castle Main"
+        canGetLogic={isBreathing.in && hasClimbing}
+        canGetBreak={isBreathing.out}
+      />
+      <CastleCheck
+        id={27042}
+        name="Shuffled Melon Crate: In the shed"
+        region="Creepy Castle Main"
+        canGetLogic={hasPunch}
+      />
+      <CastleCheck
+        id={27068}
+        name="Shuffled Melon Crate: Inside the trash can"
+        region="Creepy Castle Main"
+        canGetLogic={hasMini}
+      />
+      <CastleCheck
+        id={27069}
+        name="Shuffled Melon Crate: Starting tree room"
+        region="Creepy Castle Main"
+        canGetLogic={hasBlast}
+      />
     </CratePool>
   )
 }

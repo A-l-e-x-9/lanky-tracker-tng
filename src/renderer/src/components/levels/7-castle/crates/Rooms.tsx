@@ -85,6 +85,12 @@ const hasMonkeyport = useMonkeyport()
         region="Various Castle Rooms"
         canGetLogic={hasDiddy && hasSlam && hasMonkeyport}
       />
+      <CastleCheck
+        id={27067}
+        name="Shuffled Melon Crate: Main museum room"
+        region="Various Castle Rooms"
+        canGetLogic={hasChunky && hasSlam}
+      />
     </CratePool>
   )
 }

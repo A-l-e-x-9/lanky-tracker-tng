@@ -8,6 +8,7 @@ const BoulderCheck: React.FC = () => {
     <BoulderPool>
       <CastleCheck
         id={7205}
+        checkType="Boulder"
         name="Museum Boulder"
         region="Various Castle Rooms"
         canGetLogic={canDoMuseum.in}
