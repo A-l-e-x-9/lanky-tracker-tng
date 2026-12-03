@@ -8,6 +8,7 @@ const LankyDungeon: React.FC = () => {
   <GBPool>
     <CastleCheck
       id={7023}
+      checkType="Bonus Barrel"
       name="Lanky's Dungeon Acid Barrel"
       region="Castle Dungeon"
       canGetLogic={dungeonGb.in}

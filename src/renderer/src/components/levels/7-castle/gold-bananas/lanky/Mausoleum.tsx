@@ -8,6 +8,7 @@ const LankyMausoleum: React.FC = () => {
   <GBPool>
     <CastleCheck
       id={7022}
+      checkType="Golden Banana"
       name="Lanky's Mausoleum Room"
       region="Castle Crypt"
       canGetLogic={mausoleumGb.in}
