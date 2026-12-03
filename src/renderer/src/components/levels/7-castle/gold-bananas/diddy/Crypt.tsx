@@ -8,7 +8,8 @@ return (
 <GBPool>
   <CastleCheck
     id={7012}
-    name="Diddy's Crypt"
+    checkType="Golden Banana"
+    name="Diddy's Crypt room"
     region="Castle Crypt"
     canGetLogic={doCheck.in}
     canGetBreak={doCheck.out}
