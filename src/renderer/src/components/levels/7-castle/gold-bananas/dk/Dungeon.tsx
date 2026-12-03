@@ -8,6 +8,7 @@ return (
 <GBPool>
   <CastleCheck
     id={7004}
+    checkType="Golden Banana"
     name="DK's Face Puzzle"
     region="Castle Dungeon"
     canGetLogic={canDo.in}

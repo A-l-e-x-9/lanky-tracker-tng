@@ -10,6 +10,7 @@ return (
 <ToughGoldenBanana>
   <CastleCheck
     id={7003}
+    checkType="Minecart/Race"
     name="DK's Minecart"
     region="Castle Crypt"
     canGetLogic={doCheck.in}

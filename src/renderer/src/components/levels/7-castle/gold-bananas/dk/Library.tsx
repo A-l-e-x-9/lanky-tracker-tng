@@ -8,6 +8,7 @@ const DkLibrary: React.FC = () => {
   <GBPool>
     <CastleCheck
       id={7002}
+      checkType="Golden Banana"
       name="DK's Library"
       region="Various Castle Rooms"
       canGetLogic={roomGb.in}
