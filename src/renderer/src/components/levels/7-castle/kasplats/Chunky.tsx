@@ -8,6 +8,7 @@ return (
   <KasplatPool>
       <CastleCheck
         id={7054}
+        checkType="Kasplat"
         name="Kasplat in Front of Candy's"
         region="Castle Dungeon"
         canGetLogic={canDo.in}
