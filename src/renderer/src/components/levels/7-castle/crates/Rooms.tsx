@@ -1,7 +1,7 @@
 import CratePool from '@renderer/components/pools/Crates'
 import { useGeneralThing, useSlamCastle } from '@renderer/hooks/castle'
 import { useShuffleCrates } from '@renderer/hooks/settings'
-import { useDiddy, useDk, useStrong, useMonkeyport } from '@renderer/hooks/kongs'
+import { useDiddy, useDk, useStrong, useMonkeyport, useChunky } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
 const Shuffled: React.FC = () => {
@@ -11,6 +11,7 @@ const hasSlam = useSlamCastle()
 const hasDK = useDk()
 const hasStrongKong = useStrong()
 const hasMonkeyport = useMonkeyport()
+const hasChunky = useChunky()
   return (
     <CratePool>
       <CastleCheck
