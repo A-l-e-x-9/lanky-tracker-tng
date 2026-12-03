@@ -10,6 +10,7 @@ return (
 <ToughGoldenBanana>
   <CastleCheck
     id={7030}
+    checkType="Minecart/Race"
     name="Tiny's Car Race"
     region="Various Castle Rooms"
     canGetLogic={canDo.in}

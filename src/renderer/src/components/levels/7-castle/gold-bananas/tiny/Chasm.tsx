@@ -8,6 +8,7 @@ return (
 <GBPool>
   <CastleCheck
     id={7033}
+    checkType="Bonus Barrel"
     name="Tiny's Bonus Barrel Over the Chasm"
     region="Castle Dungeon"
     canGetLogic={hinacopter.in}
