@@ -142,11 +142,11 @@ const ItemCheck: React.FC<ItemCheckProps> = (props) => {
   }
   switch (checkType2) {
     case 'Bonus Barrel':
-      rowNames.pop('minecart-race-check') //use this to kill the now-unnecessary class that had been put in by checkType1
+      rowNames.pop() //use this to kill the now-unnecessary class that had been put in by checkType1
       rowNames.push('minecart-bonus-check')
       break
     case 'Medal':
-      rowNames.pop('medal-check')
+      rowNames.pop()
       rowNames.push('bonus-medal-check')
     default: //push nothing here, either
   }
