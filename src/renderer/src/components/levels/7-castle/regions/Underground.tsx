@@ -17,16 +17,20 @@ import UpperCaveEnemies from '../enemies/UpperCave'
 import DungeonArenas from '../arenas/Dungeon'
 import DungeonCrates from '../crates/Dungeon'
 import DungeonDirt from '../dirt/Dungeon'
+import DungeonFairies from '../fairies/Dungeon'
 import DungeonKasplats from '../kasplats/Dungeon'
 import CryptArenas from '../arenas/Crypt'
 import CryptCrates from '../crates/Crypt'
 import CryptDirt from '../dirt/Crypt'
+import CryptFairies from '../fairies/Crypt'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 const UndergroundChecks: React.FC = () => {
 const isBlueprintSeed = useKRoolKontracts('Blueprints') ? 'foolish' : ''
+const isFairySeed = useKRoolKontracts('Fairies') ? 'foolish' : ''
 const isKRoolChallengeSeed = useDonkStore(useShallow((state) => state.winCondition.kRoolChallenge)) ? 'foolish' : ''
 const kasplatsInRotation = useDonkStore(useShallow((state) => state.settings.poolBlueprints)) ? '' : 'foolish'
+const fairiesInRotation = useDonkStore(useShallow((state) => state.settings.poolFairies)) ? '' : 'foolish'
 return (
   <>
   <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
@@ -43,6 +47,11 @@ return (
     <CryptArenas />
     <CryptCrates />
     <CryptDirt />
+  </div>
+  <div className={`grid ${(isFairySeed && fairiesInRotation)}`}>
+    <CryptFairies />
+  </div>
+  <div className="grid">
     <TinyChasm />
     <DkDungeon />
     <DiddyDungeon />
@@ -56,6 +65,9 @@ return (
     <DungeonArenas />
     <DungeonCrates />
     <DungeonDirt />
+  </div>
+  <div className={`grid ${(isFairySeed && fairiesInRotation)}`}>
+    <DungeonFairies />
   </div>
   <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
     <DungeonKasplats />

@@ -13,12 +13,14 @@ import RoomsChecks from './Rooms'
 import RoomArenas from '../arenas/Rooms'
 import RoomCrates from '../crates/Rooms'
 import RoomDirt from '../dirt/Rooms'
+import ShuffledRoomFairies from '../fairies/room-shuffled'
 import RoomKasplats from '../kasplats/Rooms'
 import SurroundingsChecks from './Surroundings'
 import TreeChecks from './Tree'
 import MainArenas from '../arenas/Main'
 import CastleMainCrates from '../crates/Main'
 import MainDirt from '../dirt/Main'
+import MainFairies from '../fairies/Main'
 import CastleMainKasplats from '../kasplats/CastleMain'
 import UndergroundChecks from './Underground'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
@@ -44,6 +46,10 @@ return (
   <div className="grid">
     <MainArenas />
     <CastleMainCrates />
+    <MainDirt />
+  </div>
+  <div className={`grid ${(isFairySeed && fairiesInRotation)}`}>
+    <MainFairies />
   </div>
   <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
     <CastleMainKasplats />
@@ -56,6 +62,10 @@ return (
     <RoomsChecks />
     <RoomArenas />
     <RoomCrates />
+    <RoomDirt />
+  </div>
+  <div className={`grid ${(isFairySeed && fairiesInRotation)}`}>
+    <RoomFairies />
   </div>
   <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
     <RoomKasplats />
