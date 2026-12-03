@@ -12,6 +12,7 @@ const hasDK = useDk()
     <CratePool>
       <CastleCheck
         id={27039}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In DK's face puzzle room"
         region="Castle Dungeon"
         canGetLogic={isBreathing.in && hasDK && hasSlam}
@@ -19,6 +20,7 @@ const hasDK = useDk()
       />
       <CastleCheck
         id={27040}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Near the Diddy switch in the dungeon"
         region="Castle Dungeon"
         canGetLogic={isBreathing.in}
@@ -26,12 +28,14 @@ const hasDK = useDk()
       />
       <CastleCheck
         id={27041}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In a dungeon Primate Punch gate"
         region="Castle Dungeon"
         canGetLogic={hasPunch}
       />
       <CastleCheck
         id={27058}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Near the upper cave's pit"
         region="Castle Dungeon"
         canGetLogic={isBreathing.in}
@@ -39,6 +43,7 @@ const hasDK = useDk()
       />
       <CastleCheck
         id={27059}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Near Candy's"
         region="Castle Dungeon"
         canGetLogic={isBreathing.in}

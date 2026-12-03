@@ -1,7 +1,7 @@
 import CratePool from '@renderer/components/pools/Crates'
 import { useGeneralThing, useOpenCrypt } from '@renderer/hooks/castle'
 import { useShuffleCrates } from '@renderer/hooks/settings'
-import { useDk, useClimbing, useCoconut, usePeanut, usePineapple } from '@renderer/hooks/kongs'
+import { useDk, useClimbing, useCoconut, usePeanut, usePineapple, useGrape, useFeather, useSprint } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
 const Shuffled: React.FC = () => {
@@ -12,6 +12,9 @@ const hasCoconuts = useCoconut()
 const hasPeanuts = usePeanut()
 const hasPineapples = usePineapple()
 const cryptPreOpened = useOpenCrypt()
+const hasGrapes = useGrape()
+const hasFeathers = useFeather()
+const hasSprint = useSprint()
   return (
     <CratePool>
       <CastleCheck
