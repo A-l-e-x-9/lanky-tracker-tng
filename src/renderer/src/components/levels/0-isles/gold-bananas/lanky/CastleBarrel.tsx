@@ -8,7 +8,7 @@ const CastleBarrel: React.FC = () => {
   <GBPool>
     <IslesCheck
       id={23}
-      checkType="Golden Banana"
+      checkType="Bonus Barrel"
       name="Lanky's Barrel in Castle Lobby"
       region="Caves-Helm Lobbies"
       canGetLogic={lobby.in}
