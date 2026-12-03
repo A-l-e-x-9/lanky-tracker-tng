@@ -1,7 +1,7 @@
 import ArenaPool from '@renderer/components/pools/Arenas'
 import { useGeneralThing, useLankyGreenhouseGb, useArena } from '@renderer/hooks/castle'
 import { useShuffledArenas } from '@renderer/hooks/settings'
-import { useClimbing, useRocket, usePunch, useFeather, useSprint, useMonkeyport, useMini, useBlast } from '@renderer/hooks/kongs'
+import { useClimbing, useRocket, usePunch, useMini, useBlast } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
 const Shuffled: React.FC = () => {
@@ -11,9 +11,6 @@ const canDoGreenhouse = useLankyGreenhouseGb()
 const hasClimbing = useClimbing()
 const hasJetbarrel = useRocket()
 const hasPunch = usePunch()
-const hasFeathers = useFeather()
-const hasSprint = useSprint()
-const hasMonkeyport = useMonkeyport()
 const hasMini = useMini()
 const hasBlast = useBlast()
   return (
