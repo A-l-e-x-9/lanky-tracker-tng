@@ -71,81 +71,85 @@ const ItemCheck: React.FC<ItemCheckProps> = (props) => {
     rowNames.push('woth')
   }
   
-  switch (checkType && checkType2) {
-    case 'Golden Banana' && undefined:
+  switch (checkType) {
+    case 'Golden Banana':
       rowNames.push('gb-check')
       break
-    case 'Bonus Barrel' && undefined:
+    case 'Bonus Barrel':
       rowNames.push('bonus-check')
       break
-    case 'Minecart/Race' && undefined:
+    case 'Minecart/Race':
       rowNames.push('minecart-race-check')
       break
-    case 'Gauntlet/Miniboss' && undefined:
+    case 'Gauntlet/Miniboss':
       rowNames.push('gauntlet-miniboss-check')
       break
-    case 'Kong' && undefined:
+    case 'Kong':
       rowNames.push('kong-check')
       break
-    case 'Shop' && undefined:
+    case 'Shop':
       rowNames.push('shop-check')
       break
-    case 'Kasplat' && undefined:
+    case 'Kasplat':
       rowNames.push('kasplat-check')
       break
-    case 'Medal' && undefined:
+    case 'Medal':
       rowNames.push('medal-check')
       break
-    case 'Half-Medal' && undefined:
+    case 'Half-Medal':
       rowNames.push('half-medal-check')
       break
-    case 'Fairy' && undefined:
+    case 'Fairy':
       rowNames.push('fairy-check')
       break
-    case 'Rainbow Coin' && undefined:
+    case 'Rainbow Coin':
       rowNames.push('rainbow-coin-check')
       break
-    case 'Crown' && undefined:
+    case 'Crown':
       rowNames.push('crown-check')
       break
-    case 'Wrinkly Door' && undefined:
+    case 'Wrinkly Door':
       rowNames.push('wrinkly-door-check')
       break
-    case 'Boss' && undefined:
+    case 'Boss':
       rowNames.push('boss-check')
       break
-    case 'Melon Crate' && undefined:
+    case 'Melon Crate':
       rowNames.push('melon-crate-check')
       break
-    case 'Pearl' && undefined:
+    case 'Pearl':
       rowNames.push('pearl-check')
       break
-    case 'The Bean™' && undefined:
+    case 'The Bean™':
       rowNames.push('THE-BEAN')
       break
-    case 'Company Coin' && undefined:
+    case 'Company Coin':
       rowNames.push('co-coin-check')
       break
-    case 'Boulder' && undefined:
+    case 'Boulder':
       rowNames.push('boulder-check')
       break
-    case 'Enemy' && undefined:
+    case 'Enemy':
       rowNames.push('enemy-check')
       break
-    case 'Other Breakable' && undefined:
+    case 'Other Breakable':
       rowNames.push('breakable-check')
       break
-    case 'Balloon' && undefined:
+    case 'Balloon':
       rowNames.push('balloon-check')
       break
-    case 'Minecart/Race' && 'Bonus Barrel':
-      rowNames.push('minecart-bonus-check')
-      break
-    case 'Bonus Barrel' && 'Medal':
-      rowNames.push('bonus-medal-check')
     default: //Push nothing.
   }
-  
+  switch (checkType2) {
+    case 'Bonus Barrel':
+      rowNames.pop('minecart-race-check') //use this to kill the now-unnecessary class that had been put in by checkType1
+      rowNames.push('minecart-bonus-check')
+      break
+    case 'Medal':
+      rowNames.pop('medal-check')
+      rowNames.push('bonus-medal-check')
+    default: //push nothing here, either
+  }
   const classNames = rowNames.join(' ')
   const [hideRedChecks, hideYellowChecks] = useDonkStore(useShallow((state) => [state.ui.hideRed, state.ui.hideYellow]))
 
