@@ -285,7 +285,7 @@ const MoveTable = (): JSX.Element => {
         maxValue={255}
       />
     </section>
-    <section className={forestTimeInRotation}>
+    <section className={`move-table ${forestTimeInRotation}`}>
       <p>Time barriers open in Forest:</p>
       <SimpleIcon
         storeKey="day"
