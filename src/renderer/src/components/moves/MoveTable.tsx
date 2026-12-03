@@ -286,7 +286,8 @@ const MoveTable = (): JSX.Element => {
       />
     </section>
     <section className={`move-table ${forestTimeInRotation}`}>
-      <p>Time barriers open in Forest:</p>
+      <p style={{gridColumn: 'span 6'}}>Time barriers open in Forest:</p>
+      <p></p>
       <SimpleIcon
         storeKey="day"
         title="Day"
