@@ -6,7 +6,7 @@ import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 export type LevelCheckProps = {
   id: number
-  checkType: selectableCheckTypes
+  checkType?: selectableCheckTypes
   checkType2?: selectableCheckTypes
   name: string
   region?: SelectableRegionValues
@@ -20,7 +20,7 @@ type ItemCheckProps = LevelCheckProps & {
 }
 
 const ItemCheck: React.FC<ItemCheckProps> = (props) => {
-  const { id, name, region, done, canGetLogic } = props
+  const { id, checkType, checkType2, name, region, done, canGetLogic } = props
   let { canGetBreak } = props
   const [setCheck, foolish, hoard] = useDonkStore(
     useShallow((state) => [state.setCheck, state.foolish, state.hoard])
