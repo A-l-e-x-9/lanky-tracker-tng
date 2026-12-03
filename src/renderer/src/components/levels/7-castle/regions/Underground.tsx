@@ -23,6 +23,7 @@ import CryptArenas from '../arenas/Crypt'
 import CryptCrates from '../crates/Crypt'
 import CryptDirt from '../dirt/Crypt'
 import CryptFairies from '../fairies/Crypt'
+import CryptKasplats from '../kasplats/Crypt'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 const UndergroundChecks: React.FC = () => {
@@ -50,6 +51,9 @@ return (
   </div>
   <div className={`grid ${(isFairySeed && fairiesInRotation)}`}>
     <CryptFairies />
+  </div>
+  <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
+    <CryptKasplats />
   </div>
   <div className="grid">
     <TinyChasm />
