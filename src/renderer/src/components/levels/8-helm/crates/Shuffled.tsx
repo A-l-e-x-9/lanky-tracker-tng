@@ -13,13 +13,15 @@ const canReachThrone = useEOHDoor1()
     <CratePool>
       <HelmCheck
         id={28004}
-        name="Shuffled Melon Crate: Vanilla Location (on top of the Blast-O-Matic itself)"
+        checkType="Melon Crate"
+        name="Shuffled Melon Crate: On top of the Blast-O-Matic itself"
         region="Hideout Helm"
         canGetLogic={canReachBOM.in && hasJetbarrel}
         canGetBreak={canReachBOM.out && hasJetbarrel}
       />
       <HelmCheck
         id={28005}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Left side of Blast-O-Matic platform"
         region="Hideout Helm"
         canGetLogic={canReachBOM.in}
@@ -27,6 +29,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={28006}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Right side of Blast-O-Matic platform"
         region="Hideout Helm"
         canGetLogic={canReachBOM.in}
@@ -34,10 +37,11 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={28007}
-        name="Shuffled Melon Crate: Under the K. Rool door"
+        checkType="Melon Crate"
+        name="Shuffled Melon Crate: The infamous Season 5 crate behind the K. Rool door"
         region="Hideout Helm"
-        canGetLogic={canReachBOM.in}
-        canGetBreak={canReachBOM.out}
+        canGetLogic={canReachNav.in}
+        canGetBreak={canReachNav.out}
       />
       <HelmCheck
         id={28008}
