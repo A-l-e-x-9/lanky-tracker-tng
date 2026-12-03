@@ -13,6 +13,7 @@ const LibraryEnemies: React.FC = () => {
     <DropPool>
       <CastleCheck
         id={7357}
+        checkType="Enemy"
         name="Library Entrance Enemy Left 0"
         region="Various Castle Rooms"
         canGetLogic={inStage.in && dk && canSlam && bat.in}
@@ -20,6 +21,7 @@ const LibraryEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7358}
+        checkType="Enemy"
         name="Library Entrance Enemy Left 1"
         region="Various Castle Rooms"
         canGetLogic={inStage.in && dk && canSlam && bat.in}
@@ -27,6 +29,7 @@ const LibraryEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7359}
+        checkType="Enemy"
         name="Library Entrance Enemy Center"
         region="Various Castle Rooms"
         canGetLogic={inStage.in && dk && canSlam && bat.in}
@@ -34,6 +37,7 @@ const LibraryEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7360}
+        checkType="Enemy"
         name="Library Entrance Enemy Right"
         region="Various Castle Rooms"
         canGetLogic={inStage.in && dk && canSlam && bat.in}

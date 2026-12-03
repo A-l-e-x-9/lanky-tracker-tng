@@ -13,6 +13,7 @@ const MuseumEnemies: React.FC = () => {
     <DropPool>
       <CastleCheck
         id={7361}
+        checkType="Enemy"
         name="Enemy at Museum Start"
         region="Various Castle Rooms"
         canGetLogic={inStage.in && chunky && canSlam && kosha}
@@ -20,6 +21,7 @@ const MuseumEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7362}
+        checkType="Enemy"
         name="Museum Enemy 0"
         region="Various Castle Rooms"
         canGetLogic={inStage.in && chunky && canSlam}
@@ -27,6 +29,7 @@ const MuseumEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7363}
+        checkType="Enemy"
         name="Museum Enemy 1"
         region="Various Castle Rooms"
         canGetLogic={inStage.in && chunky && canSlam}
@@ -34,6 +37,7 @@ const MuseumEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7364}
+        checkType="Enemy"
         name="Museum Enemy 2"
         region="Various Castle Rooms"
         canGetLogic={inStage.in && chunky && canSlam}
@@ -41,6 +45,7 @@ const MuseumEnemies: React.FC = () => {
       />
       <CastleCheck
         id={7365}
+        checkType="Enemy"
         name="Museum Enemy 3"
         region="Various Castle Rooms"
         canGetLogic={inStage.in && chunky && canSlam}

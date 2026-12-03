@@ -1,7 +1,7 @@
 import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
 import { useSlamCastle } from '@renderer/hooks/castle'
 import { useShuffleDirt } from '@renderer/hooks/settings'
-import { useShockwave, useDiddy, useDk, usePunch, useSprint, useStrong, useMonkeyport, useChunky, useMini, useBlast } from '@renderer/hooks/kongs'
+import { useShockwave, useDiddy, useDk, useStrong, useMonkeyport, useChunky } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
 const Shuffled: React.FC = () => {
@@ -9,12 +9,9 @@ const hasShockwave = useShockwave()
 const hasDiddy = useDiddy()
 const hasSlam = useSlamCastle()
 const hasDK = useDk()
-const hasSprint = useSprint()
 const hasStrongKong = useStrong()
 const hasMonkeyport = useMonkeyport()
 const hasChunky = useChunky()
-const hasMini = useMini()
-const hasBlast = useBlast()
   return (
     <RainbowCoinPool>
       <CastleCheck
