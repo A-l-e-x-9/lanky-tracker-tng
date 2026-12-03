@@ -65,7 +65,7 @@ return (
     <RoomDirt />
   </div>
   <div className={`grid ${(isFairySeed && fairiesInRotation)}`}>
-    <RoomFairies />
+    <ShuffledRoomFairies />
   </div>
   <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
     <RoomKasplats />

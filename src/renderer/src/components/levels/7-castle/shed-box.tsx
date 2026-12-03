@@ -10,6 +10,7 @@ const ShedBox: React.FC = () => {
     <BreakablePool>
       <CastleCheck
         id={76700}
+        checkType="Other Breakable"
         name="? Box holding the Gone pad in Chunky's shed"
         region="Creepy Castle Main"
         canGetLogic={isBreathing.in && canGetInShed}
