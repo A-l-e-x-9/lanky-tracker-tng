@@ -13,12 +13,14 @@ const EndOfHelmFairies: React.FC = () => {
     <FairyPool>
         <HelmCheck
           id={8110}
+          checkType="Fairy"
           name="Fairy 1 in Key 8's room"
           canGetLogic={helmDoors.in && canGetPastDoor1.in && canGetPastDoor2.in && camera && anyKong}
           canGetBreak={helmDoors.out && canGetPastDoor1.out && camera && anyKong}
         />
         <HelmCheck
           id={8111}
+          checkType="Fairy"
           name="Fairy 2 in Key 8's room"
           canGetLogic={helmDoors.in && canGetPastDoor1.in && canGetPastDoor2.in && camera && anyKong}
           canGetBreak={helmDoors.out && canGetPastDoor1.out && camera && anyKong}
