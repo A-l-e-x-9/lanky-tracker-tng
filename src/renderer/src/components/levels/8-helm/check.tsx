@@ -9,6 +9,8 @@ const HelmCheck: React.FC<LevelCheckProps> = (props) => {
     <>
       <ItemCheck
         id={props.id}
+        checkType={props.checkType}
+        checkType2={props.checkType2}
         name={props.name}
         level="Hideout Helm"
         region="Hideout Helm"

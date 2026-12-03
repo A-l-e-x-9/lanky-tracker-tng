@@ -17,6 +17,7 @@ const canReachThrone = useEOHDoor1()
     <ArenaPool>
       <HelmCheck
         id={18000}
+        checkType="Crown"
         name="Shuffled Battle Arena: First room, left of the Tag Barrel"
         region="Hideout Helm"
         canGetLogic={isBreathing.in}
@@ -24,6 +25,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={18000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Ammo alcove in Pineapple Switch room"
         region="Hideout Helm"
         canGetLogic={isBreathing.in && hasOStand}
@@ -31,6 +33,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={18000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Metal grating in Mini Monkey room"
         region="Hideout Helm"
         canGetLogic={isBreathing.in && hasOStand && hasPineapples && hasVines}
@@ -38,6 +41,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={18000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Right side of Mini Monkey room"
         region="Hideout Helm"
         canGetLogic={isBreathing.in && hasOStand && hasPineapples && hasVines}
@@ -45,6 +49,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={18000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Vanilla Location (on top of the Blast-O-Matic itself)"
         region="Hideout Helm"
         canGetLogic={canReachBOM.in && hasJetbarrel}
@@ -52,6 +57,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={18000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Left side of Blast-O-Matic platform"
         region="Hideout Helm"
         canGetLogic={canReachBOM.in}
@@ -59,6 +65,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={18000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Right side of Blast-O-Matic platform"
         region="Hideout Helm"
         canGetLogic={canReachBOM.in}
@@ -66,6 +73,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={18000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Under the K. Rool door"
         region="Hideout Helm"
         canGetLogic={canReachBOM.in}
@@ -73,6 +81,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={18000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Nav room, at the computers"
         region="Hideout Helm"
         canGetLogic={canReachNav.in}
@@ -80,6 +89,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={18000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Nav room, left window"
         region="Hideout Helm"
         canGetLogic={canReachNav.in}
@@ -87,6 +97,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={18000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Nav room, right window"
         region="Hideout Helm"
         canGetLogic={canReachNav.in}
@@ -94,6 +105,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={18000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Behind K. Rool's throne"
         region="Hideout Helm"
         canGetLogic={canReachThrone.in}
@@ -101,6 +113,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={18000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In front of K. Rool's throne"
         region="Hideout Helm"
         canGetLogic={canReachThrone.in}
