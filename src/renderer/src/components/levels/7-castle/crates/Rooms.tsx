@@ -15,6 +15,7 @@ const hasMonkeyport = useMonkeyport()
     <CratePool>
       <CastleCheck
         id={27035}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Near left ballroom candle"
         region="Various Castle Rooms"
         canGetLogic={isBreathing.in && hasDiddy && hasSlam}
@@ -22,6 +23,7 @@ const hasMonkeyport = useMonkeyport()
       />
       <CastleCheck
         id={27036}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Near right ballroom candle"
         region="Various Castle Rooms"
         canGetLogic={isBreathing.in && hasDiddy && hasSlam}
@@ -29,6 +31,7 @@ const hasMonkeyport = useMonkeyport()
       />
       <CastleCheck
         id={27037}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Ballroom back left"
         region="Various Castle Rooms"
         canGetLogic={isBreathing.in && hasDiddy && hasSlam}
@@ -36,6 +39,7 @@ const hasMonkeyport = useMonkeyport()
       />
       <CastleCheck
         id={27038}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Ballroom back right"
         region="Various Castle Rooms"
         canGetLogic={isBreathing.in && hasDiddy && hasSlam}
@@ -43,6 +47,7 @@ const hasMonkeyport = useMonkeyport()
       />
       <CastleCheck
         id={27060}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In the enemy gauntlet area of DK's library"
         region="Various Castle Rooms"
         canGetLogic={isBreathing.in && hasDK && hasSlam}
@@ -50,6 +55,7 @@ const hasMonkeyport = useMonkeyport()
       />
       <CastleCheck
         id={27061}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In the flying book area of DK's library"
         region="Various Castle Rooms"
         canGetLogic={isBreathing.in && hasDK && hasSlam && hasStrongKong}
@@ -57,36 +63,42 @@ const hasMonkeyport = useMonkeyport()
       />
       <CastleCheck
         id={27062}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Near Tiny's race entrance"
         region="Various Castle Rooms"
         canGetLogic={hasDiddy && hasSlam && hasMonkeyport}
       />
       <CastleCheck
         id={27063}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In front of the infamous museum pillar"
         region="Various Castle Rooms"
         canGetLogic={hasDiddy && hasSlam && hasMonkeyport}
       />
       <CastleCheck
         id={27064}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Back right of the infamous museum pillar"
         region="Various Castle Rooms"
         canGetLogic={hasDiddy && hasSlam && hasMonkeyport}
       />
       <CastleCheck
         id={27065}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Behind the infamous museum pillar"
         region="Various Castle Rooms"
         canGetLogic={hasDiddy && hasSlam && hasMonkeyport}
       />
       <CastleCheck
         id={27066}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Back left of the infamous museum pillar"
         region="Various Castle Rooms"
         canGetLogic={hasDiddy && hasSlam && hasMonkeyport}
       />
       <CastleCheck
         id={27067}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Main museum room"
         region="Various Castle Rooms"
         canGetLogic={hasChunky && hasSlam}
