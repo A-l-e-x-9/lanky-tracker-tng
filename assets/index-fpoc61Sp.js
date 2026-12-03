@@ -59513,7 +59513,7 @@ const MoveTable = () => {
         }
       )
     ] }),
-    /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: forestTimeInRotation, children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: `move-table ${forestTimeInRotation}`, children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Time barriers open in Forest:" }),
       /* @__PURE__ */ jsxRuntimeExports.jsx(
         SimpleIcon,
