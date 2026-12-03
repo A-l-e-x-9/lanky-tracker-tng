@@ -14,8 +14,10 @@ import TinyMausoleum from '../gold-bananas/tiny/Mausoleum'
 import ChunkyKasplat from '../kasplats/Chunky'
 import DiddyKasplat from '../kasplats/Diddy'
 import UpperCaveEnemies from '../enemies/UpperCave'
+import DungeonArenas from '../arenas/Dungeon'
 import DungeonCrates from '../crates/Dungeon'
 import DungeonKasplats from '../kasplats/Dungeon'
+import CryptArenas from '../arenas/Crypt'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 const UndergroundChecks: React.FC = () => {
@@ -35,6 +37,7 @@ return (
     <LankyMausoleum />
     <TinyMausoleum />
     <UndergroundEnemies />
+    <CryptArenas />
     <TinyChasm />
     <DkDungeon />
     <DiddyDungeon />
@@ -45,6 +48,7 @@ return (
   </div>
   <div className="grid">
     <UpperCaveEnemies />
+    <DungeonArenas />
     <DungeonCrates />
   </div>
   <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>

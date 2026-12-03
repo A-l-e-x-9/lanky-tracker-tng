@@ -14,6 +14,7 @@ const hasChunky = useChunky()
     <ArenaPool>
       <CastleCheck
         id={17000}
+        checkType="Crown"
         name="Shuffled Battle Arena: In the flying book area of DK's library"
         region="Various Castle Rooms"
         canGetLogic={isBreathing.in && hasDK && hasSlam && hasStrongKong}
@@ -21,10 +22,75 @@ const hasChunky = useChunky()
       />
       <CastleCheck
         id={17000}
+        checkType="Crown"
         name="Shuffled Battle Arena: Main museum room"
         region="Various Castle Rooms"
         canGetLogic={isBreathing.in && hasChunky && hasSlam}
         canGetBreak={isBreathing.out && hasChunky && hasSlam}
+      />
+      <CastleCheck
+        id={17000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: Near left ballroom candle"
+        region="Various Castle Rooms"
+        canGetLogic={isBreathing.in && hasDiddy && hasSlam}
+        canGetBreak={isBreathing.out && hasDiddy && hasSlam}
+      />
+      <CastleCheck
+        id={17000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: Near right ballroom candle"
+        region="Various Castle Rooms"
+        canGetLogic={hasDiddy && hasSlam}
+      />
+      <CastleCheck
+        id={17000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: Ballroom back left"
+        region="Various Castle Rooms"
+        canGetLogic={hasDiddy && hasSlam}
+      />
+      <CastleCheck
+        id={17000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: Ballroom back right"
+        region="Various Castle Rooms"
+        canGetLogic={hasDiddy && hasSlam}
+      />
+      <CastleCheck
+        id={17000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: Near Tiny's race entrance"
+        region="Various Castle Rooms"
+        canGetLogic={hasDiddy && hasSlam && hasMonkeyport}
+      />
+      <CastleCheck
+        id={17000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: In front of the infamous museum pillar"
+        region="Various Castle Rooms"
+        canGetLogic={hasDiddy && hasSlam && hasMonkeyport}
+      />
+      <CastleCheck
+        id={17000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: Back right of the infamous museum pillar"
+        region="Various Castle Rooms"
+        canGetLogic={hasDiddy && hasSlam && hasMonkeyport}
+      />
+      <CastleCheck
+        id={17000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: Behind the infamous museum pillar"
+        region="Various Castle Rooms"
+        canGetLogic={hasDiddy && hasSlam && hasMonkeyport}
+      />
+      <CastleCheck
+        id={17000}
+        checkType="Crown"
+        name="Shuffled Battle Arena: Back left of the infamous museum pillar"
+        region="Various Castle Rooms"
+        canGetLogic={hasDiddy && hasSlam && hasMonkeyport}
       />
     </ArenaPool>
   )

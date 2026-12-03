@@ -15,14 +15,10 @@ import RoomCrates from '../crates/Rooms'
 import RoomKasplats from '../kasplats/Rooms'
 import SurroundingsChecks from './Surroundings'
 import TreeChecks from './Tree'
+import MainArenas from '../arenas/Main'
 import CastleMainCrates from '../crates/Main'
 import CastleMainKasplats from '../kasplats/CastleMain'
 import UndergroundChecks from './Underground'
-import ShuffledArenas from '../arenas/Shuffled'
-import ShuffledCrates from '../crates/Shuffled'
-import ShuffledDirt from '../dirt/Shuffled'
-import ShuffledFairies from '../fairies/Shuffled'
-import ShuffledKasplats from '../kasplats/Shuffled'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 const CastleRegionChecks: React.FC = () => {
@@ -44,6 +40,7 @@ return (
     <TreeChecks />
     <SurroundingsChecks />
   <div className="grid">
+    <MainArenas />
     <CastleMainCrates />
   </div>
   <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
@@ -65,15 +62,6 @@ return (
   <div className="grid">
     <ShopLocations />
     <BossCheck />
-    <ShuffledArenas />
-    <ShuffledCrates />
-    <ShuffledDirt />
-  </div>
-  <div className={`grid ${isFairySeed && fairiesInRotation}`}>
-    <ShuffledFairies />
-  </div>
-  <div className={`grid ${((isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation)}`}>
-    <ShuffledKasplats />
   </div>
 </>
 )
