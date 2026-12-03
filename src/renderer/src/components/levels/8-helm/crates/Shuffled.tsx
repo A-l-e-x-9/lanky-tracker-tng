@@ -45,6 +45,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={28008}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Nav room, at the computers"
         region="Hideout Helm"
         canGetLogic={canReachNav.in}
@@ -52,6 +53,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={28009}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Nav room, left window"
         region="Hideout Helm"
         canGetLogic={canReachNav.in}
@@ -59,6 +61,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={28010}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Nav room, right window"
         region="Hideout Helm"
         canGetLogic={canReachNav.in}
@@ -66,6 +69,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={28011}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: Behind K. Rool's throne"
         region="Hideout Helm"
         canGetLogic={canReachThrone.in}
@@ -73,6 +77,7 @@ const canReachThrone = useEOHDoor1()
       />
       <HelmCheck
         id={28012}
+        checkType="Melon Crate"
         name="Shuffled Melon Crate: In front of K. Rool's throne"
         region="Hideout Helm"
         canGetLogic={canReachThrone.in}
