@@ -19698,77 +19698,81 @@ const ItemCheck = (props) => {
   } else if (isHoard) {
     rowNames.push("woth");
   }
-  switch (checkType && checkType2) {
-    case void 0:
+  switch (checkType) {
+    case "Golden Banana":
       rowNames.push("gb-check");
       break;
-    case void 0:
+    case "Bonus Barrel":
       rowNames.push("bonus-check");
       break;
-    case void 0:
+    case "Minecart/Race":
       rowNames.push("minecart-race-check");
       break;
-    case void 0:
+    case "Gauntlet/Miniboss":
       rowNames.push("gauntlet-miniboss-check");
       break;
-    case void 0:
+    case "Kong":
       rowNames.push("kong-check");
       break;
-    case void 0:
+    case "Shop":
       rowNames.push("shop-check");
       break;
-    case void 0:
+    case "Kasplat":
       rowNames.push("kasplat-check");
       break;
-    case void 0:
+    case "Medal":
       rowNames.push("medal-check");
       break;
-    case void 0:
+    case "Half-Medal":
       rowNames.push("half-medal-check");
       break;
-    case void 0:
+    case "Fairy":
       rowNames.push("fairy-check");
       break;
-    case void 0:
+    case "Rainbow Coin":
       rowNames.push("rainbow-coin-check");
       break;
-    case void 0:
+    case "Crown":
       rowNames.push("crown-check");
       break;
-    case void 0:
+    case "Wrinkly Door":
       rowNames.push("wrinkly-door-check");
       break;
-    case void 0:
+    case "Boss":
       rowNames.push("boss-check");
       break;
-    case void 0:
+    case "Melon Crate":
       rowNames.push("melon-crate-check");
       break;
-    case void 0:
+    case "Pearl":
       rowNames.push("pearl-check");
       break;
-    case void 0:
+    case "The Bean™":
       rowNames.push("THE-BEAN");
       break;
-    case void 0:
+    case "Company Coin":
       rowNames.push("co-coin-check");
       break;
-    case void 0:
+    case "Boulder":
       rowNames.push("boulder-check");
       break;
-    case void 0:
+    case "Enemy":
       rowNames.push("enemy-check");
       break;
-    case void 0:
+    case "Other Breakable":
       rowNames.push("breakable-check");
       break;
-    case void 0:
+    case "Balloon":
       rowNames.push("balloon-check");
       break;
+  }
+  switch (checkType2) {
     case "Bonus Barrel":
+      rowNames.pop();
       rowNames.push("minecart-bonus-check");
       break;
     case "Medal":
+      rowNames.pop();
       rowNames.push("bonus-medal-check");
   }
   const classNames = rowNames.join(" ");
