@@ -9,12 +9,14 @@ const HelmDoorsEnemies: React.FC = () => {
     <>
       <HelmCheck
         id={8317}
+        checkType="Enemy"
         name="Nav Room Enemy Left"
         canGetLogic={helmDoors.in && anyKong}
         canGetBreak={helmDoors.out && anyKong}
       />
       <HelmCheck
         id={8318}
+        checkType="Enemy"
         name="Nav Room Enemy Right"
         canGetLogic={helmDoors.in && anyKong}
         canGetBreak={helmDoors.out && anyKong}
