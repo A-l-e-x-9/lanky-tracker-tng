@@ -1,24 +1,14 @@
 import RainbowCoinPool from '@renderer/components/pools/RainbowCoins'
-import { useGeneralDirt, useSlamCastle, useOpenCrypt } from '@renderer/hooks/castle'
+import { useSlamCastle } from '@renderer/hooks/castle'
 import { useShuffleDirt } from '@renderer/hooks/settings'
-import { useShockwave, useClimbing, useRocket, useDiddy, useDk, usePunch, useCoconut, usePeanut, usePineapple, useGrape, useFeather, useSprint, useStrong, useMonkeyport, useChunky, useMini, useBlast } from '@renderer/hooks/kongs'
+import { useShockwave, useDiddy, useDk, usePunch, useSprint, useStrong, useMonkeyport, useChunky, useMini, useBlast } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
 const Shuffled: React.FC = () => {
-const isBreathing = useGeneralDirt()
 const hasShockwave = useShockwave()
-const hasClimbing = useClimbing()
-const hasJetbarrel = useRocket()
 const hasDiddy = useDiddy()
 const hasSlam = useSlamCastle()
 const hasDK = useDk()
-const hasPunch = usePunch()
-const hasCoconuts = useCoconut()
-const hasPeanuts = usePeanut()
-const hasPineapples = usePineapple()
-const cryptPreOpened = useOpenCrypt()
-const hasGrapes = useGrape()
-const hasFeathers = useFeather()
 const hasSprint = useSprint()
 const hasStrongKong = useStrong()
 const hasMonkeyport = useMonkeyport()
