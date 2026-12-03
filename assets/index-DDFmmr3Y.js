@@ -19693,7 +19693,7 @@ const ItemCheck = (props) => {
   if (done) {
     rowNames.push("checked");
   }
-  if (isFoolish || isCoCoinCheck && checkType === "Company Coin" && !coCoinsInRotation || isMedalCheck && checkType === "Medal" && !medalsInRotation || (isBossCheck || isKRoolsChallenge || isKeyCheck && !keysInRotation) && checkType === "Boss" || isKillTheWabbit && id2 === 6042 || (isBonusSeed || isKRoolsChallenge) && checkType === "Bonus Barrel" || isDKArcadeSeed && id2 === 3005 || isToyMonsterSeed && id2 === 3040) {
+  if (isFoolish || isCoCoinCheck && checkType === "Company Coin" && !coCoinsInRotation || isMedalCheck && checkType === "Medal" && !medalsInRotation || (isBossCheck || isKRoolsChallenge || isKeyCheck && !keysInRotation) && checkType === "Boss" || isKillTheWabbit && id2 === 6042 || (isBonusSeed || isKRoolsChallenge) && (checkType === "Bonus Barrel" || checkType2 === "Bonus Barrel") || isDKArcadeSeed && id2 === 3005 || isToyMonsterSeed && id2 === 3040) {
     rowNames.push("foolish");
   } else if (isHoard) {
     rowNames.push("woth");
@@ -20523,7 +20523,7 @@ const CastleBarrel = () => {
     IslesCheck,
     {
       id: 23,
-      checkType: "Golden Banana",
+      checkType: "Bonus Barrel",
       name: "Lanky's Barrel in Castle Lobby",
       region: "Caves-Helm Lobbies",
       canGetLogic: lobby.in,
