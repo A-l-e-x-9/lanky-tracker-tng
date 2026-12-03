@@ -336,4 +336,5 @@ main .grid {
 .enemy-check > span:first-child {background-image: url('./images/beaver.png');}
 .breakable-check > span:first-child {background-image: url('./images/slam1.png');}
 .balloon-check > span:first-child {background-image: url('./images/balloon.png');}
-.minecart-bonus-check > span:first-child {background: url('./images/rabbit.png') no-repeat left center, url('.images/bonus.png') no-repeat 35px center; background-size: 32px, 32px; padding-left: 70px;}
+.minecart-bonus-check > span:first-child {background: url('./images/rabbit.png') no-repeat left center, url('./images/bonus.png') no-repeat 35px center; background-size: 32px, 32px; padding-left: 70px;}
+.bonus-medal-check > span:first-child {background: url('./images/bonus.png') no-repeat left center, url('./images/bananamedal.gif') no-repeat 35px center; background-size: 32px, 32px; padding-left: 70px;}

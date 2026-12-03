@@ -17,6 +17,7 @@ const Shuffled: React.FC = () => {
     <FairyPool>
       <HelmCheck
         id={48000}
+        checkType="Fairy"
         name="Shuffled Fairy: Vanilla Location #1 (Key 8 room)"
         region="Hideout Helm"
         canGetLogic={canReachEndOfHelm.in && canGetPastDoor1.in && canGetPastDoor2.in && hasCam}
@@ -24,6 +25,7 @@ const Shuffled: React.FC = () => {
       />
       <HelmCheck
         id={48001}
+        checkType="Fairy"
         name="Shuffled Fairy: Vanilla Location #2 (also Key 8 room)"
         region="Hideout Helm"
         canGetLogic={canReachEndOfHelm.in && canGetPastDoor1.in && canGetPastDoor2.in && hasCam}
@@ -31,6 +33,7 @@ const Shuffled: React.FC = () => {
       />
       <HelmCheck
         id={48002}
+        checkType="Fairy"
         name="Shuffled Fairy: To the Pineapple Switch"
         region="Hideout Helm"
         canGetLogic={canEnterHelm && hasOStand && hasCam}
@@ -38,6 +41,7 @@ const Shuffled: React.FC = () => {
       />
       <HelmCheck
         id={48003}
+        checkType="Fairy"
         name="Shuffled Fairy: Under Chunky's machine room"
         region="Hideout Helm"
         canGetLogic={canReachBlastOMatic.in && hasCam}
@@ -45,6 +49,7 @@ const Shuffled: React.FC = () => {
       />
       <HelmCheck
         id={48004}
+        checkType="Fairy"
         name="Shuffled Fairy: Above the Blast-O-Matic itself"
         region="Hideout Helm"
         canGetLogic={canReachBlastOMatic.in && hasJetbarrel && hasCam}
@@ -52,6 +57,7 @@ const Shuffled: React.FC = () => {
       />
       <HelmCheck
         id={48005}
+        checkType="Fairy"
         name="Shuffled Fairy: In the Nav Room"
         region="Hideout Helm"
         canGetLogic={canReachEndOfHelm.in && hasCam}
