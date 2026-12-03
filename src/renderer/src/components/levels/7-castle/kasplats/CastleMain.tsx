@@ -1,11 +1,13 @@
 import KasplatPool from '@renderer/components/pools/Kasplats'
-import { useGeneralThing, usePathKasplat, useSlamCastle } from '@renderer/hooks/castle'
+import { useGeneralThing, useTreeKasplat, usePathKasplat, useLonelyKasplat, useSlamCastle } from '@renderer/hooks/castle'
 import { useShuffleKasplats } from '@renderer/hooks/settings'
-import { useAnyGun, useAnyMusic, useDive, useLanky, useRocket, useOrange } from '@renderer/hooks/kongs'
+import { useAnyGun, useAnyMusic, useDive, useLanky, useRocket, useOrange, useClimbing } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
 const Shuffled: React.FC = () => {
+const DKVanillaKasplat = useTreeKasplat()
 const lankyVanillaKasplat = usePathKasplat()
+const tinyVanillaKasplat = useLonelyKasplat()
 const isBreathing = useGeneralThing()
 const hasAGun = useAnyGun()
 const hasAnInstrument = useAnyMusic()
@@ -14,6 +16,7 @@ const hasSlam = useSlamCastle()
 const hasLanky = useLanky()
 const hasJetbarrel = useRocket()
 const hasOranges = useOrange()
+const hasClimbing = useClimbing()
   return (
     <KasplatPool>
       <CastleCheck
