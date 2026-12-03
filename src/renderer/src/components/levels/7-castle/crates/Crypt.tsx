@@ -1,3 +1,15 @@
+import CratePool from '@renderer/components/pools/Crates'
+import { useGeneralThing, useSlamCastle } from '@renderer/hooks/castle'
+import { useShuffleCrates } from '@renderer/hooks/settings'
+import { useDk } from '@renderer/hooks/kongs'
+import CastleCheck from '../check'
+
+const Shuffled: React.FC = () => {
+const isBreathing = useGeneralThing()
+const hasSlam = useSlamCastle()
+const hasDK = useDk()
+  return (
+    <CratePool>
       <CastleCheck
         id={27043}
         name="Shuffled Melon Crate: Lower portion of crypt entrance"
@@ -103,4 +115,9 @@
         canGetLogic={(hasGrapes || cryptPreOpened) && hasSprint && hasClimbing}
         canGetBreak={(hasGrapes || cryptPreOpened) && hasDK}
       />
+    </CratePool>
+  )
+}
 
+const CryptCrates: React.FC = () => (useShuffleCrates() ? <Shuffled /> : null)
+export default CryptCrates
