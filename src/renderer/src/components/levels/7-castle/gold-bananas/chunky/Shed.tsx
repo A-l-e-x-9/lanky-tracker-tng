@@ -10,6 +10,7 @@ const ChunkyShed: React.FC = () => {
   <Miniboss>
     <CastleCheck
       id={7041}
+      checkType="Gauntlet/Miniboss"
       name="Chunky's Shed"
       region="Creepy Castle Main"
       canGetLogic={shedGb.in}
