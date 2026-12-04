@@ -19616,9 +19616,8 @@ const usePoolCrowns = () => useDonkStore(useShallow((state) => state.settings.po
 const usePoolBananaMedals = () => {
   const medalsInRotation = useDonkStore(useShallow((state) => state.settings.poolBananaMedals));
   const medalWinCon = useKRoolKontracts("Medals");
-  const bossWinCon = useKRoolKontracts("Bosses");
   const kRoolsChallenge = useDonkStore(useShallow((state) => state.winCondition.kRoolChallenge));
-  return medalsInRotation || (medalWinCon || bossWinCon || kRoolsChallenge) && !medalsInRotation;
+  return medalsInRotation || (medalWinCon || kRoolsChallenge) && !medalsInRotation;
 };
 const usePoolNintendoCoin = () => {
   const coinInRotation = useDonkStore(useShallow((state) => state.settings.poolNintendoCoin));
@@ -19637,16 +19636,8 @@ const usePoolWrinkly = () => useDonkStore(useShallow((state) => state.settings.p
 const useShuffleKasplats = () => useDonkStore(useShallow((state) => state.settings.shuffleKasplats));
 const useShuffledArenas = () => useDonkStore(useShallow((state) => state.settings.shuffleArenas));
 const useChunkySlamLevel = () => useDonkStore(useShallow((state) => state.settings.chunkySlamLevel));
-const useIslesBananaMedals = () => {
-  const medalsInRotation = useDonkStore(useShallow((state) => state.settings.poolIslesMedals));
-  const regularMedalsInRotation = useDonkStore(useShallow((state) => state.settings.poolBananaMedals));
-  const medalWinCon = useKRoolKontracts("Medals");
-  return medalsInRotation || medalWinCon && !regularMedalsInRotation;
-};
-const useHalfMedals = () => {
-  const medalsInRotation = useDonkStore(useShallow((state) => state.settings.poolHalfMedals));
-  return medalsInRotation;
-};
+const useIslesBananaMedals = () => useDonkStore(useShallow((state) => state.settings.poolIslesMedals));
+const useHalfMedals = () => useDonkStore(useShallow((state) => state.settings.poolHalfMedals));
 const usePoolKongs = () => useDonkStore(useShallow((state) => state.settings.poolKongs));
 const usePoolGoldBananas = () => useDonkStore(useShallow((state) => state.settings.poolGoldBananas));
 const useBetaLankyPhase = () => useDonkStore(useShallow((state) => state.settings.betaLankyPhase));
@@ -19700,7 +19691,7 @@ const ItemCheck = (props) => {
   if (done) {
     rowNames.push("checked");
   }
-  if (isFoolish || isCoCoinCheck && checkType === "Company Coin" && !coCoinsInRotation || isMedalCheck && checkType === "Medal" && !medalsInRotation || (isBossCheck || isKRoolsChallenge || isKeyCheck && !keysInRotation) && checkType === "Boss" || isKillTheWabbit && id2 === 6042 || (isBonusSeed || isKRoolsChallenge) && (checkType === "Bonus Barrel" || checkType2 === "Bonus Barrel") || isDKArcadeSeed && id2 === 3005 || isToyMonsterSeed && id2 === 3040) {
+  if (isFoolish || isCoCoinCheck && checkType === "Company Coin" && !coCoinsInRotation || isMedalCheck && checkType === "Medal" && checkType2 !== "Isles Medal" && !medalsInRotation || (isBossCheck || isKRoolsChallenge || isKeyCheck && !keysInRotation) && checkType === "Boss" || isKillTheWabbit && id2 === 6042 || (isBonusSeed || isKRoolsChallenge) && (checkType === "Bonus Barrel" || checkType2 === "Bonus Barrel") || isDKArcadeSeed && id2 === 3005 || isToyMonsterSeed && id2 === 3040) {
     rowNames.push("foolish");
   } else if (isHoard) {
     rowNames.push("woth");
