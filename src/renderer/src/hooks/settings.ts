@@ -213,14 +213,12 @@ export const usePoolCrowns = (): boolean =>
  * @returns true if...
   * banana medals are in the pool
   * banana medals are NOT in the pool, but your seed's win condition involves the Banana Medals
-  * banana medals are NOT in the pool, but your seed's win condition involves the bosses; this will be a very crude way of determining if you can get enough Colored Bananas to overcome the Troff 'n' Scoff portals. Intended to be a temporary measure until Alex can properly implement Troff 'n' Scoff checks.
  */
 export const usePoolBananaMedals = (): boolean => {
   const medalsInRotation = useDonkStore(useShallow((state) => state.settings.poolBananaMedals))
   const medalWinCon = useKRoolKontracts('Medals')
-  const bossWinCon = useKRoolKontracts('Bosses')
   const kRoolsChallenge = useDonkStore(useShallow((state) => state.winCondition.kRoolChallenge))
-  return medalsInRotation || ((medalWinCon || bossWinCon || kRoolsChallenge) && !medalsInRotation)
+  return medalsInRotation || ((medalWinCon || kRoolsChallenge) && !medalsInRotation)
 }
 
 /**
@@ -277,17 +275,11 @@ export const useShuffledShops = (): boolean =>
 export const useChunkySlamLevel = (): SlamRange =>
   useDonkStore(useShallow((state) => state.settings.chunkySlamLevel))
   
-export const useIslesBananaMedals = (): boolean => {
-  const medalsInRotation = useDonkStore(useShallow((state) => state.settings.poolIslesMedals))
-  const regularMedalsInRotation = useDonkStore(useShallow((state) => state.settings.poolBananaMedals))
-  const medalWinCon = useKRoolKontracts('Medals')
-  return medalsInRotation || (medalWinCon && !regularMedalsInRotation)
-}
+export const useIslesBananaMedals = (): boolean =>
+  useDonkStore(useShallow((state) => state.settings.poolIslesMedals))
 
-export const useHalfMedals = (): boolean => {
-  const medalsInRotation = useDonkStore(useShallow((state) => state.settings.poolHalfMedals))
-  return medalsInRotation
-}
+export const useHalfMedals = (): boolean =>
+  useDonkStore(useShallow((state) => state.settings.poolHalfMedals))
 
 export const usePoolKongs = (): boolean =>
   useDonkStore(useShallow((state) => state.settings.poolKongs))

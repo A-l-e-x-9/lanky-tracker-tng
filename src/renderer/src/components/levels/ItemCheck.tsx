@@ -60,7 +60,7 @@ const ItemCheck: React.FC<ItemCheckProps> = (props) => {
   }
   if (isFoolish
   || (isCoCoinCheck && checkType === 'Company Coin' && !coCoinsInRotation)
-  || (isMedalCheck && checkType === 'Medal' && !medalsInRotation)
+  || (isMedalCheck && checkType === 'Medal' && checkType2 !== 'Isles Medal' && !medalsInRotation)
   || ((isBossCheck || isKRoolsChallenge || (isKeyCheck && !keysInRotation)) && checkType === 'Boss')
   || (isKillTheWabbit && id === 6042)
   || (isBonusSeed || isKRoolsChallenge) && (checkType === 'Bonus Barrel' || checkType2 === 'Bonus Barrel')
