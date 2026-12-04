@@ -94,7 +94,16 @@ return Number(didCheck[1105]) + Number(didCheck[2105]) + Number(didCheck[3105]) 
 
 export const useCurrentBonusCount = (): number => {
 const [didCheck] = useDonkStore(useShallow((state) => [state.checks]))
-return Number(didCheck[10]) + Number(didCheck[12]) + Number(didCheck[23]) + Number(didCheck[32]) + Number(didCheck[43])// + Number(didCheck[1021]) + Number(didCheck[1022]) + Number(didCheck[1031]) + Number(didCheck[1042]) + Number(didCheck[2002]) + Number(didCheck[2021]) + Number(didCheck[2022]) + Number(didCheck[2042]) + Number(didCheck[2043]) + Number(didCheck[3010]) + Number(didCheck[3012]) + Number(didCheck[3020]) + Number(didCheck[3033]) + Number(didCheck[3042]) + Number(didCheck[4004]) + Number(didCheck[4011]) + Number(didCheck[4013]) + Number(didCheck[4021]) + Number(didCheck[4031]) + Number(didCheck[4032]) + Number(didCheck[4043]) + Number(didCheck[5001]) + Number(didCheck[5004]) + Number(didCheck[5010]) + Number(didCheck[5011]) + Number(didCheck[5021]) + Number(didCheck[5030]) + Number(didCheck[6001]) + Number(didCheck[6010]) + Number(didCheck[6030]) + Number(didCheck[6043]) + Number(didCheck[7010]) + Number(didCheck[7011]) + Number(didCheck[7020]) + Number(didCheck[7023]) + Number(didCheck[7033]) + Number(didCheck[7040]) + Number(didCheck[7043])
+let checklist = [didCheck[10], didCheck[12], didCheck[23], didCheck[32], didCheck[43], didCheck[1021], didCheck[1022], didCheck[1031], didCheck[1042], didCheck[2002], didCheck[2021], didCheck[2022], didCheck[2042], didCheck[2043], didCheck[3010], didCheck[3012], didCheck[3020], didCheck[3033], didCheck[3042], didCheck[4004], didCheck[4011], didCheck[4013], didCheck[4021], didCheck[4031], didCheck[4032], didCheck[4043], didCheck[5001], didCheck[5004], didCheck[5010], didCheck[5011], didCheck[5021], didCheck[5030], didCheck[6001], didCheck[6010], didCheck[6030], didCheck[6043], didCheck[7010], didCheck[7011], didCheck[7020], didCheck[7023], didCheck[7033], didCheck[7040], didCheck[7043]]
+
+for (let i = 0; i < checklist.length; i++) {
+  if (checklist[i] === undefined) {
+    checklist[i] = false
+  }
+}
+
+const checklistSum = checklist.reduce((accumulator, currentValue) => accumulator + currentValue, 0);
+return checklistSum
 }
 
 export const useKremKaptureEnemyCount = (): number => {
