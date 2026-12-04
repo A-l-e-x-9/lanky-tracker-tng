@@ -287,7 +287,7 @@ export interface CheckState {
   /**
    * Which checks have been found at this point?
    */
-  checks: Record<number, boolean>
+  checks: Record<number | 'default', boolean>
 }
 
 interface CheckActions {

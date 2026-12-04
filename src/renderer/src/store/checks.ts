@@ -11,7 +11,7 @@ const coreSlice: StateCreator<AllSlice, [], [], CheckSlice> = (set) => {
     ...initialChecks,
     setCheck: (id, val) =>
       set((state) => {
-        const newKey: Record<number, boolean> = {}
+        const newKey: Record<number | 'default', boolean> = {}
         newKey[id] = val
         state = {
           ...state,
