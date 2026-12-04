@@ -59251,7 +59251,7 @@ const MoveTable = () => {
   const chunkyBP = useDonkStore(useShallow((state) => state.consumables.chunkyBp));
   const bpTotal = dkBP + diddyBP + lankyBP + tinyBP + chunkyBP;
   const forestTimeInRotation = useForestTimeSwitches() ? "" : "lzr-shuffler";
-  const isBonusSeed = useKRoolKontracts("Bonus Levels") ? "foolish" : "";
+  const isBonusSeed = useKRoolKontracts("Bonus Levels") ? "" : "lzr-shuffler";
   const bonusTotal = useCurrentBonusCount();
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "move-section", children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "Moves, Kongs, and Major Collectibles" }),
