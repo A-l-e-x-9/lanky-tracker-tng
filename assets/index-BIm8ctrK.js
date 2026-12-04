@@ -18564,7 +18564,14 @@ const useCurrentBossCount = () => {
 };
 const useCurrentBonusCount = () => {
   const [didCheck] = useDonkStore(useShallow((state) => [state.checks]));
-  return Number(didCheck[10]) + Number(didCheck[12]) + Number(didCheck[23]) + Number(didCheck[32]) + Number(didCheck[43]);
+  let checklist = [didCheck[10], didCheck[12], didCheck[23], didCheck[32], didCheck[43], didCheck[1021], didCheck[1022], didCheck[1031], didCheck[1042], didCheck[2002], didCheck[2021], didCheck[2022], didCheck[2042], didCheck[2043], didCheck[3010], didCheck[3012], didCheck[3020], didCheck[3033], didCheck[3042], didCheck[4004], didCheck[4011], didCheck[4013], didCheck[4021], didCheck[4031], didCheck[4032], didCheck[4043], didCheck[5001], didCheck[5004], didCheck[5010], didCheck[5011], didCheck[5021], didCheck[5030], didCheck[6001], didCheck[6010], didCheck[6030], didCheck[6043], didCheck[7010], didCheck[7011], didCheck[7020], didCheck[7023], didCheck[7033], didCheck[7040], didCheck[7043]];
+  for (let i = 0; i < checklist.length; i++) {
+    if (checklist[i] === void 0) {
+      checklist[i] = false;
+    }
+  }
+  const checklistSum = checklist.reduce((accumulator, currentValue) => accumulator + Number(currentValue), 0);
+  return checklistSum;
 };
 const useKremKaptureEnemyCount = () => {
   const [didCheck] = useDonkStore(useShallow((state) => [state.checks]));
