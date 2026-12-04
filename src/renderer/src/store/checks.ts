@@ -2,7 +2,7 @@ import { StateCreator } from 'zustand'
 import { AllSlice, CheckSlice, CheckState, donkResetFns } from './common'
 
 export const initialChecks: CheckState = {
-  checks: {default: false}
+  checks: {}
 }
 
 const coreSlice: StateCreator<AllSlice, [], [], CheckSlice> = (set) => {
@@ -11,7 +11,7 @@ const coreSlice: StateCreator<AllSlice, [], [], CheckSlice> = (set) => {
     ...initialChecks,
     setCheck: (id, val) =>
       set((state) => {
-        const newKey: Record<number | 'default', boolean> = {}
+        const newKey: Record<number, boolean> = {}
         newKey[id] = val
         state = {
           ...state,

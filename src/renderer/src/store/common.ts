@@ -287,11 +287,11 @@ export interface CheckState {
   /**
    * Which checks have been found at this point?
    */
-  checks: Record<number | 'default', boolean>
+  checks: Record<number, boolean>
 }
 
 interface CheckActions {
-  setCheck: (id: number, val: 'default' | boolean) => void
+  setCheck: (id: number, val: boolean) => void
 }
 
 export type CheckSlice = CheckState & CheckActions
