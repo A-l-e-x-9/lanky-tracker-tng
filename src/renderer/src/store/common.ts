@@ -291,7 +291,7 @@ export interface CheckState {
 }
 
 interface CheckActions {
-  setCheck: (id: number, val: boolean) => void
+  setCheck: (id: number, val: 'default' | boolean) => void
 }
 
 export type CheckSlice = CheckState & CheckActions
