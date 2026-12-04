@@ -102,7 +102,7 @@ for (let i = 0; i < checklist.length; i++) {
   }
 }
 
-const checklistSum = checklist.reduce((accumulator, currentValue) => accumulator + currentValue, 0);
+const checklistSum = Number(checklist.reduce((accumulator, currentValue) => accumulator + currentValue, 0))
 return checklistSum
 }
 
