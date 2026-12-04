@@ -6,6 +6,7 @@ import SimpleIcon from '../settings/SimpleIcon'
 import { SlamSelector } from './SlamSelector'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 import { useForestTimeSwitches } from '@renderer/hooks/settings'
+import { useCurrentBonusCount } from '@renderer/hooks/consumables'
 
 import goldBananaIcon from '../../assets/images/GB.png'
 import bananaMedalIcon from '../../assets/images/bananamedal.gif'
@@ -67,6 +68,7 @@ import snideIcon from '../../assets/images/snide.png'
 import barrelCannon from '../../assets/images/ground-cannon.png'
 import forestDayIcon from '../../assets/images/day.png'
 import forestNightIcon from '../../assets/images/night.png'
+import bonusBarrelIcon from '../../assets/images/bonus.png'
 
 const MoveTable = (): JSX.Element => {
   const [setMove, setConsumable, setForestTime] = useDonkStore(useShallow((state) => [state.setMove, state.setConsumable, state.setForestTime]))
@@ -80,6 +82,8 @@ const MoveTable = (): JSX.Element => {
   const chunkyBP = useDonkStore(useShallow((state) => state.consumables.chunkyBp))
   const bpTotal = dkBP + diddyBP + lankyBP + tinyBP + chunkyBP
   const forestTimeInRotation = useForestTimeSwitches() ? '' : 'lzr-shuffler'
+  const isBonusSeed = useKRoolKontracts('Bonus Barrels') ? 'foolish' : ''
+  const bonusTotal = useCurrentBonusCount()
   return (
   <section className="move-section">
     <h3>Moves, Kongs, and Major Collectibles</h3>
@@ -302,6 +306,14 @@ const MoveTable = (): JSX.Element => {
         prefix="forestTime"
         updateItem={setForestTime}
       />
+    </section>
+    <section className={`move-table ${isBonusSeed}`}>
+      <p style={{gridColumn: 'span 6'}}>Number of Bonus Barrel checks done:</p>
+      <p></p>
+      <div className="count-icon" style={{ cursor: `not-allowed` }}>
+          <img width={32} alt="" title="" src={bonusBarrelIcon} style={{ filter: `grayscale(${bonusTotal != 0 ? '0' : '1'})` }} />
+          <span style={{ color: `#ff0000` }}>{bonusTotal}</span>
+      </div>
     </section>
   </section>
   )
