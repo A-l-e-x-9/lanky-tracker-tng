@@ -7,15 +7,10 @@ This is an updated version of a tracker originally written by Wolfman2000 and li
 As with the original, this tracker was written in JavaScript, primarily with an [electron-vite](https://electron-vite.org/) setup in addition to Facebook/the Meta Group's [React](https://reactjs.org/) and Microsoft's [TypeScript](https://www.typescriptlang.org/). Obviously, you need JavaScript in order to use it.
 
 ## Known Bugs and Stuff Alex Needs to Do for Future Versions:
-- Update the tracker to account for the following things added to the Randomizer on or around October 26, 2026:
-	- **NOW WORKING: Balloons being checks**
-- Make it so that for "uncountable" Kontracts like "Get Key 8 Only" and "Complete the DK Rap", the CountSelector disappears. (Maybe also make it disappear on the Generator Settings if a Helm door is already opened.)
 - Because the timetable for implementing shuffled Colored Bananas is "when hell freezes over plus 69 years", only vanilla balloons are tracked if you play a Season 6 seed with Balloons in the rotation.
 - Make it so that having Krem Kapture off doesn't mess up with navigating the tracker by keyboard. (•̀⤙•́)
 - Make this thing remember the last level you were on instead of always defaulting to DK Isles when you reload it. (so annoying •̀⤙•́)
 - Currently, the "Bonuses" and "K. Rool's Challenge" win conditions don't account for the Oil Drums in Hideout Helm, so if your current seed's win con is >43 Bonus Barrels, you're outta luck.
-- Make the left side of the tracker sticky...either Alex really sucks at using the "position: sticky;" CSS command, or something else about the tracker's design is stopping it from being sticky.
-- Alex took out the "Region Hints" section of the original Tracker because he thought it was poorly done. Reimplement it?
 - Need an easy way to reset the tracker if need be. (Currently, in Firefox, you have to do it by right-clicking, go to "Inspect", click the "Storage" tab, then on "Local Storage", then on the website's name, and deleting the "donk-storage" entry.)
 
 ## Unlikely Features
@@ -35,7 +30,7 @@ For those that wish to contribute to this project, committing directly to main i
 - [VSCode](https://code.visualstudio.com/) + [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) + [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 
 ### IDE Alex actually used:
-- The GNOME text editor packed with Ubuntu since version 24.04 LTS, Firefox, and a LOT of trial and error.
+- The GNOME text editor packed with Ubuntu since version 24.04 LTS, Firefox, NPM, and a LOT of trial and error.
 
 ## How to use if the site is down or you wish to suggest an improvement/correction:
 First, open your command prompt and type

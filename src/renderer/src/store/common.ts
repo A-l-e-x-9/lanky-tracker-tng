@@ -933,7 +933,6 @@ export const Checks = [
   'Kasplat',
   'Medal',
   'Half-Medal',
-  'Isles Medal',
   'Fairy',
   'Rainbow Coin',
   'Crown',
