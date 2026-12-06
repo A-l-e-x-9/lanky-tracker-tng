@@ -1,9 +1,9 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
-import { useGeneralThing, useOpenCrypt, useDKCryptPortal, useCryptOutsidePortal, useDiddyCryptGb } from '@renderer/hooks/castle'
-import { useClimbing, useCoconut, usePeanut, useGrape, useFeather, useCharge } from '@renderer/hooks/kongs'
+import { useGeneralThing, useOpenCrypt, useDKCryptPortal, useCryptOutsidePortal, useDiddyCryptGb, useMausoleumPortal } from '@renderer/hooks/castle'
+import { useClimbing, useCoconut, usePeanut, useGrape, useFeather, useCharge, useSprint } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
-const CryptArenas: React.FC = () => {
+const CryptBalloons: React.FC = () => {
 const isBreathing = useGeneralThing()
 const hasClimbing = useClimbing()
 const hasCoconuts = useCoconut()
@@ -13,8 +13,10 @@ const hasFeathers = useFeather()
 const cryptPreOpened = useOpenCrypt()
 const DKPortal = useDKCryptPortal()
 const DKPortal2 = useCryptOutsidePortal()
+const DKPortal3 = useMausoleumPortal()
 const canReachDiddyCrypt = useDiddyCryptGb()
 const hasCharge = useCharge()
+const hasSprint = useSprint()
   return (
     <BalloonPool>
       <CastleCheck
@@ -46,8 +48,8 @@ const hasCharge = useCharge()
         checkType="Balloon"
         name="Lanky's balloon in his Mausoleum room"
         region="Castle Crypt"
-        canGetLogic={canReachLankyMauso.in && hasGrapes}
-        canGetBreak={canReachLankyMauso.out && hasGrapes}
+        canGetLogic={((isBreathing.in && hasClimbing) || DKPortal2) && (hasFeathers || hasGrapes || cryptPreOpened || DKPortal3) && hasSprint && hasGrapes}
+        canGetBreak={isBreathing.out && (hasFeathers || hasGrapes || cryptPreOpened || DKPortal3) && (hasSprint || hasDK) && hasGrapes}
       />
       <CastleCheck
         id={76911}
