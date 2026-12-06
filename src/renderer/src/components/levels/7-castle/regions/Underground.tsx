@@ -15,11 +15,13 @@ import ChunkyKasplat from '../kasplats/Chunky'
 import DiddyKasplat from '../kasplats/Diddy'
 import UpperCaveEnemies from '../enemies/UpperCave'
 import DungeonArenas from '../arenas/Dungeon'
+import DungeonBalloons from '../balloons/Dungeon'
 import DungeonCrates from '../crates/Dungeon'
 import DungeonDirt from '../dirt/Dungeon'
 import DungeonFairies from '../fairies/Dungeon'
 import DungeonKasplats from '../kasplats/Dungeon'
 import CryptArenas from '../arenas/Crypt'
+import CryptBalloons from '../balloons/Crypt'
 import CryptCrates from '../crates/Crypt'
 import CryptDirt from '../dirt/Crypt'
 import CryptFairies from '../fairies/Crypt'
@@ -46,6 +48,7 @@ return (
     <TinyMausoleum />
     <UndergroundEnemies />
     <CryptArenas />
+    <CryptBalloons />
     <CryptCrates />
     <CryptDirt />
   </div>
@@ -67,6 +70,7 @@ return (
   <div className="grid">
     <UpperCaveEnemies />
     <DungeonArenas />
+    <DungeonBalloons />
     <DungeonCrates />
     <DungeonDirt />
   </div>

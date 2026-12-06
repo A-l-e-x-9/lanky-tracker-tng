@@ -27,6 +27,7 @@ import CastleRegionChecks from './regions'
 import CastleShops from './shops'
 import BoulderCheck from './boulder'
 import ShedBox from './shed-box'
+import CastleBalloons from './balloons'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 const ClassicChecks: React.FC = () => {
@@ -64,6 +65,7 @@ return (
     <TinyMedal />
     <ChunkyMedal />
     <BoulderCheck />
+    <CastleBalloons />
     <BossCheck />
     <CastleShops />
     <DropPool>
