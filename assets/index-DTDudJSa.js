@@ -37368,7 +37368,9 @@ const ShopLocations$4 = () => {
 };
 const TestingBalloons = () => {
   const canReachTesting = useFactoryTesting();
-  const hasAGun = useAnyGun();
+  const hasCoconuts = useCoconut();
+  const hasFeathers = useFeather();
+  const hasPineapples = usePineapple();
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(BalloonPool, { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx(
       FactoryCheck,
@@ -37377,8 +37379,8 @@ const TestingBalloons = () => {
         checkType: "Balloon",
         name: "DK's balloon at his number game",
         region: "Testing Room",
-        canGetLogic: canReachTesting.in && hasAGun,
-        canGetBreak: canReachTesting.out && hasAGun
+        canGetLogic: canReachTesting.in && hasCoconuts,
+        canGetBreak: canReachTesting.out && hasCoconuts
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -37388,8 +37390,8 @@ const TestingBalloons = () => {
         checkType: "Balloon",
         name: "Tiny's balloon at Snide's",
         region: "Testing Room",
-        canGetLogic: canReachTesting.in && hasAGun,
-        canGetBreak: canReachTesting.out && hasAGun
+        canGetLogic: canReachTesting.in && hasFeathers,
+        canGetBreak: canReachTesting.out && hasFeathers
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -37399,8 +37401,8 @@ const TestingBalloons = () => {
         checkType: "Balloon",
         name: "Tiny's balloon at Funky's",
         region: "Testing Room",
-        canGetLogic: canReachTesting.in && hasAGun,
-        canGetBreak: canReachTesting.out && hasAGun
+        canGetLogic: canReachTesting.in && hasFeathers,
+        canGetBreak: canReachTesting.out && hasFeathers
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -37410,8 +37412,8 @@ const TestingBalloons = () => {
         checkType: "Balloon",
         name: "Chunky's balloon at the hatch above Snide's",
         region: "Testing Room",
-        canGetLogic: canReachTesting.in && hasAGun,
-        canGetBreak: canReachTesting.out && hasAGun
+        canGetLogic: canReachTesting.in && hasPineapples,
+        canGetBreak: canReachTesting.out && hasPineapples
       }
     )
   ] });
@@ -37441,10 +37443,13 @@ const TestingChecks = () => {
 };
 const RNDBalloons = () => {
   const canReachTesting = useFactoryTesting();
-  const hasAGun = useAnyGun();
   const hasGuitar = useGuitar();
   const hasTrombone = useTrombone();
   const canReachToyMonster = useChunkyKaijuGb();
+  const hasCoconuts = useCoconut();
+  const hasPeanuts = usePeanut();
+  const hasGrapes = useGrape();
+  const hasPineapples = usePineapple();
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(BalloonPool, { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx(
       FactoryCheck,
@@ -37453,8 +37458,8 @@ const RNDBalloons = () => {
         checkType: "Balloon",
         name: "DK's balloon at the hatch to his power hut",
         region: "R&D Room",
-        canGetLogic: canReachTesting.in && hasAGun,
-        canGetBreak: canReachTesting.out && hasAGun
+        canGetLogic: canReachTesting.in && hasCoconuts,
+        canGetBreak: canReachTesting.out && hasCoconuts
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -37464,8 +37469,8 @@ const RNDBalloons = () => {
         checkType: "Balloon",
         name: "Diddy's balloon 0 in his pincode room",
         region: "R&D Room",
-        canGetLogic: canReachTesting.in && hasGuitar && hasAGun,
-        canGetBreak: canReachTesting.out && hasGuitar && hasAGun
+        canGetLogic: canReachTesting.in && hasGuitar && hasPeanuts,
+        canGetBreak: canReachTesting.out && hasGuitar && hasPeanuts
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -37475,8 +37480,8 @@ const RNDBalloons = () => {
         checkType: "Balloon",
         name: "Diddy's balloon 1 in his pincode room",
         region: "R&D Room",
-        canGetLogic: canReachTesting.in && hasGuitar && hasAGun,
-        canGetBreak: canReachTesting.out && hasGuitar && hasAGun
+        canGetLogic: canReachTesting.in && hasGuitar && hasPeanuts,
+        canGetBreak: canReachTesting.out && hasGuitar && hasPeanuts
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -37486,8 +37491,8 @@ const RNDBalloons = () => {
         checkType: "Balloon",
         name: "Diddy's balloon 2 in his pincode room",
         region: "R&D Room",
-        canGetLogic: canReachTesting.in && hasGuitar && hasAGun,
-        canGetBreak: canReachTesting.out && hasGuitar && hasAGun
+        canGetLogic: canReachTesting.in && hasGuitar && hasPeanuts,
+        canGetBreak: canReachTesting.out && hasGuitar && hasPeanuts
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -37497,8 +37502,8 @@ const RNDBalloons = () => {
         checkType: "Balloon",
         name: "Lanky's balloon at that damn piano game",
         region: "R&D Room",
-        canGetLogic: canReachTesting.in && hasTrombone && hasAGun,
-        canGetBreak: canReachTesting.out && hasTrombone && hasAGun
+        canGetLogic: canReachTesting.in && hasTrombone && hasGrapes,
+        canGetBreak: canReachTesting.out && hasTrombone && hasGrapes
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -37508,8 +37513,8 @@ const RNDBalloons = () => {
         checkType: "Balloon",
         name: "Chunky's balloon in the Toy Monster's room",
         region: "R&D Room",
-        canGetLogic: canReachToyMonster.in && hasAGun,
-        canGetBreak: canReachToyMonster.out && hasAGun
+        canGetLogic: canReachToyMonster.in && hasPineapples,
+        canGetBreak: canReachToyMonster.out && hasPineapples
       }
     )
   ] });
@@ -37549,7 +37554,7 @@ const DarkRoomCrate = () => {
   ) });
 };
 const StarcadeBalloons = () => {
-  const hasAGun = useAnyGun();
+  const hasAGun = useCoconut();
   const isBreathing = useGeneralThing$4();
   return /* @__PURE__ */ jsxRuntimeExports.jsx(BalloonPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(
     FactoryCheck,
