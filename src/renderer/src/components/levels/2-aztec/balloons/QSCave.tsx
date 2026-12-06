@@ -1,11 +1,11 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import AztecCheck from '../check'
 import { useAztecBackTunnel } from '@renderer/hooks/aztec'
-import { useAnyGun } from '@renderer/hooks/kongs'
+import { usePeanut } from '@renderer/hooks/kongs'
 
 const QSCaveBalloons: React.FC = () => {
 const canReachQSTunnel = useAztecBackTunnel()
-const hasAGun = useAnyGun()
+const hasAGun = usePeanut()
   return (
     <BalloonPool>
       <AztecCheck

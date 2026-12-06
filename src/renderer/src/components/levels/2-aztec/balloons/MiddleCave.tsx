@@ -1,13 +1,10 @@
-//import { useShallow } from 'zustand/react/shallow'
-//import useDonkStore from '@renderer/store'
 import BalloonPool from '@renderer/components/pools/Balloons'
-//import { useBananaportAll } from '@renderer/hooks/settings'
 import AztecCheck from '../check'
 import { useAztecBack } from '@renderer/hooks/aztec'
-import { useAnyGun } from '@renderer/hooks/kongs'
+import { useCoconut } from '@renderer/hooks/kongs'
 
 const MiddleCaveBalloons: React.FC = () => {
-const hasAGun = useAnyGun()
+const hasAGun = useCoconut()
 const canReachAztecBack = useAztecBack()
   return (
     <BalloonPool>
