@@ -33024,7 +33024,7 @@ const TunnelBoulder = () => {
   ) });
 };
 const MiddleCaveBalloons = () => {
-  const hasAGun = useAnyGun();
+  const hasAGun = useCoconut();
   const canReachAztecBack = useAztecBack();
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(BalloonPool, { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -33161,7 +33161,8 @@ const DoorTempleChecks = () => {
 const LlamaBalloons = () => {
   const canReachLankyJail = useDkFreeLankyGb();
   const canReachLlamaTemple = useAztecLlamaTemple();
-  const hasAGun = useAnyGun();
+  const hasGrapes = useGrape();
+  const hasFeathers = useFeather();
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(BalloonPool, { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx(
       AztecCheck,
@@ -33170,8 +33171,8 @@ const LlamaBalloons = () => {
         checkType: "Balloon",
         name: "Lanky balloon 0 at his prison",
         region: "Llama Temple",
-        canGetLogic: canReachLankyJail.in,
-        canGetBreak: canReachLankyJail.out
+        canGetLogic: canReachLankyJail.in && hasGrapes,
+        canGetBreak: canReachLankyJail.out && hasGrapes
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -33181,8 +33182,8 @@ const LlamaBalloons = () => {
         checkType: "Balloon",
         name: "Lanky balloon 1 at his prison",
         region: "Llama Temple",
-        canGetLogic: canReachLankyJail.in,
-        canGetBreak: canReachLankyJail.out
+        canGetLogic: canReachLankyJail.in && hasGrapes,
+        canGetBreak: canReachLankyJail.out && hasGrapes
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -33191,9 +33192,9 @@ const LlamaBalloons = () => {
         id: 26911,
         checkType: "Balloon",
         name: "Tiny balloon over the Llama's swimming pool",
-        region: "5 Door Temple",
-        canGetLogic: canReachLlamaTemple.in && hasAGun,
-        canGetBreak: canReachLlamaTemple.out && hasAGun
+        region: "Llama Temple",
+        canGetLogic: canReachLlamaTemple.in && hasFeathers,
+        canGetBreak: canReachLlamaTemple.out && hasFeathers
       }
     )
   ] });
@@ -33260,7 +33261,8 @@ const TTBalloons = () => {
   const canReachTT = useAztecTinyTemple();
   const TTIce = useTinyTempleIce();
   const hasDiving = useDive();
-  const hasAGun = useAnyGun();
+  const hasFeathers = useFeather();
+  const hasPineapples = usePineapple();
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(BalloonPool, { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx(
       AztecCheck,
@@ -33269,8 +33271,8 @@ const TTBalloons = () => {
         checkType: "Balloon",
         name: "Tiny balloon 0 in her prison room",
         region: "Tiny Temple",
-        canGetLogic: canReachTT.in && TTIce && hasDiving.in && hasAGun,
-        canGetBreak: canReachTT.out && TTIce && hasDiving.out && hasAGun
+        canGetLogic: canReachTT.in && TTIce && hasDiving.in && hasFeathers,
+        canGetBreak: canReachTT.out && TTIce && hasDiving.out && hasFeathers
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -33280,8 +33282,8 @@ const TTBalloons = () => {
         checkType: "Balloon",
         name: "Tiny balloon 1 in her prison room",
         region: "Tiny Temple",
-        canGetLogic: canReachTT.in && TTIce && hasDiving.in && hasAGun,
-        canGetBreak: canReachTT.out && TTIce && hasDiving.out && hasAGun
+        canGetLogic: canReachTT.in && TTIce && hasDiving.in && hasFeathers,
+        canGetBreak: canReachTT.out && TTIce && hasDiving.out && hasFeathers
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -33291,8 +33293,8 @@ const TTBalloons = () => {
         checkType: "Balloon",
         name: "Chunky balloon in the Necky room",
         region: "Tiny Temple",
-        canGetLogic: canReachTT.in && TTIce && hasDiving.in && hasAGun,
-        canGetBreak: canReachTT.out && TTIce && hasDiving.out && hasAGun
+        canGetLogic: canReachTT.in && TTIce && hasDiving.in && hasPineapples,
+        canGetBreak: canReachTT.out && TTIce && hasDiving.out && hasPineapples
       }
     )
   ] });
@@ -36133,7 +36135,7 @@ const Shuffled$1N = () => {
 const FDTKasplats = () => useShuffleKasplats() ? /* @__PURE__ */ jsxRuntimeExports.jsx(Shuffled$1N, {}) : null;
 const QSCaveBalloons = () => {
   const canReachQSTunnel = useAztecBackTunnel();
-  const hasAGun = useAnyGun();
+  const hasAGun = usePeanut();
   return /* @__PURE__ */ jsxRuntimeExports.jsx(BalloonPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(
     AztecCheck,
     {
