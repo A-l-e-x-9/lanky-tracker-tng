@@ -1,36 +1,36 @@
-import ArenaPool from '@renderer/components/pools/Arenas'
-import { useGeneralThing, useOpenCrypt } from '@renderer/hooks/castle'
-import { useShuffledArenas } from '@renderer/hooks/settings'
-import { useClimbing, useDk, useCoconut, usePeanut, usePineapple, useGrape, useFeather, useSprint } from '@renderer/hooks/kongs'
+import BalloonPool from '@renderer/components/pools/Balloons'
+import { useGeneralThing, useOpenCrypt, useDKCryptPortal, useCryptOutsidePortal, useDiddyCryptGb } from '@renderer/hooks/castle'
+import { useClimbing, useCoconut, usePeanut, useGrape, useFeather, useCharge } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
-const Shuffled: React.FC = () => {
+const CryptArenas: React.FC = () => {
 const isBreathing = useGeneralThing()
 const hasClimbing = useClimbing()
-const hasDK = useDk()
 const hasCoconuts = useCoconut()
 const hasPeanuts = usePeanut()
-const hasPineapples = usePineapple()
-const cryptPreOpened = useOpenCrypt()
 const hasGrapes = useGrape()
 const hasFeathers = useFeather()
-const hasSprint = useSprint()
+const cryptPreOpened = useOpenCrypt()
+const DKPortal = useDKCryptPortal()
+const DKPortal2 = useCryptOutsidePortal()
+const canReachDiddyCrypt = useDiddyCryptGb()
+const hasCharge = useCharge()
   return (
-    <ArenaPool>
+    <BalloonPool>
       <CastleCheck
         id={76900}
         checkType="Balloon"
         name="DK's balloon in front of his minecart entrance"
         region="Castle Crypt"
-        canGetLogic={canReachDKCrypt.in && hasCoconuts}
-        canGetBreak={canReachDKCrypt.out && hasCoconuts}
+        canGetLogic={((isBreathing.in && hasClimbing) || DKPortal2) && (hasCoconuts || cryptPreOpened || DKPortal) && hasCoconuts}
+        canGetBreak={isBreathing.out && (hasCoconuts || cryptPreOpened || DKPortal) && hasCoconuts}
       />
       <CastleCheck
         id={76903}
         checkType="Balloon"
         name="Diddy's balloon in a coffin"
         region="Castle Crypt"
-        canGetLogic={canReachDiddyCrypt.in && hasCharge && hasPeanuts}
+        canGetLogic={canReachDiddyCrypt.in && hasCharge && hasPeanuts && hasClimbing}
         canGetBreak={canReachDiddyCrypt.out && hasCharge && hasPeanuts}
       />
       <CastleCheck
@@ -57,9 +57,8 @@ const hasSprint = useSprint()
         canGetLogic={isBreathing.in && hasFeathers && hasClimbing}
         canGetBreak={isBreathing.out && hasFeathers}
       />
-    </ArenaPool>
+    </BalloonPool>
   )
 }
 
-const CryptArenas: React.FC = () => (useShuffledArenas() ? <Shuffled /> : null)
-export default CryptArenas
+export default CryptBalloons
