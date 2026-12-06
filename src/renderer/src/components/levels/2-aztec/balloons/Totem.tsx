@@ -1,10 +1,10 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import AztecCheck from '../check'
 import { useAztecBack } from '@renderer/hooks/aztec'
-import { useAnyGun } from '@renderer/hooks/kongs'
+import { useCoconut } from '@renderer/hooks/kongs'
 
 const TotemBalloons: React.FC = () => {
-const hasAGun = useAnyGun()
+const hasAGun = useCoconut()
 const canReachAztecBack = useAztecBack()
   return (
     <BalloonPool>
