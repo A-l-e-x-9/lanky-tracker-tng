@@ -11,7 +11,7 @@ const canReachToyMonster = useChunkyKaijuGb()
 const hasCoconuts = useCoconut()
 const hasPeanuts = usePeanut()
 const hasGrapes = useGrape()
-const hasPineapples = usePineapples()
+const hasPineapples = usePineapple()
   return (
     <BalloonPool>
       <FactoryCheck
