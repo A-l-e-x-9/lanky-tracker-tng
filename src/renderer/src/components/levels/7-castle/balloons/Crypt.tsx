@@ -1,6 +1,6 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import { useGeneralThing, useOpenCrypt, useDKCryptPortal, useCryptOutsidePortal, useDiddyCryptGb, useMausoleumPortal } from '@renderer/hooks/castle'
-import { useClimbing, useCoconut, usePeanut, useGrape, useFeather, useCharge, useSprint } from '@renderer/hooks/kongs'
+import { useClimbing, useCoconut, usePeanut, useGrape, useFeather, useCharge, useSprint, useDk } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
 const CryptBalloons: React.FC = () => {
@@ -17,6 +17,7 @@ const DKPortal3 = useMausoleumPortal()
 const canReachDiddyCrypt = useDiddyCryptGb()
 const hasCharge = useCharge()
 const hasSprint = useSprint()
+const hasDK = useDk()
   return (
     <BalloonPool>
       <CastleCheck
