@@ -1,11 +1,11 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import JapesCheck from '../check'
 import { useGeneralThing, useJapesSideArea } from '@renderer/hooks/japes'
-import { useAnyGun } from '@renderer/hooks/kongs'
+import { useCoconut } from '@renderer/hooks/kongs'
 
 const LowlandBalloons: React.FC = () => {
 const isBreathing = useGeneralThing()
-const hasAGun = useAnyGun()
+const hasAGun = useCoconut()
 const canReachDiddyCave = useJapesSideArea()
   return (
     <BalloonPool>
