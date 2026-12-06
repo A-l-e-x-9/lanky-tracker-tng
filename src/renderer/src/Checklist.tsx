@@ -12,7 +12,7 @@ import KKChecks from './components/levels/9-krem-kapture'
 import { useKRoolKontracts } from './hooks/isles'
 
 const Checklist: React.FC = () => {
-const kremKapture = useKRoolKontracts('Kremling Kapture') ? 'foolish' : 'lzr-shuffler'
+const kremKapture = useKRoolKontracts('Kremling Kapture') ? '' : 'lzr-shuffler'
   return (
     <article>
       <Tabs>
