@@ -30914,7 +30914,7 @@ const Shuffled$2a = () => {
 const StormyKasplats = () => useShuffleKasplats() ? /* @__PURE__ */ jsxRuntimeExports.jsx(Shuffled$2a, {}) : null;
 const LowlandBalloons = () => {
   const isBreathing = useGeneralThing$6();
-  const hasAGun = useAnyGun();
+  const hasAGun = useCoconut();
   const canReachDiddyCave = useJapesSideArea();
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(BalloonPool, { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -30945,7 +30945,8 @@ const HillsideBalloons = () => {
   const canReachMtn = useJapesMine();
   const canReachHive = useJapesHive();
   const hasAllBananaports = useBananaportAll();
-  const hasAGun = useAnyGun();
+  const hasCoconuts = useCoconut();
+  const hasPeanuts = usePeanut();
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(BalloonPool, { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx(
       JapesCheck,
@@ -30954,8 +30955,8 @@ const HillsideBalloons = () => {
         checkType: "Balloon",
         name: "DK balloon in front of Snide",
         region: "Japes Hillside",
-        canGetLogic: canReachMtn.in && hasAGun,
-        canGetBreak: canReachMtn.out && hasAGun
+        canGetLogic: canReachMtn.in && hasCoconuts,
+        canGetBreak: canReachMtn.out && hasCoconuts
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -30965,8 +30966,8 @@ const HillsideBalloons = () => {
         checkType: "Balloon",
         name: "Diddy balloon on top of his mine",
         region: "Japes Hillside",
-        canGetLogic: (canReachMtn.in || canReachHive.in && hasAllBananaports) && hasAGun,
-        canGetBreak: canReachMtn.out && hasAGun
+        canGetLogic: (canReachMtn.in || canReachHive.in && hasAllBananaports) && hasPeanuts,
+        canGetBreak: canReachMtn.out && hasPeanuts
       }
     )
   ] });
