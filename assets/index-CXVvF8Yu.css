@@ -88,8 +88,11 @@ main {
   grid-template-columns: 1fr 3fr;
 }
 
+main > article {min-height: 200px; max-height: 800px; overflow-y: scroll;}
+
 main > article:first-child {
   grid-column: 1;
+  width: fit-content;
 }
 
 main > article:last-child {
