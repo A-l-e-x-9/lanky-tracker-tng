@@ -33311,7 +33311,7 @@ const TinySwimChecks = () => {
   ] });
 };
 const TotemBalloons = () => {
-  const hasAGun = useAnyGun();
+  const hasAGun = useCoconut();
   const canReachAztecBack = useAztecBack();
   return /* @__PURE__ */ jsxRuntimeExports.jsx(BalloonPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(
     AztecCheck,
