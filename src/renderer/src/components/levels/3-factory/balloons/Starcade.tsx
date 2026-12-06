@@ -1,10 +1,10 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import FactoryCheck from '../check'
 import { useGeneralThing } from '@renderer/hooks/factory'
-import { useAnyGun } from '@renderer/hooks/kongs'
+import { useCoconut } from '@renderer/hooks/kongs'
 
 const StarcadeBalloons: React.FC = () => {
-const hasAGun = useAnyGun()
+const hasAGun = useCoconut()
 const isBreathing = useGeneralThing()
   return (
     <BalloonPool>
