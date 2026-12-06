@@ -1,16 +1,20 @@
-import ArenaPool from '@renderer/components/pools/Arenas'
+import BalloonPool from '@renderer/components/pools/Balloon'
 import { useGeneralThing, useSlamCastle } from '@renderer/hooks/castle'
-import { useShuffledArenas } from '@renderer/hooks/settings'
-import { useDk, usePunch } from '@renderer/hooks/kongs'
+import { useDiddy, usePeanut, useLanky, useGrape, usePineapple, usePunch, useLankyDungeonGb } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
-const Shuffled: React.FC = () => {
+const DungeonBalloons: React.FC = () => {
 const isBreathing = useGeneralThing()
 const hasSlam = useSlamCastle()
-const hasDK = useDk()
-const hasPunch = usePunch()
+const hasDiddy = useDiddy()
+const hasPeanuts = usePeanut()
+const hasLanky = useLanky()
+const hasGrapes = useGrape()
+const hasPineapples = usePineapple()
+const falconPunch = usePunch()
+const canReachLankyDungeonGB = useLankyDungeonGb()
   return (
-    <ArenaPool>
+    <BalloonPool>
       <CastleCheck
         id={76904}
         checkType="Balloon"
@@ -51,9 +55,8 @@ const hasPunch = usePunch()
         canGetLogic={isBreathing.in && falconPunch && hasPineapples}
         canGetBreak={isBreathing.out && falconPunch && hasPineapples}
       />
-    </ArenaPool>
+    </BalloonPool>
   )
 }
 
-const DungeonArenas: React.FC = () => (useShuffledArenas() ? <Shuffled /> : null)
-export default DungeonArenas
+export default DungeonBalloons
