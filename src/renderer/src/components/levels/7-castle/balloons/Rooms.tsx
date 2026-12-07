@@ -1,6 +1,6 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
-import { useGeneralThing, useSlamCastle, useBallroomPortal, useWindTunnelPortal } from '@renderer/hooks/castle'
-import { useDiddy, usePeanut, useLanky, useGrape, useMonkeyport, useFeather } from '@renderer/hooks/kongs'
+import { useGeneralThing, useSlamCastle, useBallroomPortal, useWindTunnelPortal, useMuseumPortal } from '@renderer/hooks/castle'
+import { useDiddy, usePeanut, useLanky, useGrape, useMonkeyport, useFeather, useChunky, usePineapples } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
 const RoomBalloons: React.FC = () => {
@@ -8,12 +8,15 @@ const isBreathing = useGeneralThing()
 const hasSlam = useSlamCastle()
 const ballroomPortal = useBallroomPortal()
 const windTunnelPortal = useWindTunnelPortal()
+const museumPortal = useMuseumPortal()
 const hasDiddy = useDiddy()
 const hasPeanuts = usePeanut()
 const hasLanky = useLanky()
 const hasGrapes = useGrape()
 const hasMonkeyport = useMonkeyport()
 const hasFeathers = useFeather()
+const hasChunky = useChunky()
+const hasPineapples = usePineapple()
   return (
     <BalloonPool>
       <CastleCheck
@@ -45,8 +48,8 @@ const hasFeathers = useFeather()
         checkType="Balloon"
         name="Chunky's balloon in the museum"
         region="Various Castle Rooms"
-        canGetLogic={isBreathing.in && ((hasSlam && hasChunky) || DKPortal) && hasPineapples}
-        canGetBreak={isBreathing.out && ((hasSlam && hasChunky) || DKPortal) && hasPineapples}
+        canGetLogic={isBreathing.in && ((hasSlam && hasChunky) || museumPortal) && hasPineapples}
+        canGetBreak={isBreathing.out && ((hasSlam && hasChunky) || museumPortal) && hasPineapples}
       />
     </BalloonPool>
   )

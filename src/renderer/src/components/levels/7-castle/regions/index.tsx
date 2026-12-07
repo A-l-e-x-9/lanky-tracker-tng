@@ -23,8 +23,8 @@ import MainDirt from '../dirt/Main'
 import MainFairies from '../fairies/Main'
 import CastleMainKasplats from '../kasplats/CastleMain'
 import UndergroundChecks from './Underground'
-import MainBalloons from './Main'
-import RoomBalloons from './Rooms'
+import MainBalloons from '../balloons/Main'
+import RoomBalloons from '../balloons/Rooms'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
 
 const CastleRegionChecks: React.FC = () => {
