@@ -1,17 +1,19 @@
-import ArenaPool from '@renderer/components/pools/Arenas'
-import { useGeneralThing, useSlamCastle } from '@renderer/hooks/castle'
-import { useShuffledArenas } from '@renderer/hooks/settings'
-import { useDk, useDiddy, useStrong, useChunky, useMonkeyport } from '@renderer/hooks/kongs'
+import BalloonPool from '@renderer/components/pools/Balloons'
+import { useGeneralThing, useSlamCastle, useBallroomPortal, useWindTunnelPortal } from '@renderer/hooks/castle'
+import { useDiddy, usePeanut, useLanky, useGrape, useMonkeyport, useFeather } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
 const Shuffled: React.FC = () => {
 const isBreathing = useGeneralThing()
 const hasSlam = useSlamCastle()
-const hasDK = useDk()
+const ballroomPortal = useBallroomPortal()
+const windTunnelPortal = useWindTunnelPortal()
 const hasDiddy = useDiddy()
-const hasStrongKong = useStrong()
-const hasChunky = useChunky()
+const hasPeanuts = usePeanut()
+const hasLanky = useLanky()
+const hasGrapes = useGrape()
 const hasMonkeyport = useMonkeyport()
+const hasFeathers = useFeather()
   return (
     <ArenaPool>
       <CastleCheck
@@ -19,24 +21,24 @@ const hasMonkeyport = useMonkeyport()
         checkType="Balloon"
         name="Diddy's balloon in the Ballroom"
         region="Various Castle Rooms"
-        canGetLogic={canReachBallroom.in && hasPeanuts}
-        canGetBreak={canReachBallroom.out && hasPeanuts}
+        canGetLogic={isBreathing.in && ((hasDiddy && hasSlam) || ballroomPortal) && hasPeanuts}
+        canGetBreak={isBreathing.out && ((hasDiddy && hasSlam) || ballroomPortal) && hasPeanuts}
       />
       <CastleCheck
         id={76906}
         checkType="Balloon"
         name="Lanky's balloon in the wind tunnel"
         region="Various Castle Rooms"
-        canGetLogic={canReachWindTunnel.in && hasGrapes}
-        canGetBreak={canReachWindTunnel.out && hasGrapes}
+        canGetLogic={isBreathing.in && ((hasLanky && hasslam) || windTunnelPortal) && hasGrapes}
+        canGetBreak={isBreathing.out && ((hasLanky && hasSlam) || windTunnelPortal) && hasGrapes}
       />
       <CastleCheck
         id={76910}
         checkType="Balloon"
         name="Tiny's balloon at the infamous pedestal"
         region="Various Castle Rooms"
-        canGetLogic={canReachTinyCarRace.in && hasFeathers}
-        canGetBreak={canReachTinyCarRace.out && hasFeathers}
+        canGetLogic={isBreathing.in && ((hasDiddy && hasSlam) || ballroomPortal) && hasMonkeyport && hasFeathers}
+        canGetBreak={isBreathing.out && ((hasDiddy && hasSlam) || ballroomPortal) && hasMonkeyport && hasFeathers}
       />
       <CastleCheck
         id={76912}
