@@ -1,20 +1,17 @@
-import ArenaPool from '@renderer/components/pools/Arenas'
-import { useGeneralThing, useLankyGreenhouseGb, useArena } from '@renderer/hooks/castle'
-import { useShuffledArenas } from '@renderer/hooks/settings'
-import { useClimbing, useRocket, usePunch, useMini, useBlast } from '@renderer/hooks/kongs'
+import BalloonPool from '@renderer/components/pools/Balloons'
+import { useGeneralThing, useCastleTree, useChunkyTreeGb } from '@renderer/hooks/castle'
+import { useCoconut, usePunch, usePineapple } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
-const Shuffled: React.FC = () => {
+const MainBalloons: React.FC = () => {
 const isBreathing = useGeneralThing()
-const canReachVanillaArena = useArena()
-const canDoGreenhouse = useLankyGreenhouseGb()
-const hasClimbing = useClimbing()
-const hasJetbarrel = useRocket()
-const hasPunch = usePunch()
-const hasMini = useMini()
-const hasBlast = useBlast()
+const canReachTree = useCastleTree()
+const hasCoconuts = useCoconut()
+const canDoChunkyTreeGB = useChunkyTreeGb()
+const falconPunch = usePunch()
+const hasPineapples = usePineapple()
   return (
-    <ArenaPool>
+    <BalloonPool>
       <CastleCheck
         id={76901}
         checkType="Balloon"
@@ -28,7 +25,7 @@ const hasBlast = useBlast()
         checkType="Balloon"
         name="Chunky's balloon in the tree"
         region="Creepy Castle Main"
-        canGetLogic={canDoChunkyTreeGB.in}
+        canGetLogic={canDoChunkyTreeGB.out}
         canGetBreak={canDoChunkyTreeGB.out}
       />
       <CastleCheck
@@ -39,9 +36,8 @@ const hasBlast = useBlast()
         canGetLogic={isBreathing.in && falconPunch && hasPineapples}
         canGetBreak={isBreathing.out && falconPunch && hasPineapples}
       />
-    </ArenaPool>
+    </BalloonPool>
   )
 }
 
-const MainArenas: React.FC = () => (useShuffledArenas() ? <Shuffled /> : null)
-export default MainArenas
+export default MainBalloons
