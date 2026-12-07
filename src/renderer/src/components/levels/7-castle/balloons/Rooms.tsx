@@ -29,7 +29,7 @@ const hasFeathers = useFeather()
         checkType="Balloon"
         name="Lanky's balloon in the wind tunnel"
         region="Various Castle Rooms"
-        canGetLogic={isBreathing.in && ((hasLanky && hasslam) || windTunnelPortal) && hasGrapes}
+        canGetLogic={isBreathing.in && ((hasLanky && hasSlam) || windTunnelPortal) && hasGrapes}
         canGetBreak={isBreathing.out && ((hasLanky && hasSlam) || windTunnelPortal) && hasGrapes}
       />
       <CastleCheck
@@ -45,8 +45,8 @@ const hasFeathers = useFeather()
         checkType="Balloon"
         name="Chunky's balloon in the museum"
         region="Various Castle Rooms"
-        canGetLogic={canReachMuseum.in && hasPineapples}
-        canGetBreak={canReachMuseum.out && hasPineapples}
+        canGetLogic={isBreathing.in && ((hasSlam && hasChunky) || DKPortal) && hasPineapples}
+        canGetBreak={isBreathing.out && ((hasSlam && hasChunky) || DKPortal) && hasPineapples}
       />
     </BalloonPool>
   )
