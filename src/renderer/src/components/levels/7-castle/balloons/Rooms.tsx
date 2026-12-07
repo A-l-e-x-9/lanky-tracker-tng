@@ -3,7 +3,7 @@ import { useGeneralThing, useSlamCastle, useBallroomPortal, useWindTunnelPortal 
 import { useDiddy, usePeanut, useLanky, useGrape, useMonkeyport, useFeather } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
-const Shuffled: React.FC = () => {
+const RoomBalloons: React.FC = () => {
 const isBreathing = useGeneralThing()
 const hasSlam = useSlamCastle()
 const ballroomPortal = useBallroomPortal()
@@ -15,7 +15,7 @@ const hasGrapes = useGrape()
 const hasMonkeyport = useMonkeyport()
 const hasFeathers = useFeather()
   return (
-    <ArenaPool>
+    <BalloonPool>
       <CastleCheck
         id={76902}
         checkType="Balloon"
@@ -48,9 +48,8 @@ const hasFeathers = useFeather()
         canGetLogic={canReachMuseum.in && hasPineapples}
         canGetBreak={canReachMuseum.out && hasPineapples}
       />
-    </ArenaPool>
+    </BalloonPool>
   )
 }
 
-const RoomArenas: React.FC = () => (useShuffledArenas() ? <Shuffled /> : null)
-export default RoomArenas
+export default RoomBalloons
