@@ -50170,7 +50170,7 @@ const Okuu = () => {
     }
   ) });
 };
-const MainBalloons = () => {
+const MainBalloons$1 = () => {
   const isBreathing = useGeneralThing$1();
   const canReachTinyMiniRoom = useTinyCaveGb();
   const canReachW4Room = useCavesMiniFunky();
@@ -50288,7 +50288,7 @@ const MainChecks = () => {
     ] }),
     /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "grid", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx(MainEnemies, {}),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(MainBalloons, {})
+      /* @__PURE__ */ jsxRuntimeExports.jsx(MainBalloons$1, {})
     ] })
   ] });
 };
@@ -52819,7 +52819,7 @@ const ShuffledKasplats$1 = () => {
 };
 const CavesBalloons = () => {
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(BalloonPool, { children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx(MainBalloons, {}),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(MainBalloons$1, {}),
     /* @__PURE__ */ jsxRuntimeExports.jsx(IglooBalloons, {}),
     /* @__PURE__ */ jsxRuntimeExports.jsx(CabinBalloons, {})
   ] });
@@ -57225,6 +57225,147 @@ const UpperCaveEnemies = () => {
     )
   ] });
 };
+const DungeonBalloons = () => {
+  const isBreathing = useGeneralThing();
+  const hasSlam = useSlamCastle();
+  const hasDiddy = useDiddy();
+  const hasPeanuts = usePeanut();
+  const hasLanky = useLanky();
+  const hasGrapes = useGrape();
+  const hasPineapples = usePineapple();
+  const falconPunch = usePunch();
+  const canReachLankyDungeonGB = useLankyDungeonGb();
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(BalloonPool, { children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76904,
+        checkType: "Balloon",
+        name: "Diddy's balloon at his throne",
+        region: "Castle Dungeon",
+        canGetLogic: isBreathing.in && hasDiddy && hasSlam && hasPeanuts,
+        canGetBreak: isBreathing.out && hasDiddy && hasSlam && hasPeanuts
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76908,
+        checkType: "Balloon",
+        name: "Lanky's balloon at the front of his acid room",
+        region: "Castle Dungeon",
+        canGetLogic: isBreathing.in && hasLanky && hasSlam && hasGrapes,
+        canGetBreak: isBreathing.out && hasLanky && hasSlam && hasGrapes
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76909,
+        checkType: "Balloon",
+        name: "Lanky's balloon at the back of his acid room",
+        region: "Castle Dungeon",
+        canGetLogic: canReachLankyDungeonGB.in && hasGrapes,
+        canGetBreak: canReachLankyDungeonGB.out && hasGrapes
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76913,
+        checkType: "Balloon",
+        name: "Chunky's balloon in a gate to the left of Diddy's chair",
+        region: "Castle Dungeon",
+        canGetLogic: isBreathing.in && falconPunch && hasPineapples,
+        canGetBreak: isBreathing.out && falconPunch && hasPineapples
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76914,
+        checkType: "Balloon",
+        name: "Chunky's balloon in a gate to the right of Diddy's chair",
+        region: "Castle Dungeon",
+        canGetLogic: isBreathing.in && falconPunch && hasPineapples,
+        canGetBreak: isBreathing.out && falconPunch && hasPineapples
+      }
+    )
+  ] });
+};
+const CryptBalloons = () => {
+  const isBreathing = useGeneralThing();
+  const hasClimbing = useClimbing();
+  const hasCoconuts = useCoconut();
+  const hasPeanuts = usePeanut();
+  const hasGrapes = useGrape();
+  const hasFeathers = useFeather();
+  const cryptPreOpened = useOpenCrypt();
+  const DKPortal = useDKCryptPortal();
+  const DKPortal2 = useCryptOutsidePortal();
+  const DKPortal3 = useMausoleumPortal();
+  const canReachDiddyCrypt = useDiddyCryptGb();
+  const hasCharge = useCharge();
+  const hasSprint = useSprint();
+  const hasDK = useDk();
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(BalloonPool, { children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76900,
+        checkType: "Balloon",
+        name: "DK's balloon in front of his minecart entrance",
+        region: "Castle Crypt",
+        canGetLogic: (isBreathing.in && hasClimbing || DKPortal2) && (hasCoconuts || cryptPreOpened || DKPortal) && hasCoconuts,
+        canGetBreak: isBreathing.out && (hasCoconuts || cryptPreOpened || DKPortal) && hasCoconuts
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76903,
+        checkType: "Balloon",
+        name: "Diddy's balloon in a coffin",
+        region: "Castle Crypt",
+        canGetLogic: canReachDiddyCrypt.in && hasCharge && hasPeanuts && hasClimbing,
+        canGetBreak: canReachDiddyCrypt.out && hasCharge && hasPeanuts
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76905,
+        checkType: "Balloon",
+        name: "Diddy's balloon over the Crypt's entrance",
+        region: "Castle Crypt",
+        canGetLogic: isBreathing.in && hasPeanuts && hasClimbing,
+        canGetBreak: isBreathing.out && hasPeanuts
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76907,
+        checkType: "Balloon",
+        name: "Lanky's balloon in his Mausoleum room",
+        region: "Castle Crypt",
+        canGetLogic: (isBreathing.in && hasClimbing || DKPortal2) && (hasFeathers || hasGrapes || cryptPreOpened || DKPortal3) && hasSprint && hasGrapes,
+        canGetBreak: isBreathing.out && (hasFeathers || hasGrapes || cryptPreOpened || DKPortal3) && (hasSprint || hasDK) && hasGrapes
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76911,
+        checkType: "Balloon",
+        name: "Tiny's balloon near Funky's",
+        region: "Castle Crypt",
+        canGetLogic: isBreathing.in && hasFeathers && hasClimbing,
+        canGetBreak: isBreathing.out && hasFeathers
+      }
+    )
+  ] });
+};
 const UndergroundChecks = () => {
   const isBlueprintSeed = useKRoolKontracts("Blueprints") ? "foolish" : "";
   const isFairySeed = useKRoolKontracts("Fairies") ? "foolish" : "";
@@ -57242,6 +57383,7 @@ const UndergroundChecks = () => {
       /* @__PURE__ */ jsxRuntimeExports.jsx(TinyMausoleum, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(UndergroundEnemies, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(CryptArenas, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(CryptBalloons, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(CryptCrates, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(CryptDirt, {})
     ] }),
@@ -57257,11 +57399,116 @@ const UndergroundChecks = () => {
     /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "grid", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx(UpperCaveEnemies, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(DungeonArenas, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(DungeonBalloons, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(DungeonCrates, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(DungeonDirt, {})
     ] }),
     /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: `grid ${isFairySeed && fairiesInRotation}`, children: /* @__PURE__ */ jsxRuntimeExports.jsx(DungeonFairies, {}) }),
     /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: `grid ${(isBlueprintSeed || isKRoolChallengeSeed) && kasplatsInRotation}`, children: /* @__PURE__ */ jsxRuntimeExports.jsx(DungeonKasplats, {}) })
+  ] });
+};
+const MainBalloons = () => {
+  const isBreathing = useGeneralThing();
+  const canReachTree = useCastleTree();
+  const hasCoconuts = useCoconut();
+  const canDoChunkyTreeGB = useChunkyTreeGb();
+  const falconPunch = usePunch();
+  const hasPineapples = usePineapple();
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(BalloonPool, { children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76901,
+        checkType: "Balloon",
+        name: "DK's balloon in the tree",
+        region: "Creepy Castle Main",
+        canGetLogic: canReachTree.in && hasCoconuts,
+        canGetBreak: canReachTree.out && hasCoconuts
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76915,
+        checkType: "Balloon",
+        name: "Chunky's balloon in the tree",
+        region: "Creepy Castle Main",
+        canGetLogic: canDoChunkyTreeGB.out,
+        canGetBreak: canDoChunkyTreeGB.out
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76916,
+        checkType: "Balloon",
+        name: "Chunky's balloon in his tool shed",
+        region: "Creepy Castle Main",
+        canGetLogic: isBreathing.in && falconPunch && hasPineapples,
+        canGetBreak: isBreathing.out && falconPunch && hasPineapples
+      }
+    )
+  ] });
+};
+const RoomBalloons = () => {
+  const isBreathing = useGeneralThing();
+  const hasSlam = useSlamCastle();
+  const ballroomPortal = useBallroomPortal();
+  const windTunnelPortal = useWindTunnelPortal();
+  const museumPortal = useMuseumPortal();
+  const hasDiddy = useDiddy();
+  const hasPeanuts = usePeanut();
+  const hasLanky = useLanky();
+  const hasGrapes = useGrape();
+  const hasMonkeyport = useMonkeyport();
+  const hasFeathers = useFeather();
+  const hasChunky = useChunky();
+  const hasPineapples = usePineapple();
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(BalloonPool, { children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76902,
+        checkType: "Balloon",
+        name: "Diddy's balloon in the Ballroom",
+        region: "Various Castle Rooms",
+        canGetLogic: isBreathing.in && (hasDiddy && hasSlam || ballroomPortal) && hasPeanuts,
+        canGetBreak: isBreathing.out && (hasDiddy && hasSlam || ballroomPortal) && hasPeanuts
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76906,
+        checkType: "Balloon",
+        name: "Lanky's balloon in the wind tunnel",
+        region: "Various Castle Rooms",
+        canGetLogic: isBreathing.in && (hasLanky && hasSlam || windTunnelPortal) && hasGrapes,
+        canGetBreak: isBreathing.out && (hasLanky && hasSlam || windTunnelPortal) && hasGrapes
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76910,
+        checkType: "Balloon",
+        name: "Tiny's balloon at the infamous pedestal",
+        region: "Various Castle Rooms",
+        canGetLogic: isBreathing.in && (hasDiddy && hasSlam || ballroomPortal) && hasMonkeyport && hasFeathers,
+        canGetBreak: isBreathing.out && (hasDiddy && hasSlam || ballroomPortal) && hasMonkeyport && hasFeathers
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      CastleCheck,
+      {
+        id: 76912,
+        checkType: "Balloon",
+        name: "Chunky's balloon in the museum",
+        region: "Various Castle Rooms",
+        canGetLogic: isBreathing.in && (hasSlam && hasChunky || museumPortal) && hasPineapples,
+        canGetBreak: isBreathing.out && (hasSlam && hasChunky || museumPortal) && hasPineapples
+      }
+    )
   ] });
 };
 const CastleRegionChecks = () => {
@@ -57286,6 +57533,7 @@ const CastleRegionChecks = () => {
     /* @__PURE__ */ jsxRuntimeExports.jsx(SurroundingsChecks, {}),
     /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "grid", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx(MainArenas, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(MainBalloons, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(CastleMainCrates, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(MainDirt, {})
     ] }),
@@ -57296,6 +57544,7 @@ const CastleRegionChecks = () => {
     /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "grid", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx(RoomsChecks, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(RoomArenas, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(RoomBalloons, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(RoomCrates, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(RoomDirt, {})
     ] }),
@@ -57306,6 +57555,14 @@ const CastleRegionChecks = () => {
       /* @__PURE__ */ jsxRuntimeExports.jsx(ShopLocations, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(BossCheck$1, {})
     ] })
+  ] });
+};
+const CastleBalloons = () => {
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(BalloonPool, { children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx(MainBalloons, {}),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(CryptBalloons, {}),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(DungeonBalloons, {}),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(RoomBalloons, {})
   ] });
 };
 const ClassicChecks = () => {
@@ -57341,6 +57598,7 @@ const ClassicChecks = () => {
       /* @__PURE__ */ jsxRuntimeExports.jsx(TinyMedal, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(ChunkyMedal, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(BoulderCheck, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(CastleBalloons, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(BossCheck$1, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(ShopLocations, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(DropPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(EnemyLocations$1, {}) }),
