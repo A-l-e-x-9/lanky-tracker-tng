@@ -1,6 +1,6 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import { useGeneralThing, useSlamCastle, useBallroomPortal, useWindTunnelPortal, useMuseumPortal } from '@renderer/hooks/castle'
-import { useDiddy, usePeanut, useLanky, useGrape, useMonkeyport, useFeather, useChunky, usePineapples } from '@renderer/hooks/kongs'
+import { useDiddy, usePeanut, useLanky, useGrape, useMonkeyport, useFeather, useChunky, usePineapple } from '@renderer/hooks/kongs'
 import CastleCheck from '../check'
 
 const RoomBalloons: React.FC = () => {
