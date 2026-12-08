@@ -1,11 +1,11 @@
 import BalloonPool from '@renderer/components/pools/Balloons'
 import JapesCheck from '../check'
 import { useTinyStumpGb } from '@renderer/hooks/japes'
-import { useAnyGun } from '@renderer/hooks/kongs'
+import { useFeather } from '@renderer/hooks/kongs'
 
 const TinyHiveBalloon: React.FC = () => {
 const canGetInHive = useTinyStumpGb()
-const hasAGun = useAnyGun()
+const hasAGun = useFeather()
   return (
     <BalloonPool>
       <JapesCheck
