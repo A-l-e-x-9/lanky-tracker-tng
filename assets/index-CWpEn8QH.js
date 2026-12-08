@@ -28448,7 +28448,7 @@ const ShopLocations$6 = () => {
 const BalloonPool = ({ children }) => usePoolBalloons() ? /* @__PURE__ */ jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment, { children }) : null;
 const TinyHiveBalloon = () => {
   const canGetInHive = useTinyStumpGb();
-  const hasAGun = useAnyGun();
+  const hasAGun = useFeather();
   return /* @__PURE__ */ jsxRuntimeExports.jsx(BalloonPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(
     JapesCheck,
     {
