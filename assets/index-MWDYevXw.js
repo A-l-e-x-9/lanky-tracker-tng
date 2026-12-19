@@ -14404,7 +14404,7 @@ const useChunkyDarkGb = () => {
   const hasPunch = usePunch();
   const canSlam = useSlamFactory();
   const hasCharge = useCharge();
-  const switchsanity = useDonkStore(useShallow((state) => state.switchsanitySwitches.factoryToyMonster));
+  const switchsanity = useDonkStore(useShallow((state) => state.switchsanitySwitches.factoryDarkRoom));
   switch (switchsanity) {
     case 0:
       return {
@@ -36543,7 +36543,9 @@ const StartEnemies = () => {
 };
 const StorageEnemies = () => {
   const inStage = usePlayFactory();
+  const gate = useDonkStore(useShallow((state) => state.switchsanitySwitches.factoryDarkRoom));
   const punch = usePunch();
+  const charge = useCharge();
   const anyKong = useAnyKong();
   const zinger = useDefeatZinger();
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(DropPool, { children: [
@@ -36587,8 +36589,8 @@ const StorageEnemies = () => {
         checkType: "Enemy",
         name: "Dark Room Enemy 0",
         region: "Storage and Arcade Area",
-        canGetLogic: inStage.in && punch && zinger.in,
-        canGetBreak: inStage.out && punch && zinger.out
+        canGetLogic: inStage.in && (gate ? charge : punch) && zinger.in,
+        canGetBreak: inStage.out && (gate ? charge : punch) && zinger.out
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -36598,8 +36600,8 @@ const StorageEnemies = () => {
         checkType: "Enemy",
         name: "Dark Room Enemy 1",
         region: "Storage and Arcade Area",
-        canGetLogic: inStage.in && punch && zinger.in,
-        canGetBreak: inStage.out && punch && zinger.out
+        canGetLogic: inStage.in && (gate ? charge : punch) && zinger.in,
+        canGetBreak: inStage.out && (gate ? charge : punch) && zinger.out
       }
     )
   ] });
