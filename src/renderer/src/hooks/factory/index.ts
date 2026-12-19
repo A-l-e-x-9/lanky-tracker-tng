@@ -217,7 +217,7 @@ export const useChunkyDarkGb = (): LogicBool => {
   const hasPunch = usePunch()
   const canSlam = useSlamFactory()
   const hasCharge = useCharge()
-  const switchsanity = useDonkStore(useShallow((state) => state.switchsanitySwitches.factoryToyMonster))
+  const switchsanity = useDonkStore(useShallow((state) => state.switchsanitySwitches.factoryDarkRoom))
   switch (switchsanity) {
   case 0:
     return {

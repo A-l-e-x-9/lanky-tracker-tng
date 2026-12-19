@@ -1,12 +1,16 @@
+import useDonkStore from '@renderer/store'
+import { useShallow } from 'zustand/react/shallow'
 import DropPool from '@renderer/components/pools/Drops'
 import { useDefeatZinger } from '@renderer/hooks/enemies'
 import { usePlayFactory } from '@renderer/hooks/factory'
-import { useAnyKong, usePunch } from '@renderer/hooks/kongs'
+import { useAnyKong, usePunch, useCharge } from '@renderer/hooks/kongs'
 import FactoryCheck from '../check'
 
 const StorageEnemies: React.FC = () => {
   const inStage = usePlayFactory()
+  const gate = useDonkStore(useShallow((state) => state.switchsanitySwitches.factoryDarkRoom))
   const punch = usePunch()
+  const charge = useCharge()
   const anyKong = useAnyKong()
   const zinger = useDefeatZinger()
   return (
@@ -40,16 +44,16 @@ const StorageEnemies: React.FC = () => {
         checkType="Enemy"
         name="Dark Room Enemy 0"
         region="Storage and Arcade Area"
-        canGetLogic={inStage.in && punch && zinger.in}
-        canGetBreak={inStage.out && punch && zinger.out}
+        canGetLogic={inStage.in && (gate ? charge : punch) && zinger.in}
+        canGetBreak={inStage.out && (gate ? charge : punch) && zinger.out}
       />
       <FactoryCheck
         id={3318}
         checkType="Enemy"
         name="Dark Room Enemy 1"
         region="Storage and Arcade Area"
-        canGetLogic={inStage.in && punch && zinger.in}
-        canGetBreak={inStage.out && punch && zinger.out}
+        canGetLogic={inStage.in && (gate ? charge : punch) && zinger.in}
+        canGetBreak={inStage.out && (gate ? charge : punch) && zinger.out}
       />
     </DropPool>
   )
