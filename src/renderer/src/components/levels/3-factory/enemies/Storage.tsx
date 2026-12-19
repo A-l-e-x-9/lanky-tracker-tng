@@ -8,7 +8,7 @@ import FactoryCheck from '../check'
 
 const StorageEnemies: React.FC = () => {
   const inStage = usePlayFactory()
-  const hasGate = useDonkStore(useShallow((state) => state.switchsanitySwitches.factoryDarkRoom))
+  const gate = useDonkStore(useShallow((state) => state.switchsanitySwitches.factoryDarkRoom))
   const punch = usePunch()
   const charge = useCharge()
   const anyKong = useAnyKong()
@@ -44,16 +44,16 @@ const StorageEnemies: React.FC = () => {
         checkType="Enemy"
         name="Dark Room Enemy 0"
         region="Storage and Arcade Area"
-        canGetLogic={inStage.in && (hasGate ? charge : punch) && zinger.in}
-        canGetBreak={inStage.out && (hasGate ? charge : punch) && zinger.out}
+        canGetLogic={inStage.in && (gate ? punch : charge) && zinger.in}
+        canGetBreak={inStage.out && (gate ? punch : charge) && zinger.out}
       />
       <FactoryCheck
         id={3318}
         checkType="Enemy"
         name="Dark Room Enemy 1"
         region="Storage and Arcade Area"
-        canGetLogic={inStage.in && (hasGate ? charge : punch) && zinger.in}
-        canGetBreak={inStage.out && (hasGate ? charge : punch) && zinger.out}
+        canGetLogic={inStage.in && (gate ? punch : charge) && zinger.in}
+        canGetBreak={inStage.out && (gate ? punch : charge) && zinger.out}
       />
     </DropPool>
   )
