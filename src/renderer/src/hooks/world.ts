@@ -28,7 +28,8 @@ export type LogicBool = {
   /**
    * Is this check out of logic?
    */
-  out?: boolean
+  out?: boolean,
+  glitch?: boolean //If glitch logic is on, can we use glitches to get this check?
 }
 
 export const useSwitchsanityMusicPad = (
