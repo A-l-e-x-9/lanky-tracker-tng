@@ -346,62 +346,6 @@ reactJsxRuntime_production_min.jsxs = q$2;
   jsxRuntime.exports = reactJsxRuntime_production_min;
 }
 var jsxRuntimeExports = jsxRuntime.exports;
-const currentDate = /* @__PURE__ */ new Date();
-const currentMonth = currentDate.getMonth();
-const getBody$1 = document.getElementById("lanky-tracker");
-const header = document.getElementById("header");
-switch (currentMonth) {
-  case 0:
-    getBody$1.style.backgroundColor = "#ffffff";
-    break;
-  case 1:
-    getBody$1.style.backgroundColor = "#ff80ff";
-    break;
-  case 2:
-    {
-      getBody$1.style.backgroundColor = "#00c000";
-    }
-    break;
-  case 3:
-    getBody$1.style.backgroundImage = "linear-gradient(135deg, #004040, #404000, #400020)";
-    break;
-  case 4:
-    getBody$1.style.backgroundColor = "#404040";
-    break;
-  case 5:
-    getBody$1.style.backgroundColor = "#002040";
-    break;
-  case 6:
-    getBody$1.style.backgroundColor = "#404000";
-    break;
-  case 7:
-    getBody$1.style.backgroundImage = "linear-gradient(135deg, #000000, #000040, #0080ff)";
-    getBody$1.style.color = "#ffff00";
-    break;
-  case 8:
-    getBody$1.style.backgroundColor = "#402000";
-    break;
-  case 9:
-    getBody$1.style.backgroundImage = "linear-gradient(135deg, #000000, #400000, #000000)";
-    getBody$1.style.color = "#ff8000";
-    getBody$1.style.fontFamily = "Croobie";
-    header.style.backgroundColor = "#ff0000";
-    header.querySelector("h1").style.fontFamily = "Ransom";
-    header.querySelector("h2").style.fontFamily = "Ransom";
-    break;
-  case 10:
-    {
-      getBody$1.style.backgroundColor = "#c00000";
-    }
-    break;
-  case 11:
-    getBody$1.style.backgroundImage = "linear-gradient(135deg, #00c000, #ffffff, #c00000)";
-    break;
-}
-const currentDay = currentDate.getDate();
-if (currentMonth === 3 && currentDay === 1) {
-  getBody$1.style.transform = "rotate(180deg)";
-}
 const character = [
   0,
   0,
