@@ -81,11 +81,11 @@ const MoveTable = (): JSX.Element => {
   const tinyBP = useDonkStore(useShallow((state) => state.consumables.tinyBp))
   const chunkyBP = useDonkStore(useShallow((state) => state.consumables.chunkyBp))
   const bpTotal = dkBP + diddyBP + lankyBP + tinyBP + chunkyBP
-  const forestTimeInRotation = useForestTimeSwitches() ? '' : 'lzr-shuffler'
-  const isBonusSeed = useKRoolKontracts('Bonus Levels') ? '' : 'lzr-shuffler'
+  const forestTimeInRotation = useForestTimeSwitches() ? '' : 'disappear'
+  const isBonusSeed = useKRoolKontracts('Bonus Levels') ? '' : 'disappear'
   const bonusTotal = useCurrentBonusCount()
   return (
-  <details id="move-section" open="open">
+  <details id="move-section" open>
     <summary>Moves, Kongs, and Major Collectibles</summary>
     <section className="move-table">
       <SimpleIcon storeKey="dk" title="DK" imgUrl={dkIcon} prefix="moves" updateItem={setMove} />
