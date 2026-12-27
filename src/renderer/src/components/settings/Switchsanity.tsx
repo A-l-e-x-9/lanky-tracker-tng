@@ -34,12 +34,15 @@ const allGun = [dkGunIcon, diddyGunIcon, lankyGunIcon, tinyGunIcon, chunkyGunIco
 const allMusic = [dkMusicIcon, diddyMusicIcon, lankyMusicIcon, tinyMusicIcon, chunkyMusicIcon, anyInstIcon]
 const freeTiny = [diddyMoveIcon, chunkyMoveIcon]
 
-const StandardSwitchsanitySelector: React.FC = () => {
+const SwitchsanitySelector: React.FC = () => {
   const [switches] = useDonkStore(useShallow((state) => [state.switchsanitySwitches]))
+  const isSwitchsanity = useIsSwitchsanity()
+  if (isSwitchsanity) {
   return (
-    <>
-    <h4>Switchsanity</h4>
-    <h5>Isles:</h5>
+    <details id="switchsanity-settings" open="open">
+    <summary>Switchsanity</summary>
+    <details open="open">
+    <summary>Isles:</summary>
     <section>
       <p>To activate the Diddy Barrel in Isles:</p>
       <SwitchsanitySwitch
@@ -95,7 +98,9 @@ const StandardSwitchsanitySelector: React.FC = () => {
         ]}
       />
     </section>
-    <h5>Japes:</h5>
+    </details>
+    <details open="open">
+    <summary>Japes:</summary>
     <section>
       <p>To open Diddy's early tunnel:</p>
       <SwitchsanitySwitch currValue={switches.japesSide} storeKey="japesSide" images={allGun} />
@@ -112,7 +117,9 @@ const StandardSwitchsanitySelector: React.FC = () => {
       <p>To open the Rambi Cage:</p>
       <SwitchsanitySwitch currValue={switches.japesRambi} storeKey="japesRambi" images={allGun} />
     </section>
-    <h5>Aztec:</h5>
+    </details>
+    <details open="open">
+    <summary>Aztec:</summary>
     <section>
       <p>To get DK's Kasplat:</p>
       <SwitchsanitySwitch
@@ -145,7 +152,9 @@ const StandardSwitchsanitySelector: React.FC = () => {
         images={allKong}
       />
     </section>
-    <h5>Factory:</h5>
+    </details>
+    <details open="open">
+    <summary>Factory:</summary>
     <section>
       <p>To reveal the Dark Room:</p>
       <SwitchsanitySwitch
@@ -166,7 +175,9 @@ const StandardSwitchsanitySelector: React.FC = () => {
         images={freeTiny}
       />
     </section>
-    <h5>Galleon:</h5>
+    </details>
+    <details open="open">
+    <summary>Galleon:</summary>
     <section>
       <p>To open Lighthouse Area:</p>
       <SwitchsanitySwitch
@@ -187,7 +198,9 @@ const StandardSwitchsanitySelector: React.FC = () => {
         images={allGun}
       />
     </section>
-    <h5>Forest:</h5>
+    </details>
+    <details open="open">
+    <summary>Forest:</summary>
     <section>
       <p>First switch to open Area 2:</p>
       <SwitchsanitySwitch currValue={switches.forestBean1} storeKey="forestBean1" images={allGun} />
@@ -200,7 +213,9 @@ const StandardSwitchsanitySelector: React.FC = () => {
         images={allGun}
       />
     </section>
-    <h5>Caves:</h5>
+    </details>
+    <details open="open">
+    <summary>Caves:</summary>
     <section>
       <p>To reach the Gone room at the start:</p>
       <SwitchsanitySwitch
@@ -221,17 +236,10 @@ const StandardSwitchsanitySelector: React.FC = () => {
         images={freeTiny}
       />
     </section>
-    </>
+    </details>
+    </details>
   )
-}
-
-const SwitchsanitySelector: React.FC = () => {
-  const isSwitchsanity = useIsSwitchsanity()
-  return (
-    <section className="switchsanity-settings">
-      {isSwitchsanity ? <StandardSwitchsanitySelector /> : null}
-    </section>
-  )
+  }
 }
 
 export default SwitchsanitySelector

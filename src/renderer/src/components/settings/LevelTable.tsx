@@ -22,10 +22,10 @@ const LevelTable = (): JSX.Element => {
   const key3And8Seed = useDonkStore(useShallow((state) => state.winCondition.key3And8)) ? 'all-bosses' : ''
   const key8Seed = useKRoolKontracts('Get Key 8 only') ? 'all-bosses' : ''
   return (
-    <section className="level-section">
-    <h3>Levels, Keys, B. Lockers, and Troff 'n' Scoffs</h3>
-      <section className="level-list">
-        <section className="level1">
+    <details id="level-section" open="open">
+    <summary>Levels, Keys, B. Lockers, and Troff 'n' Scoffs</summary>
+      <section id="level-list">
+        <section id="level1">
           <img src={l1} width={32} />
           <LevelSelector storeKey="level1" />
           <SimpleKey keyNum={1} />
@@ -46,7 +46,7 @@ const LevelTable = (): JSX.Element => {
             maxValue={500}
           />
         </section>
-        <section className="level2">
+        <section id="level2">
           <img src={l2} width={32} />
           <LevelSelector storeKey="level2" />
           <SimpleKey keyNum={2} />
@@ -67,7 +67,7 @@ const LevelTable = (): JSX.Element => {
             maxValue={500}
           />
         </section>
-        <section className={`level3 ${key3And8Seed}`}>
+        <section id="level3" className={key3And8Seed}>
           <img src={l3} width={32} />
           <LevelSelector storeKey="level3" />
           <SimpleKey keyNum={3} />
@@ -88,7 +88,7 @@ const LevelTable = (): JSX.Element => {
             maxValue={500}
           />
         </section>
-        <section className="level4">
+        <section id="level4">
           <img src={l4} width={32} />
           <LevelSelector storeKey="level4" />
           <SimpleKey keyNum={4} />
@@ -109,7 +109,7 @@ const LevelTable = (): JSX.Element => {
             maxValue={500}
           />
         </section>
-        <section className="level5">
+        <section id="level5">
           <img src={l5} width={32} />
           <LevelSelector storeKey="level5" />
           <SimpleKey keyNum={5} />
@@ -130,7 +130,7 @@ const LevelTable = (): JSX.Element => {
             maxValue={500}
           />
         </section>
-        <section className="level6">
+        <section id="level6">
           <img src={l6} width={32} />
           <LevelSelector storeKey="level6" />
           <SimpleKey keyNum={6} />
@@ -151,7 +151,7 @@ const LevelTable = (): JSX.Element => {
             maxValue={500}
           />
         </section>
-        <section className="level7">
+        <section id="level7">
           <img src={l7} width={32} />
           <LevelSelector storeKey="level7" />
           <SimpleKey keyNum={7} />
@@ -172,7 +172,7 @@ const LevelTable = (): JSX.Element => {
             maxValue={500}
           />
         </section>
-        <section className={`level8 ${key3And8Seed || key8Seed}`}>
+        <section id="level8" className={key3And8Seed || key8Seed}>
           <img src={l8} width={32} />
           <LevelSelector storeKey="level8" />
           <SimpleKey keyNum={8} />
@@ -194,7 +194,7 @@ const LevelTable = (): JSX.Element => {
           />
         </section>
       </section>
-    </section>
+    </details>
   )
 }
 

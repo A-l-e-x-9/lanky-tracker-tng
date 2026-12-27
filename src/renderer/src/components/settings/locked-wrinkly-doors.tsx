@@ -27,7 +27,7 @@ const SlamShuffler: React.FC = () => {
   const [isOpen, setOpen] = useState(false)
   const openModal = (): void => setOpen(true)
   const closeModal = (): void => setOpen(false)
-  const wrinklyDoorShuffler = useDonkStore(useShallow((state) => state.settings.lockedWrinklyDoors)) ? '' : 'locked-wrinkly'
+  const wrinklyDoorShuffler = useDonkStore(useShallow((state) => state.settings.lockedWrinklyDoors)) ? '' : 'disappear'
   const [setUi, setWrinklyDoorCount] = useDonkStore(useShallow((state) => [state.setUi, state.setWrinklyDoorCount]))
   const wrinklyDoorItem = useWrinklyDoorItem()
   const wrinklyDoorItemToIcon = (num): string => {

@@ -133,10 +133,10 @@ const Kontracts = (): JSX.Element => {
 
   if (isKontractSeed) {
   return (
-    <section className="kontract-section">
-    <h3>K. Rool's Kontracts</h3>
-      <section className="kontract-list">
-        <section className="task1">
+    <details id="kontract-section" open="open">
+    <summary>K. Rool's Kontracts</summary>
+      <section id="kontract-list">
+        <section id="task1">
           <img src={t1} width={32} />
           <TaskSelector storeKey="task1" />
           <CountSelector
@@ -149,7 +149,7 @@ const Kontracts = (): JSX.Element => {
           />
         <span className={allTaskStates[0]}>⬤</span>
         </section>
-        <section className="task2">
+        <section id="task2">
           <img src={t2} width={32} />
           <TaskSelector storeKey="task2" />
           <CountSelector
@@ -162,7 +162,7 @@ const Kontracts = (): JSX.Element => {
           />
         <span className={allTaskStates[1]}>⬤</span>
         </section>
-        <section className="task3">
+        <section id="task3">
           <img src={t3} width={32} />
           <TaskSelector storeKey="task3" />
           <CountSelector
@@ -175,7 +175,7 @@ const Kontracts = (): JSX.Element => {
           />
         <span className={allTaskStates[2]}>⬤</span>
         </section>
-        <section className="task4">
+        <section id="task4">
           <img src={t4} width={32} />
           <TaskSelector storeKey="task4" />
           <CountSelector
@@ -188,7 +188,7 @@ const Kontracts = (): JSX.Element => {
           />
         <span className={allTaskStates[3]}>⬤</span>
         </section>
-        <section className="task5">
+        <section id="task5">
           <img src={t5} width={32} />
           <TaskSelector storeKey="task5" />
           <CountSelector
@@ -201,7 +201,7 @@ const Kontracts = (): JSX.Element => {
           />
         <span className={allTaskStates[4]}>⬤</span>
         </section>
-        <section className="task6">
+        <section id="task6">
           <img src={t6} width={32} />
           <TaskSelector storeKey="task6" />
           <CountSelector
@@ -214,7 +214,7 @@ const Kontracts = (): JSX.Element => {
           />
         <span className={allTaskStates[5]}>⬤</span>
         </section>
-        <section className="task7">
+        <section id="task7">
           <img src={t7} width={32} />
           <TaskSelector storeKey="task7" />
           <CountSelector
@@ -227,7 +227,7 @@ const Kontracts = (): JSX.Element => {
           />
         <span className={allTaskStates[6]}>⬤</span>
         </section>
-        <section className="task8">
+        <section id="task8">
           <img src={t8} width={32} />
           <TaskSelector storeKey="task8" />
           <CountSelector
@@ -241,7 +241,7 @@ const Kontracts = (): JSX.Element => {
         <span className={allTaskStates[7]}>⬤</span>
         </section>
       </section>
-    </section>
+    </details>
   )
   } else {
     return (

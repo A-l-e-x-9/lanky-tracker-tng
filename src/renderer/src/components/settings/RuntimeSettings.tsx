@@ -64,17 +64,16 @@ const RuntimeSettings: React.FC = () => {
     }
   }
 
-  const shopShuffler = useDonkStore(useShallow((state) => state.settings.shuffleShops)) ? '' : 'shop-shuffler'
-  const portalShuffler = useDonkStore(useShallow((state) => state.settings.shuffleDKPortals)) ? '' : 'portal-shuffler'
-  const lzrShuffler = useDonkStore(useShallow((state) => state.settings.shuffleLoadingZones)) ? '' : 'lzr-shuffler'
-  const slamShuffler = useDonkStore(useShallow((state) => state.settings.progressiveSlams)) ? '' : 'slam-shuffler'
-  const wrinklyDoorShuffler = useDonkStore(useShallow((state) => state.settings.lockedWrinklyDoors)) ? '' : 'locked-wrinkly'
+  const shopShuffler = useDonkStore(useShallow((state) => state.settings.shuffleShops)) ? '' : 'disappear'
+  const portalShuffler = useDonkStore(useShallow((state) => state.settings.shuffleDKPortals)) ? '' : 'disappear'
+  const lzrShuffler = useDonkStore(useShallow((state) => state.settings.shuffleLoadingZones)) ? '' : 'disappear'
+  const slamShuffler = useDonkStore(useShallow((state) => state.settings.progressiveSlams)) ? '' : 'disappear'
+  const wrinklyDoorShuffler = useDonkStore(useShallow((state) => state.settings.lockedWrinklyDoors)) ? '' : 'disappear'
 
   return (
-    <section className="runtime-settings">
+    <details id="runtime-settings" open="open">
+     <summary>Settings <GeneratorSettings /></summary>
       <div>
-        <h4>Settings</h4>
-        <GeneratorSettings />
         <p>Current Galleon Tide:</p>
         <span className="check-icon" onClick={() => setSetting('galleonHighTide', !galleonHighTide)} title={galleonHighTide ? "High: The Cannon Game, Lighthouse, Seal Race, and Gold Towers are available, as is Snide's" : "Low: Diddy's, Lanky's, and Chunky's 5DS rooms can be reached, as can Kevin"}>
           {galleonHighTide ? '🠱' : '🠳'}
@@ -83,18 +82,18 @@ const RuntimeSettings: React.FC = () => {
         <span className="check-icon" onClick={handleClick} onContextMenu={handleContextClick} onWheel={handleWheel} title={forestTime === 0 ? "Day: The Main Mill of Area 1 is available, as are Snide's and the Rabbit" : forestTime === 1 ? "Night: Area 1's smaller mill rooms and Thornvine Barn are open, as are Chunky's Kasplat and the Owl Race" : "Dusk: All time-specific barriers are open."}>
           {timeToString(forestTime)}
         </span>
-        <p className={`${shopShuffler}`}>Shuffled Shops:</p>
+        <p className={shopShuffler}>Shuffled Shops:</p>
         <ShuffledShops />
-        <p className={`${slamShuffler}`}>Progressive Slams:</p>
+        <p className={slamShuffler}>Progressive Slams:</p>
         <SlamShuffler />
-        <p className={`${portalShuffler}`}>Shuffled DK Portals:</p>
+        <p className={portalShuffler}>Shuffled DK Portals:</p>
         <ShuffledDKPortals />
-        <p className={`${lzrShuffler}`}>Loading Zone Randomizer:</p>
+        <p className={lzrShuffler}>Loading Zone Randomizer:</p>
         <LoadingZoneRandomizer />
-        <p className={`${wrinklyDoorShuffler}`}>Wrinkly Doors:</p>
+        <p className={wrinklyDoorShuffler}>Wrinkly Doors:</p>
         <LockedWrinklyDoors />
       </div>
-    </section>
+    </details>
   )
 }
 

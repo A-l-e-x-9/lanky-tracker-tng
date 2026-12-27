@@ -2,6 +2,7 @@ import BossSelector from './BossSelector'
 import useDonkStore from '@renderer/store'
 import { useShallow } from 'zustand/react/shallow'
 import { useKRoolKontracts } from '@renderer/hooks/isles'
+import Ending from '@renderer/components/settings/Ending'
 
 import l1 from '../../assets/images/1.png'
 import l2 from '../../assets/images/2.png'
@@ -16,39 +17,40 @@ const isBossSeed = useKRoolKontracts('Bosses')
 const isKRoolChallengeSeed = useDonkStore(useShallow((state) => state.winCondition.kRoolChallenge)) 
 const allBosses = (isBossSeed || isKRoolChallengeSeed) ? 'all-bosses' : ''
   return (
-    <section className={`boss-section ${allBosses}`}>
-    <h3>Bosses</h3>
-      <section className="boss-list">
-        <section className="boss1">
+    <details id="boss-section" className={allBosses} open="open">
+    <summary>Bosses</summary>
+      <section id="boss-list">
+        <section id="boss1">
           <img src={l1} width={32} />
           <BossSelector storeKey="boss1" />
         </section>
-        <section className="boss2">
+        <section id="boss2">
           <img src={l2} width={32} />
           <BossSelector storeKey="boss2" />
         </section>
-        <section className="boss3">
+        <section id="boss3">
           <img src={l3} width={32} />
           <BossSelector storeKey="boss3" />
         </section>
-        <section className="boss4">
+        <section id="boss4">
           <img src={l4} width={32} />
           <BossSelector storeKey="boss4" />
         </section>
-        <section className="boss5">
+        <section id="boss5">
           <img src={l5} width={32} />
           <BossSelector storeKey="boss5" />
         </section>
-        <section className="boss6">
+        <section id="boss6">
           <img src={l6} width={32} />
           <BossSelector storeKey="boss6" />
         </section>
-        <section className="boss7">
+        <section id="boss7">
           <img src={l7} width={32} />
           <BossSelector storeKey="boss7" />
         </section>
       </section>
-    </section>
+      <Ending />
+    </details>
   )
 }
 

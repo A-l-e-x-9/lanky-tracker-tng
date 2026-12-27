@@ -24,7 +24,7 @@ const ShuffledShops: React.FC = () => {
   )
   const openModal = (): void => setOpen(true)
   const closeModal = (): void => setOpen(false)
-  const shopShuffler = useDonkStore(useShallow((state) => state.settings.shuffleShops)) ? '' : 'shop-shuffler'
+  const shopShuffler = useDonkStore(useShallow((state) => state.settings.shuffleShops)) ? '' : 'disappear'
 
   return (
     <>

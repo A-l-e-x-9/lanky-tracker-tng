@@ -85,8 +85,8 @@ const MoveTable = (): JSX.Element => {
   const isBonusSeed = useKRoolKontracts('Bonus Levels') ? '' : 'lzr-shuffler'
   const bonusTotal = useCurrentBonusCount()
   return (
-  <section className="move-section">
-    <h3>Moves, Kongs, and Major Collectibles</h3>
+  <details id="move-section" open="open">
+    <summary>Moves, Kongs, and Major Collectibles</summary>
     <section className="move-table">
       <SimpleIcon storeKey="dk" title="DK" imgUrl={dkIcon} prefix="moves" updateItem={setMove} />
       <SimpleIcon storeKey="coconut" title="Coconut Gun" imgUrl={dkGunIcon} prefix="moves" updateItem={setMove} />
@@ -315,7 +315,7 @@ const MoveTable = (): JSX.Element => {
           <span style={{ color: `#ff0000` }}>{bonusTotal}</span>
       </div>
     </section>
-  </section>
+  </details>
   )
 }
 
