@@ -89,7 +89,7 @@ const MoveTable = (): JSX.Element => {
     <summary>Moves, Kongs, and Major Collectibles</summary>
     <section className="move-table">
       <SimpleIcon storeKey="dk" title="DK" imgUrl={dkIcon} prefix="moves" updateItem={setMove} />
-      <SimpleIcon storeKey="coconut" title="Coconut Gun" imgUrl={dkGunIcon} prefix="moves" updateItem={setMove} />
+      <SimpleIcon storeKey="coconut" title="Coconuts" imgUrl={dkGunIcon} prefix="moves" updateItem={setMove} />
       <SimpleIcon storeKey="bongos" title="Bongoes" imgUrl={dkInstIcon} prefix="moves" updateItem={setMove} />
       <SimpleIcon storeKey="grab" title="Gorilla Grab" imgUrl={dkMoveIcon} prefix="moves" updateItem={setMove} />
       <SimpleIcon storeKey="strong" title="Strong Kong" imgUrl={dkBarrelIcon} prefix="moves" updateItem={setMove} />
