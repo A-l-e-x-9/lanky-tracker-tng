@@ -59131,7 +59131,7 @@ const KKChecks = () => {
   return /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid", children: /* @__PURE__ */ jsxRuntimeExports.jsx(KremKapture, {}) });
 };
 const Checklist = () => {
-  const kremKapture = useKRoolKontracts("Kremling Kapture") ? "" : "lzr-shuffler";
+  const kremKapture = useKRoolKontracts("Kremling Kapture") ? "" : "disappear";
   return /* @__PURE__ */ jsxRuntimeExports.jsx("article", { children: /* @__PURE__ */ jsxRuntimeExports.jsxs(Tabs, { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsxs(TabList, { children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx(Tab, { children: "DK Isles" }),
@@ -59143,7 +59143,7 @@ const Checklist = () => {
       /* @__PURE__ */ jsxRuntimeExports.jsx(Tab, { children: "Crystal Caves" }),
       /* @__PURE__ */ jsxRuntimeExports.jsx(Tab, { children: "Creepy Castle" }),
       /* @__PURE__ */ jsxRuntimeExports.jsx(Tab, { children: "Hideout Helm" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(Tab, { className: `${kremKapture}`, children: "Krem Kapture" })
+      /* @__PURE__ */ jsxRuntimeExports.jsx(Tab, { className: kremKapture, children: "Krem Kapture" })
     ] }),
     /* @__PURE__ */ jsxRuntimeExports.jsx(TabPanel, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(IsleChecks, {}) }),
     /* @__PURE__ */ jsxRuntimeExports.jsx(TabPanel, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(JapesChecks, {}) }),
