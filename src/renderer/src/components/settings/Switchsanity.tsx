@@ -39,9 +39,9 @@ const SwitchsanitySelector: React.FC = () => {
   const isSwitchsanity = useIsSwitchsanity()
   if (isSwitchsanity) {
   return (
-    <details id="switchsanity-settings" open="open">
+    <details id="switchsanity-settings" open>
     <summary>Switchsanity</summary>
-    <details open="open">
+    <details open>
     <summary>Isles:</summary>
     <section>
       <p>To activate the Diddy Barrel in Isles:</p>
@@ -99,7 +99,7 @@ const SwitchsanitySelector: React.FC = () => {
       />
     </section>
     </details>
-    <details open="open">
+    <details open>
     <summary>Japes:</summary>
     <section>
       <p>To open Diddy's early tunnel:</p>
@@ -118,7 +118,7 @@ const SwitchsanitySelector: React.FC = () => {
       <SwitchsanitySwitch currValue={switches.japesRambi} storeKey="japesRambi" images={allGun} />
     </section>
     </details>
-    <details open="open">
+    <details open>
     <summary>Aztec:</summary>
     <section>
       <p>To get DK's Kasplat:</p>
@@ -153,7 +153,7 @@ const SwitchsanitySelector: React.FC = () => {
       />
     </section>
     </details>
-    <details open="open">
+    <details open>
     <summary>Factory:</summary>
     <section>
       <p>To reveal the Dark Room:</p>
@@ -176,7 +176,7 @@ const SwitchsanitySelector: React.FC = () => {
       />
     </section>
     </details>
-    <details open="open">
+    <details open>
     <summary>Galleon:</summary>
     <section>
       <p>To open Lighthouse Area:</p>
@@ -199,7 +199,7 @@ const SwitchsanitySelector: React.FC = () => {
       />
     </section>
     </details>
-    <details open="open">
+    <details open>
     <summary>Forest:</summary>
     <section>
       <p>First switch to open Area 2:</p>
@@ -214,7 +214,7 @@ const SwitchsanitySelector: React.FC = () => {
       />
     </section>
     </details>
-    <details open="open">
+    <details open>
     <summary>Caves:</summary>
     <section>
       <p>To reach the Gone room at the start:</p>
@@ -239,6 +239,8 @@ const SwitchsanitySelector: React.FC = () => {
     </details>
     </details>
   )
+  } else {
+    return null
   }
 }
 
