@@ -12,7 +12,7 @@ import KKChecks from './components/levels/9-krem-kapture'
 import { useKRoolKontracts } from './hooks/isles'
 
 const Checklist: React.FC = () => {
-const kremKapture = useKRoolKontracts('Kremling Kapture') ? '' : 'lzr-shuffler'
+const kremKapture = useKRoolKontracts('Kremling Kapture') ? '' : 'disappear'
   return (
     <article>
       <Tabs>
@@ -26,7 +26,7 @@ const kremKapture = useKRoolKontracts('Kremling Kapture') ? '' : 'lzr-shuffler'
           <Tab>Crystal Caves</Tab>
           <Tab>Creepy Castle</Tab>
           <Tab>Hideout Helm</Tab>
-          <Tab className={`${kremKapture}`}>Krem Kapture</Tab>
+          <Tab className={kremKapture}>Krem Kapture</Tab>
         </TabList>
         <TabPanel>
           <IsleChecks />
