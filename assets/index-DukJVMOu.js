@@ -59463,14 +59463,14 @@ const MoveTable = () => {
   const tinyBP = useDonkStore(useShallow((state) => state.consumables.tinyBp));
   const chunkyBP = useDonkStore(useShallow((state) => state.consumables.chunkyBp));
   const bpTotal = dkBP + diddyBP + lankyBP + tinyBP + chunkyBP;
-  const forestTimeInRotation = useForestTimeSwitches() ? "" : "lzr-shuffler";
-  const isBonusSeed = useKRoolKontracts("Bonus Levels") ? "" : "lzr-shuffler";
+  const forestTimeInRotation = useForestTimeSwitches() ? "" : "disappear";
+  const isBonusSeed = useKRoolKontracts("Bonus Levels") ? "" : "disappear";
   const bonusTotal = useCurrentBonusCount();
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "move-section", children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "Moves, Kongs, and Major Collectibles" }),
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "move-section", open: true, children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Moves, Kongs, and Major Collectibles" }),
     /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "move-table", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleIcon, { storeKey: "dk", title: "DK", imgUrl: dkKongIcon, prefix: "moves", updateItem: setMove }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleIcon, { storeKey: "coconut", title: "Coconut Gun", imgUrl: dkGunIcon, prefix: "moves", updateItem: setMove }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleIcon, { storeKey: "coconut", title: "Coconuts", imgUrl: dkGunIcon, prefix: "moves", updateItem: setMove }),
       /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleIcon, { storeKey: "bongos", title: "Bongoes", imgUrl: dkMusicIcon, prefix: "moves", updateItem: setMove }),
       /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleIcon, { storeKey: "grab", title: "Gorilla Grab", imgUrl: dkMoveIcon, prefix: "moves", updateItem: setMove }),
       /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleIcon, { storeKey: "strong", title: "Strong Kong", imgUrl: dkBarrelIcon, prefix: "moves", updateItem: setMove }),
@@ -60016,51 +60016,6 @@ const BossSelector = ({ storeKey }) => {
     /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: bossState(boss), children: "⬤" })
   ] });
 };
-const t1 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAMAAACeyVWkAAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAGlQTFRFAAAhAAAA//8AvQAA/6QAHyAg/5wA/80AeQAAMRAQtAAA/4MA/wAA9gAA/ykpQQwM/5QA7gAAiwAAgwAAWgAAKRgYMQgI//YA/70A/3sA9nsA5nsAzVIA/zkA3jkA5gAAzQAApAAAnAAAk+KwgQAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gsdAAAZysOE1wAAAHpJREFUGNOlz9sOgyAMgGFSpHQg6sSdddO9/0OOzZhIy93+u35pSlBqV1MrURPCNHM81ni5aW4eAHymr4DwrcvU2R9ClWn/KOmg7YhCzZuWSqhqB11Q0zp5IVXaTWr/1qv48faa5+ruiPh0TCkSUeyZns6HlGFq1tbhA2vBBLD6q+uOAAAAAElFTkSuQmCC";
-const t2 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAMAAACeyVWkAAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAKtQTFRFUQAAAAAA//8AHyAgMRAQewAA5gEB/5wAtAAA/wAAxQAA/+4A/ykA9ikAnAAArAMD3gAAVgQE/80A/6QA/3MA/2YA/zkAzQAAhwAAcwAA/ykpzSkpYikpvRgYKRgYIBgYzRAQORAQKRAQ//YA/9UA/8UA9qwA7qQA/3sA9nsA7nsA1XsA/1oA1VIAxUoA5jkA7ikA1SkA9iAA5hgA7gAA1QAAvQAApAAAagAARrIqywAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gsdAAAMpx5gPAAAAKhJREFUGNNl0NcOwyAMQNEIGmpIQ/bq3nvv//+yxqkoobmPR5axsCwMmP+0GmVpyjnvmgiCkPliz7mpN4I5l3tdHwn5FrOaeq/jyqnY9bVOgnchQ9Qo00opnRaAGgrjQRoA7liCeR0VOLvxTGVnVLBN9WclHiQ1R90Sd1KwBkadMvjDqrVWdlVIYn0wc36ajBX2vG1bdRoo7du5rcql0tGwpaP13/lVwQd6lwnh6n09CAAAAABJRU5ErkJggg==";
-const t3 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAMAAACeyVWkAAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAKVQTFRFAAAAAAAA//8AICAg/wAAzQAAYgEB/+4A9gAAgwAA/3sAvQAAeQAAagQEtAIC/94A/6QAWgAArBgA5gAA1QAApAAAnAAAlAAAJBgYRQQE/7QA7nsA/1oA/xgA3gAAxQAArAAA/ykpMSkpnBAQORAQ/9UA/80A/70A3qwA/5wA9nsA9moA/2IAxVIA1UoAzUEAvUEA/zEA7ikA3ikArCkAiwAAUgAARb89ewAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gscFzs3i3K0sAAAAL9JREFUGNNt0dcSgyAQBVAHBAGx92567+X/Py2gD1kzuY9nZFmuhqEzM1WM38RC1DfTZBN0W6Sy2jUTJjUaYjUR1ENZDrwlQBMuZWpp7oAGlPbE1+oCxYQxptFP4HW2GM4jzic6HEdVTP4oWrc20Cx9Zic95A4/Lug74JVSEcMlqOP0D6V7uFqkKmN6gr0A7USe5+nbzhkGPRzHci4vCQZ0AiFvc015gGE7YRhKLmmew0eoDYJiOcd48i/wmC98ACHwCqNr7uraAAAAAElFTkSuQmCC";
-const t4 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAMAAACeyVWkAAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAI1QTFRFAAAAAAAA//8AHyAgxQAA/6QA7gAA3gAASgAAvQAAnAAA//YApAAAlAAAagAA/3sA9gAA9ikpNRAQ/4MA7ncA9l4A/ykArBgA/wAAtAAAhwAAWgAAKRgY/80A/70A/5QA9nsA/3MA/1IA9lIA7lIA3lIA/zEA7ikArCkA9hgApBgA5gAA1QAAzQAArAAAyTogDwAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gscFzsnlsWk1AAAAJtJREFUGNNt0NcSwiAQheHMkkAoGhI11d77+z+erOCYrP6XH7NcnCj6Zm0tI1rOs2MtqIpMwyameAGACVHOHcKKqFigJkMVW/hVf0+0QdRUReLwQJSfHDT7oeZ4v77tUMvSBr0n0OsR9Kn7+hnITP9pq0YuhW9Lc1ZB5ylmZriO7NKg7J1EzWLGBku05lpVSpF9i27sKoj6f/z9C2SlB+qHzPGrAAAAAElFTkSuQmCC";
-const t5 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAMAAAC6V+0/AAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAJlQTFRFAAAhAAAA//8AICAg/wAA//YAewAA9gAAxQAA3gAAtAAArAAAgwAA/+4A/80A/70ApAAAnAAAiwAAMRAQ/8UA/6QA6QAAlAAAagAAXwAA3jk5HBwcQQgIzQQE/3sA7lIA3k4A/ykA1QAAvQAASgAAMSkpUiAglBgYKRgYORAQ/94A/5wA/3MA9mIA5koAvUEA5ikA3ikArBgAc+hTfgAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gscFzsTt3FQYQAAALpJREFUGNNNz1cSwyAMBFAGApjmXuOS5vSe+x8ukGKxf7wZLRJCLiWffcNLNCU4R1F0ohhfNh7iX65qMrn+440BLuy7yENj5B6mB4szoRirvMrCIh24qDvAPvwUUp4QwA2l1GkhwFDKmE4cixiwy7JRLy0+AkBiUz0tLjycz3tRus8kjK85X61ya6GCg5Ll70hVtRMyaRyZOD1C5U5FGOf3VGfe7iROXqnWzaH1dkdNXTfjlhDfPnv69AZ8QQqU/PmHjQAAAABJRU5ErkJggg==";
-const t6 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAMAAACeyVWkAAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAK5QTFRFAAAAAAAA//8AICAg/6QA3gAA5gAAqAAAgwAA//YAnAIA9gAAxQAAvQAAtAAAewAA/ykA9iYAiwAA/ykpMRAQQQgI/94A/9UA/80A9nsA/wAA1QAAzQAAbgAAXgAATgAAOSkpMSkpQRAQORAQKRAQ/+4A/+YA/70A/6wA9qwA/5wA/4sA3oMA/3sA5nsAxWoA5loA/1IAzTEA3ikA/xgA9hgArBgApBgA7gAAlAAAFQnAcQAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gscFzo0C2DUSwAAAMFJREFUGNNl0NcSgyAQBVCHIlhRo0ZjSe+9J///Y3HjYL0Py+wZBhYUpYphKL0MPo+n2kP1qO1oV9U9QsjtbFbvBaK12ULqAjLhtdQETG1v1sTkAuqMjNZ1CSoTOY2R6Q3JXOspTAJANKhudYi5LVrNtoBJKtUaQmuxuFg2llT7r5TCQcSWqp/KwaDGX6mcraohWCZ1wvWotCXzsFQccP0QIhSemZjXz8B+JvT3i3MxxY0n40UwzvOxj3Hr03AZ2f4AgdsKhCHK9DQAAAAASUVORK5CYII=";
-const t7 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAMAAAC6V+0/AAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAIdQTFRFAAAAAAAA//8AICAg/wAArAAAewAA/+4A1QAAvQAAlAAATQAAeyAg/94A/80A/70A3gAAagAA/3sA9nsAnwAAhgAAZikpKRAQ/6QA9gAAxQAA3ikpKRgY//YA/9UA/8UA/5QA/4MA9nMA9mIA/1IA5lIAxTkA/xgAxRgAtBgAzQAAtAAAWgAAfQhxAwAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gscFzodSdJMJwAAAJZJREFUGNNtj+kOwiAQBjdUkIqUtkK19b7P938+AV2SReffTr4JAQBA9tcR0sOXsl0zxjZaa2OGJPcM2fIkd0keJiif53EgyFKgdMIJ4QbvKj5FuVJKvR6tl7NUQ+FpZKh5qj+PnWgdkQtaB+r6Tx2HeR2HWS3bWDe/Q0Pr5a3y8kjrTtiL0VldzJWwd9sBtUHTIf4/HW83+we9A4Ot6wAAAABJRU5ErkJggg==";
-const Bosses = () => {
-  const isBossSeed = useKRoolKontracts("Bosses");
-  const isKRoolChallengeSeed = useDonkStore(useShallow((state) => state.winCondition.kRoolChallenge));
-  const allBosses = isBossSeed || isKRoolChallengeSeed ? "all-bosses" : "";
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: `boss-section ${allBosses}`, children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "Bosses" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss-list", children: [
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss1", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t1, width: 32 }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss1" })
-      ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss2", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t2, width: 32 }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss2" })
-      ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss3", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t3, width: 32 }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss3" })
-      ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss4", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t4, width: 32 }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss4" })
-      ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss5", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t5, width: 32 }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss5" })
-      ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss6", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t6, width: 32 }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss6" })
-      ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "boss7", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t7, width: 32 }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss7" })
-      ] })
-    ] })
-  ] });
-};
 const currImg = (val) => {
   switch (val) {
     case 0:
@@ -60270,6 +60225,52 @@ const Ending = () => {
     return /* @__PURE__ */ jsxRuntimeExports.jsx("section", { className: "ending shop-shuffler" });
   }
 };
+const t1 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAMAAACeyVWkAAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAGlQTFRFAAAhAAAA//8AvQAA/6QAHyAg/5wA/80AeQAAMRAQtAAA/4MA/wAA9gAA/ykpQQwM/5QA7gAAiwAAgwAAWgAAKRgYMQgI//YA/70A/3sA9nsA5nsAzVIA/zkA3jkA5gAAzQAApAAAnAAAk+KwgQAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gsdAAAZysOE1wAAAHpJREFUGNOlz9sOgyAMgGFSpHQg6sSdddO9/0OOzZhIy93+u35pSlBqV1MrURPCNHM81ni5aW4eAHymr4DwrcvU2R9ClWn/KOmg7YhCzZuWSqhqB11Q0zp5IVXaTWr/1qv48faa5+ruiPh0TCkSUeyZns6HlGFq1tbhA2vBBLD6q+uOAAAAAElFTkSuQmCC";
+const t2 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAMAAACeyVWkAAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAKtQTFRFUQAAAAAA//8AHyAgMRAQewAA5gEB/5wAtAAA/wAAxQAA/+4A/ykA9ikAnAAArAMD3gAAVgQE/80A/6QA/3MA/2YA/zkAzQAAhwAAcwAA/ykpzSkpYikpvRgYKRgYIBgYzRAQORAQKRAQ//YA/9UA/8UA9qwA7qQA/3sA9nsA7nsA1XsA/1oA1VIAxUoA5jkA7ikA1SkA9iAA5hgA7gAA1QAAvQAApAAAagAARrIqywAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gsdAAAMpx5gPAAAAKhJREFUGNNl0NcOwyAMQNEIGmpIQ/bq3nvv//+yxqkoobmPR5axsCwMmP+0GmVpyjnvmgiCkPliz7mpN4I5l3tdHwn5FrOaeq/jyqnY9bVOgnchQ9Qo00opnRaAGgrjQRoA7liCeR0VOLvxTGVnVLBN9WclHiQ1R90Sd1KwBkadMvjDqrVWdlVIYn0wc36ajBX2vG1bdRoo7du5rcql0tGwpaP13/lVwQd6lwnh6n09CAAAAABJRU5ErkJggg==";
+const t3 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAMAAACeyVWkAAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAKVQTFRFAAAAAAAA//8AICAg/wAAzQAAYgEB/+4A9gAAgwAA/3sAvQAAeQAAagQEtAIC/94A/6QAWgAArBgA5gAA1QAApAAAnAAAlAAAJBgYRQQE/7QA7nsA/1oA/xgA3gAAxQAArAAA/ykpMSkpnBAQORAQ/9UA/80A/70A3qwA/5wA9nsA9moA/2IAxVIA1UoAzUEAvUEA/zEA7ikA3ikArCkAiwAAUgAARb89ewAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gscFzs3i3K0sAAAAL9JREFUGNNt0dcSgyAQBVAHBAGx92567+X/Py2gD1kzuY9nZFmuhqEzM1WM38RC1DfTZBN0W6Sy2jUTJjUaYjUR1ENZDrwlQBMuZWpp7oAGlPbE1+oCxYQxptFP4HW2GM4jzic6HEdVTP4oWrc20Cx9Zic95A4/Lug74JVSEcMlqOP0D6V7uFqkKmN6gr0A7USe5+nbzhkGPRzHci4vCQZ0AiFvc015gGE7YRhKLmmew0eoDYJiOcd48i/wmC98ACHwCqNr7uraAAAAAElFTkSuQmCC";
+const t4 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAMAAACeyVWkAAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAI1QTFRFAAAAAAAA//8AHyAgxQAA/6QA7gAA3gAASgAAvQAAnAAA//YApAAAlAAAagAA/3sA9gAA9ikpNRAQ/4MA7ncA9l4A/ykArBgA/wAAtAAAhwAAWgAAKRgY/80A/70A/5QA9nsA/3MA/1IA9lIA7lIA3lIA/zEA7ikArCkA9hgApBgA5gAA1QAAzQAArAAAyTogDwAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gscFzsnlsWk1AAAAJtJREFUGNNt0NcSwiAQheHMkkAoGhI11d77+z+erOCYrP6XH7NcnCj6Zm0tI1rOs2MtqIpMwyameAGACVHOHcKKqFigJkMVW/hVf0+0QdRUReLwQJSfHDT7oeZ4v77tUMvSBr0n0OsR9Kn7+hnITP9pq0YuhW9Lc1ZB5ylmZriO7NKg7J1EzWLGBku05lpVSpF9i27sKoj6f/z9C2SlB+qHzPGrAAAAAElFTkSuQmCC";
+const t5 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAMAAAC6V+0/AAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAJlQTFRFAAAhAAAA//8AICAg/wAA//YAewAA9gAAxQAA3gAAtAAArAAAgwAA/+4A/80A/70ApAAAnAAAiwAAMRAQ/8UA/6QA6QAAlAAAagAAXwAA3jk5HBwcQQgIzQQE/3sA7lIA3k4A/ykA1QAAvQAASgAAMSkpUiAglBgYKRgYORAQ/94A/5wA/3MA9mIA5koAvUEA5ikA3ikArBgAc+hTfgAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gscFzsTt3FQYQAAALpJREFUGNNNz1cSwyAMBFAGApjmXuOS5vSe+x8ukGKxf7wZLRJCLiWffcNLNCU4R1F0ohhfNh7iX65qMrn+440BLuy7yENj5B6mB4szoRirvMrCIh24qDvAPvwUUp4QwA2l1GkhwFDKmE4cixiwy7JRLy0+AkBiUz0tLjycz3tRus8kjK85X61ya6GCg5Ll70hVtRMyaRyZOD1C5U5FGOf3VGfe7iROXqnWzaH1dkdNXTfjlhDfPnv69AZ8QQqU/PmHjQAAAABJRU5ErkJggg==";
+const t6 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAMAAACeyVWkAAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAK5QTFRFAAAAAAAA//8AICAg/6QA3gAA5gAAqAAAgwAA//YAnAIA9gAAxQAAvQAAtAAAewAA/ykA9iYAiwAA/ykpMRAQQQgI/94A/9UA/80A9nsA/wAA1QAAzQAAbgAAXgAATgAAOSkpMSkpQRAQORAQKRAQ/+4A/+YA/70A/6wA9qwA/5wA/4sA3oMA/3sA5nsAxWoA5loA/1IAzTEA3ikA/xgA9hgArBgApBgA7gAAlAAAFQnAcQAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gscFzo0C2DUSwAAAMFJREFUGNNl0NcSgyAQBVCHIlhRo0ZjSe+9J///Y3HjYL0Py+wZBhYUpYphKL0MPo+n2kP1qO1oV9U9QsjtbFbvBaK12ULqAjLhtdQETG1v1sTkAuqMjNZ1CSoTOY2R6Q3JXOspTAJANKhudYi5LVrNtoBJKtUaQmuxuFg2llT7r5TCQcSWqp/KwaDGX6mcraohWCZ1wvWotCXzsFQccP0QIhSemZjXz8B+JvT3i3MxxY0n40UwzvOxj3Hr03AZ2f4AgdsKhCHK9DQAAAAASUVORK5CYII=";
+const t7 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAMAAAC6V+0/AAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAIdQTFRFAAAAAAAA//8AICAg/wAArAAAewAA/+4A1QAAvQAAlAAATQAAeyAg/94A/80A/70A3gAAagAA/3sA9nsAnwAAhgAAZikpKRAQ/6QA9gAAxQAA3ikpKRgY//YA/9UA/8UA/5QA/4MA9nMA9mIA/1IA5lIAxTkA/xgAxRgAtBgAzQAAtAAAWgAAfQhxAwAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gscFzodSdJMJwAAAJZJREFUGNNtj+kOwiAQBjdUkIqUtkK19b7P938+AV2SReffTr4JAQBA9tcR0sOXsl0zxjZaa2OGJPcM2fIkd0keJiif53EgyFKgdMIJ4QbvKj5FuVJKvR6tl7NUQ+FpZKh5qj+PnWgdkQtaB+r6Tx2HeR2HWS3bWDe/Q0Pr5a3y8kjrTtiL0VldzJWwd9sBtUHTIf4/HW83+we9A4Ot6wAAAABJRU5ErkJggg==";
+const Bosses = () => {
+  const isBossSeed = useKRoolKontracts("Bosses");
+  const isKRoolChallengeSeed = useDonkStore(useShallow((state) => state.winCondition.kRoolChallenge));
+  const allBosses = isBossSeed || isKRoolChallengeSeed ? "all-bosses" : "";
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "boss-section", className: allBosses, open: true, children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Bosses" }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "boss-list", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "boss1", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t1, width: 32 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss1" })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "boss2", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t2, width: 32 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss2" })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "boss3", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t3, width: 32 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss3" })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "boss4", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t4, width: 32 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss4" })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "boss5", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t5, width: 32 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss5" })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "boss6", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t6, width: 32 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss6" })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "boss7", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t7, width: 32 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx(BossSelector, { storeKey: "boss7" })
+      ] })
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(Ending, {})
+  ] });
+};
 const keyIcon = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACsAAAArCAMAAADWg4HyAAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAASNQTFRFAAAAAAAA77UA970BlHMA/8YDjGsArXsAvYwAnHMAzpwA3q0BtYwApXsAhGMA/84A97UA1qUAxpQAc1oArYQBtYQAY0oAnHsE/70C560A3qUAxpwAvZQAzqUE570Ae1oAY1IAWkIAUkIA770D1rUDrYwDpXMAlGsAjGMAe2MAc1IAWkoA9+eI89YtxqUt78YlvZwJ984E3rUAzq0A1pwAzpQAnIQAnGsAhGsAa1IASjkA9+d7785S995K58ZC/9453s4x58Yx1r0xzq0xvZwx58Yp3sYpva0pzrUhzq0hrZQY984Q770Q1qUQ784I3r0I1r0I99YA784A1sYA57UA760A1q0AtZQAnIwAvYQApYQAlHsAjHMAhFoAe1IASkIAQjEAcgGAFQAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gscFy8rsd0/qgAAAdNJREFUOMu11FdznEAMAOAd7QK7tKNzHFzvd+4tttOcYqf33vP/f0XEeZI8BM56iR4YYL7RaCUBY//E+O7ZxcMHKbsyxJ2NW/dTIdKdUXu9DJ9t3Ouerm6Xc7E/WkO/PbkZ/X0ahEf7tVS3tv9UKRIprUS8qbP2bR+0JueBDgA65/JncuTUpH3x1NI0jXNooc3BU6yfvK+2e1YktDKvB6vw8F0SVdKkPWRzpD5g5ncZXsvGROMq2yuGbJmhEMDLtCvbK/Iq2w86eDwAdtKCS2ujtYMqe+rsYasA7J5/Wa4HjB3Hs+rxdsYsAbBM+B3+IB/WDDgYsR8+eGUfsIwAyyjM3dq5fWTK49gGgbmLFp5xs25u/fSVi+NqcrFEq5gjtx/VLsTA3t2BJvbKLUfwvb25tWbRBs7rTsGmduD7wjy//nj9BnfzzvOX3U+yZd3YuvrL6OsfFoZxeMhoEU6VQ6RsMZEzqg0nsUu1c0W3ropndCt1qj1Wckq1+jUp/oN1dUW2E6HkwYJmU+UYdsTckFKuMIwsO7CAshRoOf6tLEoRX4ygoRE3TaDlcUyzTt7AHyYxr9nQYrdLtdw2M9KM0TYamk+ykfn2M/UbMtqMHCdfq97+AoXuJSkXPsL/AAAAAElFTkSuQmCC";
 const SimpleKey = (props) => {
   const value = useDonkStore((state) => state["key" + props.keyNum]);
@@ -60399,10 +60400,10 @@ const LevelTable = () => {
   const [setBLocker, setTroffAndScoff] = useDonkStore(useShallow((state) => [state.setBLocker, state.setTroffAndScoff]));
   const key3And8Seed = useDonkStore(useShallow((state) => state.winCondition.key3And8)) ? "all-bosses" : "";
   const key8Seed = useKRoolKontracts("Get Key 8 only") ? "all-bosses" : "";
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level-section", children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "Levels, Keys, B. Lockers, and Troff 'n' Scoffs" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level-list", children: [
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level1", children: [
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "level-section", open: true, children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Levels, Keys, B. Lockers, and Troff 'n' Scoffs" }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "level-list", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "level1", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t1, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level1" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 1 }),
@@ -60429,7 +60430,7 @@ const LevelTable = () => {
           }
         )
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level2", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "level2", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t2, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level2" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 2 }),
@@ -60456,7 +60457,7 @@ const LevelTable = () => {
           }
         )
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: `level3 ${key3And8Seed}`, children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "level3", className: key3And8Seed, children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t3, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level3" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 3 }),
@@ -60483,7 +60484,7 @@ const LevelTable = () => {
           }
         )
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level4", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "level4", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t4, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level4" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 4 }),
@@ -60510,7 +60511,7 @@ const LevelTable = () => {
           }
         )
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level5", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "level5", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t5, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level5" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 5 }),
@@ -60537,7 +60538,7 @@ const LevelTable = () => {
           }
         )
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level6", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "level6", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t6, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level6" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 6 }),
@@ -60564,7 +60565,7 @@ const LevelTable = () => {
           }
         )
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "level7", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "level7", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t7, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level7" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 7 }),
@@ -60591,7 +60592,7 @@ const LevelTable = () => {
           }
         )
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: `level8 ${key3And8Seed || key8Seed}`, children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "level8", className: key3And8Seed || key8Seed, children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t8, width: 32 }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(LevelSelector, { storeKey: "level8" }),
         /* @__PURE__ */ jsxRuntimeExports.jsx(SimpleKey, { keyNum: 8 }),
@@ -61743,7 +61744,7 @@ const ShuffledShops = () => {
   );
   const openModal = () => setOpen(true);
   const closeModal = () => setOpen(false);
-  const shopShuffler = useDonkStore(useShallow((state) => state.settings.shuffleShops)) ? "" : "shop-shuffler";
+  const shopShuffler = useDonkStore(useShallow((state) => state.settings.shuffleShops)) ? "" : "disappear";
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: `check-icon ${shopShuffler}`, onClick: openModal, title: "Click to open the Shop Shuffler.", children: "⚙️" }),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -63975,7 +63976,7 @@ const LoadingZoneRandomizer = () => {
   const [isOpen, setOpen] = reactExports.useState(false);
   const openModal = () => setOpen(true);
   const closeModal = () => setOpen(false);
-  const lzrShuffler = useDonkStore(useShallow((state) => state.settings.shuffleLoadingZones)) ? "" : "lzr-shuffler";
+  const lzrShuffler = useDonkStore(useShallow((state) => state.settings.shuffleLoadingZones)) ? "" : "disappear";
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: `check-icon ${lzrShuffler}`, children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx("span", { onClick: openModal, title: "Click to open the Loading Zone Randomizer.", children: "⚙️" }),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -64006,7 +64007,7 @@ const SlamShuffler = () => {
   const [isOpen, setOpen] = reactExports.useState(false);
   const openModal = () => setOpen(true);
   const closeModal = () => setOpen(false);
-  const wrinklyDoorShuffler = useDonkStore(useShallow((state) => state.settings.lockedWrinklyDoors)) ? "" : "locked-wrinkly";
+  const wrinklyDoorShuffler = useDonkStore(useShallow((state) => state.settings.lockedWrinklyDoors)) ? "" : "disappear";
   const [setUi, setWrinklyDoorCount] = useDonkStore(useShallow((state) => [state.setUi, state.setWrinklyDoorCount]));
   const wrinklyDoorItem = useWrinklyDoorItem();
   const wrinklyDoorItemToIcon2 = (num) => {
@@ -64195,29 +64196,33 @@ const RuntimeSettings = () => {
       setSetting("forestTime", prevTime(forestTime));
     }
   };
-  const shopShuffler = useDonkStore(useShallow((state) => state.settings.shuffleShops)) ? "" : "shop-shuffler";
-  const portalShuffler = useDonkStore(useShallow((state) => state.settings.shuffleDKPortals)) ? "" : "portal-shuffler";
-  const lzrShuffler = useDonkStore(useShallow((state) => state.settings.shuffleLoadingZones)) ? "" : "lzr-shuffler";
-  const slamShuffler = useDonkStore(useShallow((state) => state.settings.progressiveSlams)) ? "" : "slam-shuffler";
-  const wrinklyDoorShuffler = useDonkStore(useShallow((state) => state.settings.lockedWrinklyDoors)) ? "" : "locked-wrinkly";
-  return /* @__PURE__ */ jsxRuntimeExports.jsx("section", { className: "runtime-settings", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx("h4", { children: "Settings" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(GeneratorSettings, {}),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Current Galleon Tide:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "check-icon", onClick: () => setSetting("galleonHighTide", !galleonHighTide), title: galleonHighTide ? "High: The Cannon Game, Lighthouse, Seal Race, and Gold Towers are available, as is Snide's" : "Low: Diddy's, Lanky's, and Chunky's 5DS rooms can be reached, as can Kevin", children: galleonHighTide ? "🠱" : "🠳" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Current Forest Time:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "check-icon", onClick: handleClick, onContextMenu: handleContextClick, onWheel: handleWheel, title: forestTime === 0 ? "Day: The Main Mill of Area 1 is available, as are Snide's and the Rabbit" : forestTime === 1 ? "Night: Area 1's smaller mill rooms and Thornvine Barn are open, as are Chunky's Kasplat and the Owl Race" : "Dusk: All time-specific barriers are open.", children: timeToString(forestTime) }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: `${shopShuffler}`, children: "Shuffled Shops:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(ShuffledShops, {}),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: `${slamShuffler}`, children: "Progressive Slams:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(SlamShuffler$1, {}),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: `${portalShuffler}`, children: "Shuffled DK Portals:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(ShuffledDKPortals, {}),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: `${lzrShuffler}`, children: "Loading Zone Randomizer:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(LoadingZoneRandomizer, {}),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: `${wrinklyDoorShuffler}`, children: "Wrinkly Doors:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(SlamShuffler, {})
-  ] }) });
+  const shopShuffler = useDonkStore(useShallow((state) => state.settings.shuffleShops)) ? "" : "disappear";
+  const portalShuffler = useDonkStore(useShallow((state) => state.settings.shuffleDKPortals)) ? "" : "disappear";
+  const lzrShuffler = useDonkStore(useShallow((state) => state.settings.shuffleLoadingZones)) ? "" : "disappear";
+  const slamShuffler = useDonkStore(useShallow((state) => state.settings.progressiveSlams)) ? "" : "disappear";
+  const wrinklyDoorShuffler = useDonkStore(useShallow((state) => state.settings.lockedWrinklyDoors)) ? "" : "disappear";
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "runtime-settings", open: true, children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("summary", { children: [
+      "Settings ",
+      /* @__PURE__ */ jsxRuntimeExports.jsx(GeneratorSettings, {})
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Current Galleon Tide:" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "check-icon", onClick: () => setSetting("galleonHighTide", !galleonHighTide), title: galleonHighTide ? "High: The Cannon Game, Lighthouse, Seal Race, and Gold Towers are available, as is Snide's" : "Low: Diddy's, Lanky's, and Chunky's 5DS rooms can be reached, as can Kevin", children: galleonHighTide ? "🠱" : "🠳" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Current Forest Time:" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "check-icon", onClick: handleClick, onContextMenu: handleContextClick, onWheel: handleWheel, title: forestTime === 0 ? "Day: The Main Mill of Area 1 is available, as are Snide's and the Rabbit" : forestTime === 1 ? "Night: Area 1's smaller mill rooms and Thornvine Barn are open, as are Chunky's Kasplat and the Owl Race" : "Dusk: All time-specific barriers are open.", children: timeToString(forestTime) }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: shopShuffler, children: "Shuffled Shops:" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(ShuffledShops, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: slamShuffler, children: "Progressive Slams:" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(SlamShuffler$1, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: portalShuffler, children: "Shuffled DK Portals:" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(ShuffledDKPortals, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: lzrShuffler, children: "Loading Zone Randomizer:" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(LoadingZoneRandomizer, {}),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: wrinklyDoorShuffler, children: "Wrinkly Doors:" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(SlamShuffler, {})
+    ] })
+  ] });
 };
 const SwitchsanitySwitch = (props) => {
   const [switchsanitySwitches, setSwitchsanity] = useDonkStore(
@@ -64268,260 +64273,275 @@ const allKong = [dkKongIcon, diddyKongIcon, lankyKongIcon, tinyKongIcon, chunkyK
 const allGun = [dkGunIcon, diddyGunIcon, lankyGunIcon, tinyGunIcon, chunkyGunIcon, anyGunIcon];
 const allMusic = [dkMusicIcon, diddyMusicIcon, lankyMusicIcon, tinyMusicIcon, chunkyMusicIcon, anyInstIcon];
 const freeTiny = [diddyMoveIcon, chunkyMoveIcon];
-const StandardSwitchsanitySelector = () => {
-  const [switches] = useDonkStore(useShallow((state) => [state.switchsanitySwitches]));
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx("h4", { children: "Switchsanity" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("h5", { children: "Isles:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To activate the Diddy Barrel in Isles:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.islesTrombone,
-          storeKey: "islesTrombone",
-          images: allMusic
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To take down the gongs in Aztec Lobby (only relevant if Auto-Finish Bonus Barrels is off):" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.islesAztecGongs,
-          storeKey: "islesAztecGongs",
-          images: freeTiny
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To get Chunky's hint in Aztec Lobby:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.islesAztec,
-          storeKey: "islesAztec",
-          images: allGun
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To get the infamous Forest Lobby fairy:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.islesForest, storeKey: "islesForest", images: allGun }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To take down the wall with Lanky's Kasplat in Caves Lobby:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.islesCavesLeft,
-          storeKey: "islesCavesLeft",
-          images: freeTiny
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To take down the wall with the lava room in Caves Lobby:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.islesCavesRight,
-          storeKey: "islesCavesRight",
-          images: freeTiny
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach the top of Krem Isle:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.islesMonkeyport,
-          storeKey: "islesMonkeyport",
-          images: [tinyPadIcon, dkPadIcon, lankyPadIcon]
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To activate the ropes in Helm Lobby:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.islesHelm,
-          storeKey: "islesHelm",
-          images: [
-            chunkyPadIcon,
-            dkMoveIcon,
-            diddyMoveIcon,
-            dkMusicIcon,
-            diddyMusicIcon,
-            lankyMusicIcon,
-            tinyMusicIcon,
-            chunkyMusicIcon
-          ]
-        }
-      )
-    ] }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("h5", { children: "Japes:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open Diddy's early tunnel:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.japesSide, storeKey: "japesSide", images: allGun }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To free Diddy:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.freeDiddy, storeKey: "freeDiddy", images: allGun }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open the Painting Room:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.japesPainting,
-          storeKey: "japesPainting",
-          images: allGun
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open the Hive Area:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.japesHive, storeKey: "japesHive", images: allGun }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open the Rambi Cage:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.japesRambi, storeKey: "japesRambi", images: allGun })
-    ] }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("h5", { children: "Aztec:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To get DK's Kasplat:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.aztecBlueprint,
-          storeKey: "aztecBlueprint",
-          images: allGun
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To free Tiny:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.freeTiny, storeKey: "freeTiny", images: freeTiny }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To gain access to the second half:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.aztecBack, storeKey: "aztecBack", images: allMusic }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reveal the Gong Tower:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.aztecGongs,
-          storeKey: "aztecGongs",
-          images: freeTiny
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To enter Llama Temple 1:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.aztecLlama1, storeKey: "aztecLlama1", images: allGun }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To enter Llama Temple 2:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.aztecLlama2, storeKey: "aztecLlama2", images: allGun }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To enter Llama Temple 3:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.aztecLlama3, storeKey: "aztecLlama3", images: allGun }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To free Lanky:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.freeLanky, storeKey: "freeLanky", images: allMusic }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open the quicksand tunnel:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.aztecDeadEnd,
-          storeKey: "aztecDeadEnd",
-          images: allKong
-        }
-      )
-    ] }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("h5", { children: "Factory:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reveal the Dark Room:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.factoryDarkRoom,
-          storeKey: "factoryDarkRoom",
-          images: freeTiny
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reveal the Bonus Barrel near the arcade:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.factoryArcade,
-          storeKey: "factoryArcade",
-          images: freeTiny
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach the Toy Monster in R&D:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.factoryToyMonster,
-          storeKey: "factoryToyMonster",
-          images: freeTiny
-        }
-      )
-    ] }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("h5", { children: "Galleon:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open Lighthouse Area:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.galleonLighthouse,
-          storeKey: "galleonLighthouse",
-          images: allGun
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open Outskirts Area:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.galleonOutskirts,
-          storeKey: "galleonOutskirts",
-          images: allGun
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach the Cannon Game:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.galleonCannon,
-          storeKey: "galleonCannon",
-          images: allGun
-        }
-      )
-    ] }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("h5", { children: "Forest:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "First switch to open Area 2:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.forestBean1, storeKey: "forestBean1", images: allGun }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Second switch to open Area 2:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.forestBean2, storeKey: "forestBean2", images: allGun }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach Area 4:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.forestOwlTree,
-          storeKey: "forestOwlTree",
-          images: allGun
-        }
-      )
-    ] }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("h5", { children: "Caves:" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach the Gone room at the start:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.cavesGone,
-          storeKey: "cavesGone",
-          images: freeTiny
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach Snide's:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.cavesSnide,
-          storeKey: "cavesSnide",
-          images: freeTiny
-        }
-      ),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach the big boulder room:" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
-        SwitchsanitySwitch,
-        {
-          currValue: switches.cavesBoulder,
-          storeKey: "cavesBoulder",
-          images: freeTiny
-        }
-      )
-    ] })
-  ] });
-};
 const SwitchsanitySelector = () => {
+  const [switches] = useDonkStore(useShallow((state) => [state.switchsanitySwitches]));
   const isSwitchsanity = useIsSwitchsanity();
-  return /* @__PURE__ */ jsxRuntimeExports.jsx("section", { className: "switchsanity-settings", children: isSwitchsanity ? /* @__PURE__ */ jsxRuntimeExports.jsx(StandardSwitchsanitySelector, {}) : null });
+  if (isSwitchsanity) {
+    return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "switchsanity-settings", open: true, children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Switchsanity" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { open: true, children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Isles:" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To activate the Diddy Barrel in Isles:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.islesTrombone,
+              storeKey: "islesTrombone",
+              images: allMusic
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To take down the gongs in Aztec Lobby (only relevant if Auto-Finish Bonus Barrels is off):" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.islesAztecGongs,
+              storeKey: "islesAztecGongs",
+              images: freeTiny
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To get Chunky's hint in Aztec Lobby:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.islesAztec,
+              storeKey: "islesAztec",
+              images: allGun
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To get the infamous Forest Lobby fairy:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.islesForest, storeKey: "islesForest", images: allGun }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To take down the wall with Lanky's Kasplat in Caves Lobby:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.islesCavesLeft,
+              storeKey: "islesCavesLeft",
+              images: freeTiny
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To take down the wall with the lava room in Caves Lobby:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.islesCavesRight,
+              storeKey: "islesCavesRight",
+              images: freeTiny
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach the top of Krem Isle:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.islesMonkeyport,
+              storeKey: "islesMonkeyport",
+              images: [tinyPadIcon, dkPadIcon, lankyPadIcon]
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To activate the ropes in Helm Lobby:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.islesHelm,
+              storeKey: "islesHelm",
+              images: [
+                chunkyPadIcon,
+                dkMoveIcon,
+                diddyMoveIcon,
+                dkMusicIcon,
+                diddyMusicIcon,
+                lankyMusicIcon,
+                tinyMusicIcon,
+                chunkyMusicIcon
+              ]
+            }
+          )
+        ] })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { open: true, children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Japes:" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open Diddy's early tunnel:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.japesSide, storeKey: "japesSide", images: allGun }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To free Diddy:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.freeDiddy, storeKey: "freeDiddy", images: allGun }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open the Painting Room:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.japesPainting,
+              storeKey: "japesPainting",
+              images: allGun
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open the Hive Area:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.japesHive, storeKey: "japesHive", images: allGun }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open the Rambi Cage:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.japesRambi, storeKey: "japesRambi", images: allGun })
+        ] })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { open: true, children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Aztec:" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To get DK's Kasplat:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.aztecBlueprint,
+              storeKey: "aztecBlueprint",
+              images: allGun
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To free Tiny:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.freeTiny, storeKey: "freeTiny", images: freeTiny }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To gain access to the second half:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.aztecBack, storeKey: "aztecBack", images: allMusic }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reveal the Gong Tower:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.aztecGongs,
+              storeKey: "aztecGongs",
+              images: freeTiny
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To enter Llama Temple 1:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.aztecLlama1, storeKey: "aztecLlama1", images: allGun }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To enter Llama Temple 2:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.aztecLlama2, storeKey: "aztecLlama2", images: allGun }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To enter Llama Temple 3:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.aztecLlama3, storeKey: "aztecLlama3", images: allGun }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To free Lanky:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.freeLanky, storeKey: "freeLanky", images: allMusic }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open the quicksand tunnel:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.aztecDeadEnd,
+              storeKey: "aztecDeadEnd",
+              images: allKong
+            }
+          )
+        ] })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { open: true, children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Factory:" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reveal the Dark Room:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.factoryDarkRoom,
+              storeKey: "factoryDarkRoom",
+              images: freeTiny
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reveal the Bonus Barrel near the arcade:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.factoryArcade,
+              storeKey: "factoryArcade",
+              images: freeTiny
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach the Toy Monster in R&D:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.factoryToyMonster,
+              storeKey: "factoryToyMonster",
+              images: freeTiny
+            }
+          )
+        ] })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { open: true, children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Galleon:" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open Lighthouse Area:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.galleonLighthouse,
+              storeKey: "galleonLighthouse",
+              images: allGun
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open Outskirts Area:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.galleonOutskirts,
+              storeKey: "galleonOutskirts",
+              images: allGun
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach the Cannon Game:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.galleonCannon,
+              storeKey: "galleonCannon",
+              images: allGun
+            }
+          )
+        ] })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { open: true, children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Forest:" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "First switch to open Area 2:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.forestBean1, storeKey: "forestBean1", images: allGun }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Second switch to open Area 2:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.forestBean2, storeKey: "forestBean2", images: allGun }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach Area 4:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.forestOwlTree,
+              storeKey: "forestOwlTree",
+              images: allGun
+            }
+          )
+        ] })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { open: true, children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Caves:" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach the Gone room at the start:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.cavesGone,
+              storeKey: "cavesGone",
+              images: freeTiny
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach Snide's:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.cavesSnide,
+              storeKey: "cavesSnide",
+              images: freeTiny
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach the big boulder room:" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            SwitchsanitySwitch,
+            {
+              currValue: switches.cavesBoulder,
+              storeKey: "cavesBoulder",
+              images: freeTiny
+            }
+          )
+        ] })
+      ] })
+    ] });
+  } else {
+    return null;
+  }
 };
 const dkc2BarrelCannon = "" + new URL("dkc2-arrow-cannon-CBZGYzeS.png", import.meta.url).href;
 const mechfishIcon = "" + new URL("mechfish-agenda-C_MMMsRF.png", import.meta.url).href;
@@ -64792,10 +64812,10 @@ const Kontracts = () => {
     }
   }
   if (isKontractSeed) {
-    return /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "kontract-section", children: [
-      /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "K. Rool's Kontracts" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "kontract-list", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task1", children: [
+    return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "kontract-section", open: true, children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "K. Rool's Kontracts" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "kontract-list", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "task1", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t1, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task1" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -64811,7 +64831,7 @@ const Kontracts = () => {
           ),
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: allTaskStates[0], children: "⬤" })
         ] }),
-        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task2", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "task2", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t2, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task2" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -64827,7 +64847,7 @@ const Kontracts = () => {
           ),
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: allTaskStates[1], children: "⬤" })
         ] }),
-        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task3", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "task3", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t3, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task3" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -64843,7 +64863,7 @@ const Kontracts = () => {
           ),
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: allTaskStates[2], children: "⬤" })
         ] }),
-        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task4", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "task4", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t4, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task4" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -64859,7 +64879,7 @@ const Kontracts = () => {
           ),
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: allTaskStates[3], children: "⬤" })
         ] }),
-        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task5", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "task5", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t5, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task5" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -64875,7 +64895,7 @@ const Kontracts = () => {
           ),
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: allTaskStates[4], children: "⬤" })
         ] }),
-        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task6", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "task6", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t6, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task6" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -64891,7 +64911,7 @@ const Kontracts = () => {
           ),
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: allTaskStates[5], children: "⬤" })
         ] }),
-        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task7", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "task7", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t7, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task7" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -64907,7 +64927,7 @@ const Kontracts = () => {
           ),
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: allTaskStates[6], children: "⬤" })
         ] }),
-        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "task8", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "task8", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: t8, width: 32 }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(TaskSelector, { storeKey: "task8" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -64936,7 +64956,6 @@ const App = () => {
       /* @__PURE__ */ jsxRuntimeExports.jsx(Kontracts, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(LevelTable, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(Bosses, {}),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(Ending, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(RuntimeSettings, {}),
       /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySelector, {})
     ] }),

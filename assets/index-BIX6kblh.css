@@ -58,7 +58,8 @@ body {
   background-position: right;
 }
 
-h1, h2, h3, h4, h5, h6 {text-align: center; font-family: Optima LT Pro, Verdana, Tahoma, sans-serif; font-weight: bold;}
+h1, h2, h3, summary {text-align: center; font-family: Optima LT Pro, Verdana, Tahoma, sans-serif; font-weight: bold;}
+summary {font-size: 1.2em;}
 header {background: #0080ff url('./tracker-bg-KU71SgQ9.png') no-repeat top center; color: #000000; width: 100%;}
 header h1 {font-size: 5em; text-align: left; padding-left: 100px; text-transform: lowercase;}
 header h2 {text-align: right; padding-right: 100px; text-transform: lowercase;}
@@ -120,39 +121,39 @@ main > article:last-child {
   justify-items: center;
 }
 
-.level-list, .boss-list, .kontract-list {
+#level-list, #boss-list, #kontract-list {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   justify-items: center;
 }
-.level-list img:nth-of-type(3n),
-.level-list img:nth-of-type(3n + 2),
-.boss-list img:nth-of-type(3n),
-.boss-list img:nth-of-type(3n + 2),
-.kontract-list img:nth-of-type(3n),
-.kontract-list img:nth-of-type(3n+2) {
+#level-list img:nth-of-type(3n),
+#level-list img:nth-of-type(3n + 2),
+#boss-list img:nth-of-type(3n),
+#boss-list img:nth-of-type(3n + 2),
+#kontract-list img:nth-of-type(3n),
+#kontract-list img:nth-of-type(3n+2) {
   cursor: pointer;
 }
-.level-list > section, .boss-list section, .kontract-list section {
+#level-list > section, #boss-list section, #kontract-list section {
   display: grid;
   justify-items: center;
 }
-.level-list > section {
+#level-list > section {
   grid-template-columns: 1fr 14ex 1fr 1fr 1fr;
 }
-.kontract-list > section {
+#kontract-list > section {
   grid-template-columns: 1fr 14ex 1fr 1fr;
 }
-.boss-list section {
+#boss-list section {
   grid-template-columns: 1fr 14ex 1fr;
 }
-.level-list > .level2, .boss-list > .boss2, .kontract-list > .task2 {
+#level-list > #level2, #boss-list > #boss2, #kontract-list > #task2 {
   grid-row: 2;
 }
-.level-list > .level3, .boss-list > .boss3, .kontract-list > .task3 {
+#level-list > #level3, #boss-list > #boss3, #kontract-list > #task3 {
   grid-row: 3;
 }
-.level-list > .level4, .boss-list > .boss4, .kontract-list > .task4 {
+#level-list > #level4, #boss-list > #boss4, #kontract-list > #task4 {
   grid-row: 4;
 }
 
@@ -223,17 +224,17 @@ main > article:last-child {
   cursor: pointer;
 }
 
-.runtime-settings > h3 {
+#runtime-settings > h3 {
   margin: 0 auto;
   text-align: center;
 }
 
-.runtime-settings > div {
+#runtime-settings > div {
   display: grid;
   grid-template-columns: 15fr 1fr;
 }
 
-.runtime-settings > div > span {
+#runtime-settings > div > span {
   cursor: pointer;
   text-align: right;
 }
@@ -242,21 +243,21 @@ main > article:last-child {
   display: grid;
   grid-template-columns: repeat(3, 3fr 1fr);
 }
-.modal-settings > .pool > h3, .modal-settings > .pool > h4 {
+.modal-settings > .pool > h3 {
   margin: 0 auto;
   display: flex;
   grid-column-start: 1;
   grid-column-end: 7;
 }
 
-.switchsanity-settings > h4 {
+#switchsanity-settings > h4 {
   text-align: center;
 }
-.switchsanity-settings > section {
+#switchsanity-settings > details > section {
   display: grid;
   grid-template-columns: 7fr 1fr;
 }
-.switchsanity-settings > section > img {
+#switchsanity-settings > details > section > img {
   text-align: right;
   margin-left: auto;
 }
@@ -302,24 +303,24 @@ main .grid {
   color: #ff00ff;
 }
 
-.kontract-list .not-available, .kontract-list .available,
-.boss-list .not-available, .boss-list .glitch-logic, .boss-list .logic-break, .boss-list .available {font-size: 1.5em;}
+#kontract-list .not-available, #kontract-list .available,
+#boss-list .not-available, #boss-list .glitch-logic, #boss-list .logic-break, #boss-list .available {font-size: 1.5em;}
 
 .grid > .foolish, div.grid.foolish {
-  color: red;
+  color: #ff0000;
 }
 
 .grid > :not(.checked).woth {
-  color: gold;
+  color: #ffc000;
 }
 
-.full-grid {grid-column: span 6;}
+.full-grid, details {grid-column: span 6;}
 
 .react-tabs__tab--selected {background-color: #ffffff;}
 
 .all-bosses {background-color: #800000;}
 
-.shop-shuffler, .lzr-shuffler, .portal-shuffler, .locked-wrinkly, .slam-shuffler {display: none;}
+.disappear {display: none;}
 
 .gb-check > span:first-child, .bonus-check > span:first-child, .minecart-race-check > span:first-child, .gauntlet-miniboss-check > span:first-child, .kong-check > span:first-child, .shop-check > span:first-child, .kasplat-check > span:first-child, .medal-check > span:first-child, .half-medal-check > span:first-child, .fairy-check > span:first-child, .rainbow-coin-check > span:first-child, .crown-check > span:first-child, .wrinkly-door-check > span:first-child, .boss-check > span:first-child, .melon-crate-check > span:first-child, .pearl-check > span:first-child, .THE-BEAN > span:first-child, .co-coin-check > span:first-child, .boulder-check > span:first-child, .enemy-check > span:first-child, .breakable-check > span:first-child, .balloon-check > span:first-child {background: no-repeat center left; background-size: 32px; padding-left: 35px;}
 .gb-check > span:first-child {background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAwBQTFRFAAAASDYA//8AWEQAdlgA////ZEoAaVIAmXYAMyUA/94A/+8A//cBjGsApXsA/84A//6J/9YAhGMA//4k//8UqoQA//6ZlWsA/8YAs4wA//53//9X//81//65zpQA/+cAvYwAtYQA//7ZzpwA///rxpQArXsA//+q2JwB//8I3LcA77UAu5QA970AemMA//9KxowA///K//9jxZwA7MoAjWMA1qUA/70Ap5cA3q0A560A770Ay6UA//9C//9r3qUA98YA570ApXMA/84L57UA/to1/us1/tol///31a0A/+1X9NYA/scV3JkU15QG/dgWtngA984A+9l0/sok/70Mv4QAc0oA/9tI760ApI0E55wP97UAxr4Ag2sA/+0TumxL49wA56Ymi3UA//dM/dtW/upp/t4KhloEyYUO0IwF97UN/usl56UA2Zgq3MoE6qUTpqUB/+p3//c7wq8FQywa/9YIglge9+8A/+xI+K0Eakg8+49z9d4B9+cA/ecOmYgA/uyKvXsN/+8I+6+N//cV884O/7cW//dtEFwS56UI/8YI8KUJ7KhA+9ST/syy8K0tk2gf/++59K0V/vdhlm02Y0ce/M428GxZ87hRmmVT0owXXTYv6ckVF5Ezpd5l8rZtlqWNESZW+rgk0JBU77Y3/7UA/cxG9tYK770K/7UId59ZChCCA70K760J/OyY470LlD419/cAmXMN0sqrkExBr4mJ7LUR9MYL6ecCRyZS7cpC/eqr3LcSYWdpQGYuQqG484xQCxTVrXMA/9rIFpxU970+1KGG560ODU+fxpQQe0od3qUI76UAzrIx1qpg57UIuN6qh1CU68YlxHslqokhwohzYKcO7NYV78Y5FV5U3q0LqKI0zrVPVm8I0rUd8//eUjnO77kl8rioQnOcedmB970IyZwLWjalUmfSqXcY26UVnZBTStJCxq3OvYQM1qUIjGsQqWsA9+/G1sM0/8xd/+/n5+f3e18279Yp1rW1/+fWtYwQjNbWhGMIxpQIAAAAY9Ul0AAAAAF0Uk5TAEDm2GYAAAABYktHRACIBR1IAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6gscFzAyGOyZ9AAAAfdJREFUOMtjYKAQ6JgRr9Ymx1qHWLUc2rqW7MQqtnbQJtpg4+2t1sSqrVe45H6eaN9lTEzmI1JtecB81nUcxKnlcXz3lVWdOJMTvA+dY2WVXU6M2uJag0ObgYrNiVEsb22Wq8TKui7LgogkISgv7yqrpBRUKUpYsYsuD0+RgLpsUL43QbUsysqCXDJGAmKpnfyEE5CimpmlsL6dlFc+F0HF4hx8iorCRdJGXr4SBH1YxsHBpyYibCutn8tPUPGWsnRToGIZfel+CXmCimdOmcDHAzL6RidBR8/cEj9BvAZotHSFL0F3VG2YWWYaoykirC+9ZCUho2dXTS1jLwYptkuZRNBoRna2MBagYls7gaNdhIxmZGFhCRPWFJGxUxcIFuQhoJgNqJoXaLS0upJAGxcB1czs7CxCmiIitgIqHmI+BFRzQlULG8mysqq7C/LEEFDNkm4BNNrOkJVVKdyZmwmvs0GqC4ABIgVUrSIQzMUdQ8AlemeB0QhSzapU6I/X5UDVbOxTgKrt1FWAyg1T/eW58almZmZjdxOR0ZeSBSmX9fIRxKuakVmvGJRY7cRkDZXUpbz88cYOM3NYklaLiHC2m61+crJ0ON4CjZmNjY1XR6sUCNLS0kq3E0oobOyxksaenp6W1p5ElO2czGx6SaKiSSwMIwcAAP93XAEGJIGiAAAAAElFTkSuQmCC');}
