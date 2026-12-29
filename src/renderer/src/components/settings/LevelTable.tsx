@@ -22,7 +22,7 @@ const LevelTable = (): JSX.Element => {
   const key3And8Seed = useDonkStore(useShallow((state) => state.winCondition.key3And8)) ? 'all-bosses' : ''
   const key8Seed = useKRoolKontracts('Get Key 8 only') ? 'all-bosses' : ''
   return (
-    <details id="level-section" open>
+    <details id="level-section">
     <summary>Levels, Keys, B. Lockers, and Troff 'n' Scoffs</summary>
       <section id="level-list">
         <section id="level1">

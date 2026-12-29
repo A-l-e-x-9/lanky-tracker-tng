@@ -55,7 +55,7 @@ const kremKapture = useKRoolKontracts('Kremling Kapture') ? '' : 'disappear'
         <TabPanel>
           <HelmChecks />
         </TabPanel>
-        <TabPanel className={`${kremKapture}`}>
+        <TabPanel className={kremKapture}>
           <KKChecks />
         </TabPanel>
       </Tabs>

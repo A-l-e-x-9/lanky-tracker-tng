@@ -71,7 +71,7 @@ const RuntimeSettings: React.FC = () => {
   const wrinklyDoorShuffler = useDonkStore(useShallow((state) => state.settings.lockedWrinklyDoors)) ? '' : 'disappear'
 
   return (
-    <details id="runtime-settings" open>
+    <details id="runtime-settings">
      <summary>Settings <GeneratorSettings /></summary>
       <div>
         <p>Current Galleon Tide:</p>

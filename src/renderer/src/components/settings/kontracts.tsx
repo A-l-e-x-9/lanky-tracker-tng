@@ -133,7 +133,7 @@ const Kontracts = (): JSX.Element => {
 
   if (isKontractSeed) {
   return (
-    <details id="kontract-section" open>
+    <details id="kontract-section">
     <summary>K. Rool's Kontracts</summary>
       <section id="kontract-list">
         <section id="task1">
@@ -244,9 +244,7 @@ const Kontracts = (): JSX.Element => {
     </details>
   )
   } else {
-    return (
-    <></>
-    )
+    return null
   }
 }
 

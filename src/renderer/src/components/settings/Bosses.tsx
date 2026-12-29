@@ -17,7 +17,7 @@ const isBossSeed = useKRoolKontracts('Bosses')
 const isKRoolChallengeSeed = useDonkStore(useShallow((state) => state.winCondition.kRoolChallenge)) 
 const allBosses = (isBossSeed || isKRoolChallengeSeed) ? 'all-bosses' : ''
   return (
-    <details id="boss-section" className={allBosses} open>
+    <details id="boss-section" className={allBosses}>
     <summary>Bosses</summary>
       <section id="boss-list">
         <section id="boss1">
