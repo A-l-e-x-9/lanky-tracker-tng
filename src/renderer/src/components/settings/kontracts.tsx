@@ -28,7 +28,7 @@ import bonusBarrelIcon from '../../assets/images/bonus.png'
 import dkc2BarrelCannon from '../../assets/images/dkc2-arrow-cannon.png'
 import kutOutIcon from '../../assets/images/kutout.png'
 
-const Kontracts = (): JSX.Element => {
+const Kontracts: React.FC = () => {
   const isKontractSeed = useDonkStore(useShallow((state) => state.winCondition.kontracts))
   const setTaskCount = useDonkStore(useShallow((state) => state.setTaskCount))
   const [task1, task2, task3, task4, task5, task6, task7, task8] = useDonkStore(useShallow((state) => [state.task1, state.task2, state.task3, state.task4, state.task5, state.task6, state.task7, state.task8]))
