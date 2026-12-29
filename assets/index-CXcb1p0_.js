@@ -59154,7 +59154,7 @@ const Checklist = () => {
     /* @__PURE__ */ jsxRuntimeExports.jsx(TabPanel, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(CavesChecks, {}) }),
     /* @__PURE__ */ jsxRuntimeExports.jsx(TabPanel, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(CastleChecks, {}) }),
     /* @__PURE__ */ jsxRuntimeExports.jsx(TabPanel, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(HelmChecks, {}) }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(TabPanel, { className: `${kremKapture}`, children: /* @__PURE__ */ jsxRuntimeExports.jsx(KKChecks, {}) })
+    /* @__PURE__ */ jsxRuntimeExports.jsx(TabPanel, { className: kremKapture, children: /* @__PURE__ */ jsxRuntimeExports.jsx(KKChecks, {}) })
   ] }) });
 };
 const CountSelector = (props) => {
@@ -60236,7 +60236,7 @@ const Bosses = () => {
   const isBossSeed = useKRoolKontracts("Bosses");
   const isKRoolChallengeSeed = useDonkStore(useShallow((state) => state.winCondition.kRoolChallenge));
   const allBosses = isBossSeed || isKRoolChallengeSeed ? "all-bosses" : "";
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "boss-section", className: allBosses, open: true, children: [
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "boss-section", className: allBosses, children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Bosses" }),
     /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "boss-list", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "boss1", children: [
@@ -60400,7 +60400,7 @@ const LevelTable = () => {
   const [setBLocker, setTroffAndScoff] = useDonkStore(useShallow((state) => [state.setBLocker, state.setTroffAndScoff]));
   const key3And8Seed = useDonkStore(useShallow((state) => state.winCondition.key3And8)) ? "all-bosses" : "";
   const key8Seed = useKRoolKontracts("Get Key 8 only") ? "all-bosses" : "";
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "level-section", open: true, children: [
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "level-section", children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Levels, Keys, B. Lockers, and Troff 'n' Scoffs" }),
     /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "level-list", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "level1", children: [
@@ -64201,7 +64201,7 @@ const RuntimeSettings = () => {
   const lzrShuffler = useDonkStore(useShallow((state) => state.settings.shuffleLoadingZones)) ? "" : "disappear";
   const slamShuffler = useDonkStore(useShallow((state) => state.settings.progressiveSlams)) ? "" : "disappear";
   const wrinklyDoorShuffler = useDonkStore(useShallow((state) => state.settings.lockedWrinklyDoors)) ? "" : "disappear";
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "runtime-settings", open: true, children: [
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "runtime-settings", children: [
     /* @__PURE__ */ jsxRuntimeExports.jsxs("summary", { children: [
       "Settings ",
       /* @__PURE__ */ jsxRuntimeExports.jsx(GeneratorSettings, {})
@@ -64277,9 +64277,9 @@ const SwitchsanitySelector = () => {
   const [switches] = useDonkStore(useShallow((state) => [state.switchsanitySwitches]));
   const isSwitchsanity = useIsSwitchsanity();
   if (isSwitchsanity) {
-    return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "switchsanity-settings", open: true, children: [
+    return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "switchsanity-settings", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Switchsanity" }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { open: true, children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Isles:" }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To activate the Diddy Barrel in Isles:" }),
@@ -64358,7 +64358,7 @@ const SwitchsanitySelector = () => {
           )
         ] })
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { open: true, children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Japes:" }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open Diddy's early tunnel:" }),
@@ -64380,7 +64380,7 @@ const SwitchsanitySelector = () => {
           /* @__PURE__ */ jsxRuntimeExports.jsx(SwitchsanitySwitch, { currValue: switches.japesRambi, storeKey: "japesRambi", images: allGun })
         ] })
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { open: true, children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Aztec:" }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To get DK's Kasplat:" }),
@@ -64424,7 +64424,7 @@ const SwitchsanitySelector = () => {
           )
         ] })
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { open: true, children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Factory:" }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reveal the Dark Room:" }),
@@ -64456,7 +64456,7 @@ const SwitchsanitySelector = () => {
           )
         ] })
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { open: true, children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Galleon:" }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To open Lighthouse Area:" }),
@@ -64488,7 +64488,7 @@ const SwitchsanitySelector = () => {
           )
         ] })
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { open: true, children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Forest:" }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "First switch to open Area 2:" }),
@@ -64506,7 +64506,7 @@ const SwitchsanitySelector = () => {
           )
         ] })
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { open: true, children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Caves:" }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "To reach the Gone room at the start:" }),
@@ -64812,7 +64812,7 @@ const Kontracts = () => {
     }
   }
   if (isKontractSeed) {
-    return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "kontract-section", open: true, children: [
+    return /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { id: "kontract-section", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "K. Rool's Kontracts" }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "kontract-list", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { id: "task1", children: [
@@ -64946,7 +64946,7 @@ const Kontracts = () => {
       ] })
     ] });
   } else {
-    return /* @__PURE__ */ jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment, {});
+    return null;
   }
 };
 const App = () => {
