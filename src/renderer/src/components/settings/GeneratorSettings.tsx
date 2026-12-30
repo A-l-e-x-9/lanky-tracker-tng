@@ -84,8 +84,8 @@ const GeneratorSettings: React.FC = () => {
         <section className="modal-settings">
         <h2>Tracker Settings</h2>
           <section className="pool">
-            <h3>Items in Pool</h3>
-            <>
+          <details>
+            <summary>Items in Pool</summary>
               <p>Golden Bananas?</p>
               <SimpleIcon
                 imgUrl={gbIcon}
@@ -278,9 +278,9 @@ const GeneratorSettings: React.FC = () => {
                 prefix="settings"
                 updateItem={setSetting}
               />
-            </>
-            <h3>Consumable Settings</h3>
-            <>
+            </details>
+            <details>
+            <summary>Consumable Settings</summary>
               <p>Medals needed for Jetpac?</p>
               <CountSelector
                 imgUrl={bananaMedalIcon}
@@ -321,10 +321,10 @@ const GeneratorSettings: React.FC = () => {
                 setCount={setSetting}
                 maxValue={100}
               />
-            </>
-            <h3>Win Condition</h3>
+            </details>
+            <details>
+            <summary>Win Condition</summary>
             <p className="full-grid">If "K. Rool's Challenge" is selected, the "K. Rool" portion of this tracker will be forced on regardless of whether or not you turned it off.</p>
-            <>
               <p>Get Keys 3 and 8</p>
               <SimpleRadioIcon
                 imgUrl={keyIcon}
@@ -353,9 +353,9 @@ const GeneratorSettings: React.FC = () => {
             <p></p>
             <p>Do you also have to fight K. Rool this seed?</p>
             <CheckIcon storeKey="hideKRool" prefix="ui" updateItem={setUi} />
-            </>
-            <h3>World Settings</h3>
-            <>
+            </details>
+            <details>
+            <summary>World Settings</summary>
               <p>Bananaports Active?</p>
               <BananaportSelector />
               <p>Switchsanity On?</p>
@@ -450,9 +450,9 @@ const GeneratorSettings: React.FC = () => {
                 prefix="settings"
                 updateItem={setSetting}
               />
-            </>
-            <h3>Location Shuffle Settings</h3>
-            <>
+            </details>
+            <details>
+            <summary>Location Shuffle Settings</summary>
               <p>Battle Arenas?</p>
               <SimpleIcon
                 imgUrl={crownIcon}
@@ -517,9 +517,9 @@ const GeneratorSettings: React.FC = () => {
                 prefix="settings"
                 updateItem={setSetting}
               />
-          </>
-            <h3>Fast Barrier Settings</h3>
-            <>
+          </details>
+          <details>
+            <summary>Fast Barrier Settings</summary>
               <p>Japes Tunnel Gates?</p>
               <SimpleIcon
                 imgUrl={coconutIcon}
@@ -672,9 +672,9 @@ const GeneratorSettings: React.FC = () => {
                 prefix="removeBarriers"
                 updateItem={setBarrier}
               />
-            </>
-            <h3>Fast Check Settings</h3>
-            <>
+            </details>
+            <details>
+            <summary>Fast Check Settings</summary>
               <p>Fast Factory Arcade?</p>
               <SimpleIcon
                 imgUrl={dkPadIcon}
@@ -692,16 +692,16 @@ const GeneratorSettings: React.FC = () => {
                 setCount={setFastCheck}
                 maxValue={5} //I don't currently know if the Randomizer allows the Mermaid to demand more than five Pearls if you allotted more with the Item Count Modifier as I usually set my seeds to require zero Pearls in this case; not currently increasing this cap
               />
-            </>
-            <h3>UI Settings</h3>
-            <>
+            </details>
+            <details>
+            <summary>UI Settings</summary>
               <p>Group by Regions?</p>
               <CheckIcon storeKey="groupByRegion" prefix="ui" updateItem={setUi} />
               <p>Hide unavailable checks?</p>
               <CheckIcon storeKey="hideRed" prefix="ui" updateItem={setUi} />
               <p>Hide logic-breaking checks?</p>
               <CheckIcon storeKey="hideYellow" prefix="ui" updateItem={setUi} />
-            </>
+            </details>
           </section>
         </section>
       </Modal>
