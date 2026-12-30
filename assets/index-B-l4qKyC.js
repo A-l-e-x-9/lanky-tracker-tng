@@ -60894,8 +60894,8 @@ const GeneratorSettings = () => {
         children: /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "modal-settings", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { children: "Tracker Settings" }),
           /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "pool", children: [
-            /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "Items in Pool" }),
-            /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Items in Pool" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Golden Bananas?" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 SimpleIcon,
@@ -61161,8 +61161,8 @@ const GeneratorSettings = () => {
                 }
               )
             ] }),
-            /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "Consumable Settings" }),
-            /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Consumable Settings" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Medals needed for Jetpac?" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 CountSelector,
@@ -61216,9 +61216,9 @@ const GeneratorSettings = () => {
                 }
               )
             ] }),
-            /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "Win Condition" }),
-            /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "full-grid", children: `If "K. Rool's Challenge" is selected, the "K. Rool" portion of this tracker will be forced on regardless of whether or not you turned it off.` }),
-            /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Win Condition" }),
+              /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "full-grid", children: `If "K. Rool's Challenge" is selected, the "K. Rool" portion of this tracker will be forced on regardless of whether or not you turned it off.` }),
               /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Get Keys 3 and 8" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 SimpleRadioIcon,
@@ -61257,8 +61257,8 @@ const GeneratorSettings = () => {
               /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Do you also have to fight K. Rool this seed?" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx(CheckIcon, { storeKey: "hideKRool", prefix: "ui", updateItem: setUi })
             ] }),
-            /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "World Settings" }),
-            /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "World Settings" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Bananaports Active?" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx(BananaportSelector, {}),
               /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Switchsanity On?" }),
@@ -61387,8 +61387,8 @@ const GeneratorSettings = () => {
                 }
               )
             ] }),
-            /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "Location Shuffle Settings" }),
-            /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Location Shuffle Settings" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Battle Arenas?" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 SimpleIcon,
@@ -61478,8 +61478,8 @@ const GeneratorSettings = () => {
                 }
               )
             ] }),
-            /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "Fast Barrier Settings" }),
-            /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Fast Barrier Settings" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Japes Tunnel Gates?" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 SimpleIcon,
@@ -61690,8 +61690,8 @@ const GeneratorSettings = () => {
                 }
               )
             ] }),
-            /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "Fast Check Settings" }),
-            /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "Fast Check Settings" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Fast Factory Arcade?" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 SimpleIcon,
@@ -61716,8 +61716,8 @@ const GeneratorSettings = () => {
                 }
               )
             ] }),
-            /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { children: "UI Settings" }),
-            /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: "UI Settings" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Group by Regions?" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx(CheckIcon, { storeKey: "groupByRegion", prefix: "ui", updateItem: setUi }),
               /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "Hide unavailable checks?" }),

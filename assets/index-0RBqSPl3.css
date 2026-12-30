@@ -239,7 +239,7 @@ main > article:last-child {
   text-align: right;
 }
 
-.modal-settings > .pool {
+.modal-settings > .pool, .modal-settings > .pool > details[open]::details-content {
   display: grid;
   grid-template-columns: repeat(3, 3fr 1fr);
 }
@@ -314,7 +314,7 @@ main .grid {
   color: #ffc000;
 }
 
-.full-grid, details {grid-column: span 6;}
+.full-grid, .modal-settings > .pool > details {grid-column: span 6;}
 
 .react-tabs__tab--selected {background-color: #ffffff;}
 
