@@ -16304,11 +16304,12 @@ const useGeneralThing$2 = () => {
 };
 const useArena$1 = () => {
   const top = useForestMushroomTop();
+  const frontMillStart = useFrontMillEscape();
   const anyKong = useAnyKong();
   const night = useForestNight() && useNightSwitch();
   return {
-    in: top.in && night.in && anyKong,
-    out: top.out && anyKong
+    in: frontMillStart.in && top.in && night.in && anyKong,
+    out: frontMillStart.out && top.out && anyKong
     //In logic: climbing the ladder down. Out of logic: jumping off the top and curling back.
   };
 };
@@ -16376,11 +16377,12 @@ const useNightKasplat = () => {
   const inStage = useForestMushroomTop();
   const anyKong = useAnyKong();
   const DKPortal = useShroomLevel2Portal();
+  const evilDKPortal = useFrontMillEscape();
   const hasVines = useVine();
   const isNight = useForestNight() && useNightSwitch();
   return {
-    in: (inStage.in || DKPortal && hasVines && isNight) && anyKong,
-    out: (inStage.out || DKPortal) && anyKong
+    in: (inStage.in && evilDKPortal.in || DKPortal && hasVines && isNight) && anyKong,
+    out: (inStage.out && evilDKPortal.out || DKPortal) && anyKong
   };
 };
 const useMushInteriorKasplat = () => {
@@ -16406,9 +16408,10 @@ const useMushExteriorKasplat = () => {
   const isHinaKagiyama = useTwirl();
   const hasChunky = useChunky();
   const DKPortal = useShroomLevel2Portal();
+  const evilDKPortal = useFrontMillEscape();
   return {
-    in: inStage.in && (hasClimbing || DKPortal),
-    out: inStage.out && (hasJetbarrel || hasAllBananaports || (isHinaKagiyama || hasChunky))
+    in: inStage.in && evilDKPortal.in && (hasClimbing || DKPortal),
+    out: inStage.out && evilDKPortal.out && (hasJetbarrel || hasAllBananaports || (isHinaKagiyama || hasChunky))
   };
 };
 const useMillFrontKegs = () => {
@@ -48161,6 +48164,7 @@ const Shuffled$H = () => {
 const Area2Kasplats = () => useShuffleKasplats() ? /* @__PURE__ */ jsxRuntimeExports.jsx(Shuffled$H, {}) : null;
 const ShopLocations$2 = () => {
   const inStage = usePlayForest();
+  const frontMill = useFrontMillEscape();
   const beanstalk = useForestBean();
   const day = useForestDay() && useDaySwitch();
   const hasCranky = useCranky();
@@ -48177,8 +48181,8 @@ const ShopLocations$2 = () => {
         baseName: "Forest Cranky",
         level: "Fungi Forest",
         region: crankyFunky ? "Forest Area 2" : crankySnide ? "Forest Area 1" : "Forest Area 3",
-        inLogic: hasCranky && (crankyFunky ? beanstalk.in : crankySnide ? day.in : inStage.in),
-        outLogic: hasCranky && (crankyFunky ? beanstalk.out : crankySnide ? day.out : inStage.out)
+        inLogic: hasCranky && (crankyFunky ? beanstalk.in : crankySnide ? day.in : inStage.in && frontMill.in),
+        outLogic: hasCranky && (crankyFunky ? beanstalk.out : crankySnide ? day.out : inStage.out && frontMill.out)
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -48188,8 +48192,8 @@ const ShopLocations$2 = () => {
         baseName: "Forest Funky",
         level: "Fungi Forest",
         region: funkyCranky ? "Forest Area 3" : funkySnide ? "Forest Area 1" : "Forest Area 2",
-        inLogic: hasFunky && (funkyCranky ? inStage.in : funkySnide ? day.in : beanstalk.in),
-        outLogic: hasFunky && (funkyCranky ? inStage.out : funkySnide ? day.out : beanstalk.out)
+        inLogic: hasFunky && (funkyCranky ? inStage.in && frontMill.in : funkySnide ? day.in : beanstalk.in),
+        outLogic: hasFunky && (funkyCranky ? inStage.out && frontMill.out : funkySnide ? day.out : beanstalk.out)
       }
     ),
     /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -48199,8 +48203,8 @@ const ShopLocations$2 = () => {
         baseName: "Turn in Forest Blueprint for",
         level: "Fungi Forest",
         region: snideCranky ? "Forest Area 3" : snideFunky ? "Forest Area 2" : "Forest Area 1",
-        inLogic: hasSnide && (snideCranky ? inStage.in : snideFunky ? beanstalk.in : day.in),
-        outLogic: hasSnide && (snideCranky ? inStage.out : snideFunky ? beanstalk.out : day.out)
+        inLogic: hasSnide && (snideCranky ? inStage.in && frontMill.in : snideFunky ? beanstalk.in : day.in),
+        outLogic: hasSnide && (snideCranky ? inStage.out && frontMill.out : snideFunky ? beanstalk.out : day.out)
       }
     )
   ] });
