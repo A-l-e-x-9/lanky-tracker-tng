@@ -548,11 +548,12 @@ export const useGeneralThing = (): LogicBool => {
 
 export const useArena = (): LogicBool => {
   const top = useForestMushroomTop()
+  const frontMillStart = useFrontMillEscape()
   const anyKong = useAnyKong()
   const night = useForestNight() && useNightSwitch()
   return {
-    in: top.in && night.in && anyKong,
-    out: top.out && anyKong //In logic: climbing the ladder down. Out of logic: jumping off the top and curling back.
+    in: frontMillStart.in && top.in && night.in && anyKong,
+    out: frontMillStart.out && top.out && anyKong //In logic: climbing the ladder down. Out of logic: jumping off the top and curling back.
   }
 }
 
@@ -627,11 +628,12 @@ export const useNightKasplat = (): LogicBool => {
   const inStage = useForestMushroomTop()
   const anyKong = useAnyKong()
   const DKPortal = useShroomLevel2Portal()
+  const evilDKPortal = useFrontMillEscape()
   const hasVines = useVine()
   const isNight = useForestNight() && useNightSwitch()
   return {
-    in: (inStage.in || (DKPortal && hasVines && isNight)) && anyKong,
-    out: (inStage.out || DKPortal) && anyKong
+    in: ((inStage.in && evilDKPortal.in) || (DKPortal && hasVines && isNight)) && anyKong,
+    out: ((inStage.out && evilDKPortal.out) || DKPortal) && anyKong
   }
 }
 
@@ -659,9 +661,10 @@ export const useMushExteriorKasplat = (): LogicBool => {
   const isHinaKagiyama = useTwirl()
   const hasChunky = useChunky()
   const DKPortal = useShroomLevel2Portal()
+  const evilDKPortal = useFrontMillEscape()
   return {
-    in: inStage.in && (hasClimbing || DKPortal),
-    out: inStage.out && ((hasJetbarrel || hasAllBananaports) || (isHinaKagiyama || hasChunky))
+    in: inStage.in && evilDKPortal.in && (hasClimbing || DKPortal),
+    out: inStage.out && evilDKPortal.out && ((hasJetbarrel || hasAllBananaports) || (isHinaKagiyama || hasChunky))
   }
 }
 
