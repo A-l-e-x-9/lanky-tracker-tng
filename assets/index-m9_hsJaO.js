@@ -16830,7 +16830,7 @@ const useChunkyMedalInLogic$2 = () => {
   if (!kong) {
     return 0;
   }
-  if (!canGetOutOfFrontMill) {
+  if (!canGetOutOfFrontMill.in) {
     return 0;
   }
   if (shuffleBananas) {
@@ -16861,7 +16861,7 @@ const useChunkyMedalOutLogic$2 = () => {
   if (!kong) {
     return 0;
   }
-  if (!canGetOutOfFrontMill) {
+  if (!canGetOutOfFrontMill.out) {
     return 0;
   }
   if (shuffleBananas) {
