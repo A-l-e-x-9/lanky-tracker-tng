@@ -55,7 +55,7 @@ export const useChunkyMedalInLogic = (): number => {
   if (!kong) {
     return 0
   }
-  if (!canGetOutOfFrontMill) {
+  if (!canGetOutOfFrontMill.in) {
     return 0 //Bizarre ALEX EDIT to address an edge case of getting a DK Portal in the Front Mill and not having Day (with Time of Day in the rotation) or Back Mill access to get out
   }
   if (shuffleBananas) {
@@ -90,7 +90,7 @@ export const useChunkyMedalOutLogic = (): number => {
   if (!kong) {
     return 0
   }
-  if (!canGetOutOfFrontMill) {
+  if (!canGetOutOfFrontMill.out) {
     return 0 //Bizarre ALEX EDIT to address an edge case of getting a DK Portal in the Front Mill and not having Day (with Time of Day in the rotation) or Back Mill access to get out
   }
   if (shuffleBananas) {
