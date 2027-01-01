@@ -16432,8 +16432,8 @@ const useDkMedalCommonLogic$2 = () => {
 const useDkMedalInLogic$2 = () => {
   const inStage = usePlayForest();
   const canSlam = useSlamForest();
-  const day = useForestDay();
-  const night = useForestNight();
+  const day = useForestDay() && useDaySwitch();
+  const night = useForestNight() && useNightSwitch();
   const slam = useSlam();
   const kong = useAnyKong();
   const gun = useCoconut();
@@ -16471,8 +16471,8 @@ const useDkMedalInLogic$2 = () => {
 const useDkMedalOutLogic$2 = () => {
   const inStage = usePlayForest();
   const canSlam = useSlamForest();
-  const day = useForestDay();
-  const night = useForestNight();
+  const day = useForestDay() && useDaySwitch();
+  const night = useForestNight() && useDaySwitch();
   const slam = useSlam();
   const kong = useAnyKong();
   const gun = useCoconut();
@@ -16522,8 +16522,8 @@ const useDiddyMedalCommonLogic$2 = () => {
 const useDiddyMedalInLogic$2 = () => {
   const inStage = usePlayForest();
   const canSlam = useSlamForest();
-  const day = useForestDay();
-  const night = useForestNight();
+  const day = useForestDay() && useDaySwitch();
+  const night = useForestNight() && useNightSwitch();
   const kong = useAnyKong();
   const gun = usePeanut();
   const music = useGuitar();
@@ -16558,8 +16558,8 @@ const useDiddyMedalInLogic$2 = () => {
 const useDiddyMedalOutLogic$2 = () => {
   const inStage = usePlayForest();
   const canSlam = useSlamForest();
-  const day = useForestDay();
-  const night = useForestNight();
+  const day = useForestDay() && useDaySwitch();
+  const night = useForestNight() && useNightSwitch();
   const grab = useHighGrab();
   const kong = useAnyKong();
   const gun = usePeanut();
@@ -16792,8 +16792,8 @@ const useChunkyMedalCommonLogic = () => {
 };
 const useChunkyMedalInLogic$2 = () => {
   const inStage = usePlayForest();
-  const day = useForestDay();
-  const night = useForestNight();
+  const day = useForestDay() && useDaySwitch();
+  const night = useForestNight() && useNightSwitch();
   const top = useForestMushroomTop();
   const kong = useAnyKong();
   const move = usePunch();
@@ -16819,8 +16819,8 @@ const useChunkyMedalInLogic$2 = () => {
 };
 const useChunkyMedalOutLogic$2 = () => {
   const inStage = usePlayForest();
-  const day = useForestDay();
-  const night = useForestNight();
+  const day = useForestDay() && useDaySwitch();
+  const night = useForestNight() && useNightSwitch();
   const top = useForestMushroomTop();
   const kong = useAnyKong();
   const move = usePunch();
