@@ -1,6 +1,6 @@
 import { useCharge, useClimbing, useAnyKong, useDive, useHighGrab, usePeanut } from '@renderer/hooks/kongs'
 import { useShuffleColoredBananas, useBananaportAll } from '@renderer/hooks/settings'
-import { useJapesKongGates, useJapesRambi, useJapesSideArea, usePlayJapes, useSlamJapes, usePortalNearDiddy } from '..'
+import { useJapesKongGates, useJapesRambi, useJapesSideArea, usePlayJapes, useSlamJapes, usePortalNearDiddy, useDiddyMinePortal } from '..'
 
 const useDiddyMedalCommonLogic = (): number => {
   const haveRambiCage = useJapesRambi()
@@ -12,6 +12,7 @@ const useDiddyMedalCommonLogic = (): number => {
   const climbing = useClimbing()
   const bananaport = useBananaportAll()
   const DKPortal = usePortalNearDiddy()
+  const DKPortal2 = useDiddyMinePortal()
 
   let bananas = 5 // start (5)
   if (climbing) {
@@ -26,8 +27,8 @@ const useDiddyMedalCommonLogic = (): number => {
   if ((sideArea.in || sideArea.out) && gun) {
     bananas += 10 // initial side tunnel (normally peanut locked)
   }
-  if (gun && (climbing || bananaport || DKPortal)) {
-    bananas += 20 // balloon on top of mountain (10), free bananas in mines (10)
+  if (gun && (climbing || bananaport || DKPortal || DKPortal2)) {
+    bananas += 10 // balloon on top of mountain (10), free bananas in mines (10)
     if (canSlam) {
       bananas += 15 // conveyor belt + balloon nearby (15)
     }
