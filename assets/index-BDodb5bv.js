@@ -16533,11 +16533,18 @@ const useDiddyMedalInLogic$2 = () => {
   const music = useGuitar();
   const pad = useSpring();
   const shuffleBananas = useShuffleColoredBananas();
+  const hasDaySwitch = useDaySwitch();
+  const DKPortal = useFrontMillPortal();
+  const hasMiniMonkey = useMini();
+  const hasFalconPunch = usePunch();
   let bananas = useDiddyMedalCommonLogic$2();
   if (!inStage.in) {
     return 0;
   }
   if (!kong) {
+    return 0;
+  }
+  if (DKPortal && !hasDaySwitch.in && (!hasMiniMonkey && !hasFalconPunch)) {
     return 0;
   }
   if (shuffleBananas) {
@@ -16569,11 +16576,18 @@ const useDiddyMedalOutLogic$2 = () => {
   const gun = usePeanut();
   const pad = useSpring();
   const shuffleBananas = useShuffleColoredBananas();
+  const hasDaySwitch = useDaySwitch();
+  const DKPortal = useFrontMillPortal();
+  const hasMiniMonkey = useMini();
+  const hasFalconPunch = usePunch();
   let bananas = useDiddyMedalCommonLogic$2();
   if (!inStage.out) {
     return 0;
   }
   if (!kong) {
+    return 0;
+  }
+  if (DKPortal && !hasDaySwitch.out && (!hasMiniMonkey && !hasFalconPunch)) {
     return 0;
   }
   if (shuffleBananas) {
@@ -16803,11 +16817,17 @@ const useChunkyMedalInLogic$2 = () => {
   const move = usePunch();
   const vine = useVine();
   const shuffleBananas = useShuffleColoredBananas();
+  const hasDaySwitch = useDaySwitch();
+  const DKPortal = useFrontMillPortal();
+  const hasMiniMonkey = useMini();
   let bananas = useChunkyMedalCommonLogic();
   if (!inStage.in) {
     return 0;
   }
   if (!kong) {
+    return 0;
+  }
+  if (DKPortal && !hasDaySwitch.in && (!hasMiniMonkey && !move)) {
     return 0;
   }
   if (shuffleBananas) {
@@ -16830,11 +16850,17 @@ const useChunkyMedalOutLogic$2 = () => {
   const move = usePunch();
   const vine = useVine();
   const shuffleBananas = useShuffleColoredBananas();
+  const hasDaySwitch = useDaySwitch();
+  const DKPortal = useFrontMillPortal();
+  const hasMiniMonkey = useMini();
   let bananas = useChunkyMedalCommonLogic();
   if (!inStage.out) {
     return 0;
   }
   if (!kong) {
+    return 0;
+  }
+  if (DKPortal && !hasDaySwitch.out && (!hasMiniMonkey && !move)) {
     return 0;
   }
   if (shuffleBananas) {
