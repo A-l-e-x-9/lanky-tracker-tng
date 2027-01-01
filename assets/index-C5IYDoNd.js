@@ -15996,6 +15996,17 @@ const useNightSwitch = () => {
     };
   }
 };
+const useFrontMillEscape = () => {
+  const DKPortal = useFrontMillPortal();
+  const hasDay = useForestDay() && useDaySwitch();
+  const hasMiniMonkey = useMini();
+  const hasFalconPunch = usePunch();
+  return {
+    in: DKPortal && (hasDay.in || hasMiniMonkey && hasFalconPunch),
+    //The latter two are to access Back Mill and get out that way.
+    out: DKPortal && (hasDay.out || hasMiniMonkey && hasFalconPunch)
+  };
+};
 const useForestSpiderBoss = () => {
   const night = useForestNight() && useNightSwitch();
   const mini = useMini();
@@ -16533,10 +16544,7 @@ const useDiddyMedalInLogic$2 = () => {
   const music = useGuitar();
   const pad = useSpring();
   const shuffleBananas = useShuffleColoredBananas();
-  const hasDaySwitch = useDaySwitch();
-  const DKPortal = useFrontMillPortal();
-  const hasMiniMonkey = useMini();
-  const hasFalconPunch = usePunch();
+  const canGetOutOfFrontMill = useFrontMillEscape();
   let bananas = useDiddyMedalCommonLogic$2();
   if (!inStage.in) {
     return 0;
@@ -16544,7 +16552,7 @@ const useDiddyMedalInLogic$2 = () => {
   if (!kong) {
     return 0;
   }
-  if (DKPortal && !hasDaySwitch.in && (!hasMiniMonkey && !hasFalconPunch)) {
+  if (!canGetOutOfFrontMill.in) {
     return 0;
   }
   if (shuffleBananas) {
@@ -16576,10 +16584,7 @@ const useDiddyMedalOutLogic$2 = () => {
   const gun = usePeanut();
   const pad = useSpring();
   const shuffleBananas = useShuffleColoredBananas();
-  const hasDaySwitch = useDaySwitch();
-  const DKPortal = useFrontMillPortal();
-  const hasMiniMonkey = useMini();
-  const hasFalconPunch = usePunch();
+  const canGetOutOfFrontMill = useFrontMillEscape();
   let bananas = useDiddyMedalCommonLogic$2();
   if (!inStage.out) {
     return 0;
@@ -16587,7 +16592,7 @@ const useDiddyMedalOutLogic$2 = () => {
   if (!kong) {
     return 0;
   }
-  if (DKPortal && !hasDaySwitch.out && (!hasMiniMonkey && !hasFalconPunch)) {
+  if (!canGetOutOfFrontMill.out) {
     return 0;
   }
   if (shuffleBananas) {
@@ -16817,9 +16822,7 @@ const useChunkyMedalInLogic$2 = () => {
   const move = usePunch();
   const vine = useVine();
   const shuffleBananas = useShuffleColoredBananas();
-  const hasDaySwitch = useDaySwitch();
-  const DKPortal = useFrontMillPortal();
-  const hasMiniMonkey = useMini();
+  const canGetOutOfFrontMill = useFrontMillEscape();
   let bananas = useChunkyMedalCommonLogic();
   if (!inStage.in) {
     return 0;
@@ -16827,7 +16830,7 @@ const useChunkyMedalInLogic$2 = () => {
   if (!kong) {
     return 0;
   }
-  if (DKPortal && !hasDaySwitch.in && (!hasMiniMonkey && !move)) {
+  if (!canGetOutOfFrontMill) {
     return 0;
   }
   if (shuffleBananas) {
@@ -16850,9 +16853,7 @@ const useChunkyMedalOutLogic$2 = () => {
   const move = usePunch();
   const vine = useVine();
   const shuffleBananas = useShuffleColoredBananas();
-  const hasDaySwitch = useDaySwitch();
-  const DKPortal = useFrontMillPortal();
-  const hasMiniMonkey = useMini();
+  const canGetOutOfFrontMill = useFrontMillEscape();
   let bananas = useChunkyMedalCommonLogic();
   if (!inStage.out) {
     return 0;
@@ -16860,7 +16861,7 @@ const useChunkyMedalOutLogic$2 = () => {
   if (!kong) {
     return 0;
   }
-  if (DKPortal && !hasDaySwitch.out && (!hasMiniMonkey && !move)) {
+  if (!canGetOutOfFrontMill) {
     return 0;
   }
   if (shuffleBananas) {
