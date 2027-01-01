@@ -31,6 +31,7 @@
         case 5:
           getBody.id = "cranky-tracker"
           titleBar.innerHTML = "<header><h1>Cranky Tracker</h1><h2>The First Generation</h2><p id='tip'></p></header>"
+          break
         case 4:
           getBody.id = "chunky-tracker"
           titleBar.innerHTML = "<header><h1>Chunky Tracker</h1><h2>The Dead Generation</h2><p id='tip'></p></header>"
