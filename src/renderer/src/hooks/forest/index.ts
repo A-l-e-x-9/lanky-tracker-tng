@@ -183,9 +183,16 @@ export const useFrontMillEscape = (): LogicBool => {
   const hasDay = useForestDay() && useDaySwitch()
   const hasMiniMonkey = useMini()
   const hasFalconPunch = usePunch()
-  return {
-    in: DKPortal && (hasDay.in || (hasMiniMonkey && hasFalconPunch)), //The latter two are to access Back Mill and get out that way.
-    out: DKPortal && (hasDay.out || (hasMiniMonkey && hasFalconPunch))
+  if (DKPortal) {
+    return {
+      in: hasDay.in || (hasMiniMonkey && hasFalconPunch), //The latter two are to access Back Mill and get out that way.
+      out: hasDay.out || (hasMiniMonkey && hasFalconPunch)
+    }
+  } else {
+    return {
+      in: true,
+      out: true //If we don't have the Front Mill Portal, no need to bother running this routine
+    }
   }
 }
 
@@ -559,9 +566,10 @@ export const useBeanDirt = (): LogicBool => {
 
 export const useGeneralDirt = (): LogicBool => {
   const inStage = usePlayForest()
+  const frontMillPortal = useFrontMillEscape()
   return {
-    in: useShockwave() && inStage.in,
-    out: useShockwave() && inStage.out
+    in: useShockwave() && inStage.in && frontMillPortal.in,
+    out: useShockwave() && inStage.out && frontMillPortal.out
   }
 }
 
@@ -598,10 +606,11 @@ export const useGeneralFairy = (): LogicBool => {
 export const useBarnKasplat = (): LogicBool => {
   const inStage = usePlayForest()
   const isBreathing = useAnyKong()
+  const frontMill = useFrontMillEscape()
   const night = useForestNight() && useNightSwitch()
   return {
-    in: inStage.in && isBreathing && night.in,
-    out: inStage.out && isBreathing && night.out
+    in: inStage.in && isBreathing && frontMill.in && night.in,
+    out: inStage.out && isBreathing && frontMill.in && night.out
   }
 }
 

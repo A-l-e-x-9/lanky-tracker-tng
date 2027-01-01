@@ -2,13 +2,14 @@ import { useShallow } from 'zustand/react/shallow'
 import useDonkStore from '@renderer/store'
 import ShopGenerator, { SnideGenerator } from '@renderer/components/pools/ShopGenerator'
 import ShopPool from '@renderer/components/pools/Shops'
-import { useForestBean, useForestDay, usePlayForest } from '@renderer/hooks/forest'
+import { useForestBean, useForestDay, useDaySwitch, usePlayForest/*, useFrontMillEscape*/ } from '@renderer/hooks/forest'
 import { useCranky, whatAFunky, useSnide } from '@renderer/hooks/kongs'
 
-const Vanilla: React.FC = () => {
+const ShopLocations: React.FC = () => {
   const inStage = usePlayForest()
+  //const frontMill = useFrontMillEscape()
   const beanstalk = useForestBean()
-  const day = useForestDay()
+  const day = useForestDay() && useDaySwitch()
   const hasCranky = useCranky()
   const hasFunky = whatAFunky()
   const hasSnide = useSnide()
@@ -16,7 +17,7 @@ const Vanilla: React.FC = () => {
   const [funkyCranky, funkySnide] = useDonkStore(useShallow((state) => [state.shuffledForestFunky.forestFunkyCranky, state.shuffledForestFunky.forestFunkySnide]))
   const [snideCranky, snideFunky] = useDonkStore(useShallow((state) => [state.shuffledForestSnide.forestSnideCranky, state.shuffledForestSnide.forestSnideFunky]))
   return (
-    <>
+    <ShopPool>
       <ShopGenerator
         baseId={5110}
         baseName="Forest Cranky"
@@ -41,12 +42,8 @@ const Vanilla: React.FC = () => {
         inLogic={hasSnide && (snideCranky ? inStage.in : snideFunky ? beanstalk.in : day.in)}
         outLogic={hasSnide && (snideCranky ? inStage.out : snideFunky ? beanstalk.out : day.out)}
       />
-    </>
+    </ShopPool>
   )
-}
-
-const ShopLocations: React.FC = () => {
-  return <ShopPool><Vanilla /></ShopPool>
 }
 
 export default ShopLocations
