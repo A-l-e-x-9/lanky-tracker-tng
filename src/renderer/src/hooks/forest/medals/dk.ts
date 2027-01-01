@@ -1,7 +1,9 @@
 import {
   useForestDay,
+  useDaySwitch,
   useForestMushroomTop,
   useForestNight,
+  useNightSwitch,
   usePlayForest,
   useSlamForest
 } from '..'
@@ -33,8 +35,8 @@ const useDkMedalCommonLogic = (): number => {
 export const useDkMedalInLogic = (): number => {
   const inStage = usePlayForest()
   const canSlam = useSlamForest()
-  const day = useForestDay()
-  const night = useForestNight()
+  const day = useForestDay() && useDaySwitch()
+  const night = useForestNight() && useNightSwitch()
   const slam = useSlam()
   const kong = useAnyKong()
   const gun = useCoconut()
@@ -77,8 +79,8 @@ export const useDkMedalInLogic = (): number => {
 export const useDkMedalOutLogic = (): number => {
   const inStage = usePlayForest()
   const canSlam = useSlamForest()
-  const day = useForestDay()
-  const night = useForestNight()
+  const day = useForestDay() && useDaySwitch()
+  const night = useForestNight() && useDaySwitch()
   const slam = useSlam()
   const kong = useAnyKong()
   const gun = useCoconut()

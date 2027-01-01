@@ -9,8 +9,10 @@ import {
 import { useShuffleColoredBananas } from '@renderer/hooks/settings'
 import {
   useForestDay,
+  useDaySwitch,
   useForestMushroomTop,
   useForestNight,
+  useNightSwitch,
   useForestOwl,
   usePlayForest,
   useSlamForest
@@ -37,8 +39,8 @@ const useDiddyMedalCommonLogic = (): number => {
 export const useDiddyMedalInLogic = (): number => {
   const inStage = usePlayForest()
   const canSlam = useSlamForest()
-  const day = useForestDay()
-  const night = useForestNight()
+  const day = useForestDay() && useDaySwitch()
+  const night = useForestNight() && useNightSwitch()
   const kong = useAnyKong()
   const gun = usePeanut()
   const music = useGuitar()
@@ -77,8 +79,8 @@ export const useDiddyMedalInLogic = (): number => {
 export const useDiddyMedalOutLogic = (): number => {
   const inStage = usePlayForest()
   const canSlam = useSlamForest()
-  const day = useForestDay()
-  const night = useForestNight()
+  const day = useForestDay() && useDaySwitch()
+  const night = useForestNight() && useNightSwitch()
   const grab = useHighGrab()
   const kong = useAnyKong()
   const gun = usePeanut()

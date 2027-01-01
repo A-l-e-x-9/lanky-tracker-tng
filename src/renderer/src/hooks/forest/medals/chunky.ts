@@ -3,8 +3,10 @@ import { useShuffleColoredBananas } from '@renderer/hooks/settings'
 import {
   useForestBean,
   useForestDay,
+  useDaySwitch,
   useForestMushroomTop,
   useForestNight,
+  useNightSwitch,
   usePlayForest,
   useSlamForest
 } from '..'
@@ -36,8 +38,8 @@ const useChunkyMedalCommonLogic = (): number => {
 
 export const useChunkyMedalInLogic = (): number => {
   const inStage = usePlayForest()
-  const day = useForestDay()
-  const night = useForestNight()
+  const day = useForestDay() && useDaySwitch()
+  const night = useForestNight() && useNightSwitch()
   const top = useForestMushroomTop()
   const kong = useAnyKong()
   const move = usePunch()
@@ -67,8 +69,8 @@ export const useChunkyMedalInLogic = (): number => {
 
 export const useChunkyMedalOutLogic = (): number => {
   const inStage = usePlayForest()
-  const day = useForestDay()
-  const night = useForestNight()
+  const day = useForestDay() && useDaySwitch()
+  const night = useForestNight() && useNightSwitch()
   const top = useForestMushroomTop()
   const kong = useAnyKong()
   const move = usePunch()
