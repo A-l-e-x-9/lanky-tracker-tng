@@ -16001,11 +16001,19 @@ const useFrontMillEscape = () => {
   const hasDay = useForestDay() && useDaySwitch();
   const hasMiniMonkey = useMini();
   const hasFalconPunch = usePunch();
-  return {
-    in: DKPortal && (hasDay.in || hasMiniMonkey && hasFalconPunch),
-    //The latter two are to access Back Mill and get out that way.
-    out: DKPortal && (hasDay.out || hasMiniMonkey && hasFalconPunch)
-  };
+  if (DKPortal) {
+    return {
+      in: hasDay.in || hasMiniMonkey && hasFalconPunch,
+      //The latter two are to access Back Mill and get out that way.
+      out: hasDay.out || hasMiniMonkey && hasFalconPunch
+    };
+  } else {
+    return {
+      in: true,
+      out: true
+      //If we don't have the Front Mill Portal, no need to bother running this routine
+    };
+  }
 };
 const useForestSpiderBoss = () => {
   const night = useForestNight() && useNightSwitch();
@@ -16313,9 +16321,10 @@ const useBeanDirt = () => {
 };
 const useGeneralDirt$3 = () => {
   const inStage = usePlayForest();
+  const frontMillPortal = useFrontMillEscape();
   return {
-    in: useShockwave() && inStage.in,
-    out: useShockwave() && inStage.out
+    in: useShockwave() && inStage.in && frontMillPortal.in,
+    out: useShockwave() && inStage.out && frontMillPortal.out
   };
 };
 const useBarnFairy = () => {
@@ -16348,10 +16357,11 @@ const useGeneralFairy$3 = () => {
 const useBarnKasplat = () => {
   const inStage = usePlayForest();
   const isBreathing = useAnyKong();
+  const frontMill = useFrontMillEscape();
   const night = useForestNight() && useNightSwitch();
   return {
-    in: inStage.in && isBreathing && night.in,
-    out: inStage.out && isBreathing && night.out
+    in: inStage.in && isBreathing && frontMill.in && night.in,
+    out: inStage.out && isBreathing && frontMill.in && night.out
   };
 };
 const useOwlKasplat = () => {
@@ -19802,8 +19812,8 @@ const ArenaLocations = () => /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeEx
   /* @__PURE__ */ jsxRuntimeExports.jsx(SnideArena, {}),
   /* @__PURE__ */ jsxRuntimeExports.jsx(GoneArena, {})
 ] });
-const Vanilla$8 = () => null;
-const CrateLocations$5 = () => useShuffleCrates() ? null : /* @__PURE__ */ jsxRuntimeExports.jsx(Vanilla$8, {});
+const Vanilla$7 = () => null;
+const CrateLocations$5 = () => useShuffleCrates() ? null : /* @__PURE__ */ jsxRuntimeExports.jsx(Vanilla$7, {});
 const RainbowCoinPool = ({ children }) => usePoolRainbowCoins() ? /* @__PURE__ */ jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment, { children }) : null;
 const AztecRoof = () => {
   const dirt = useAztecDirt();
@@ -20947,7 +20957,7 @@ const SnideGenerator = (props) => {
   });
   return /* @__PURE__ */ jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment, { children });
 };
-const Vanilla$7 = () => {
+const Vanilla$6 = () => {
   const kremAscent = useIslesKremAscent();
   const cranky = useCranky();
   const snide = useSnide();
@@ -21001,7 +21011,7 @@ const Vanilla$7 = () => {
   }
 };
 const ShopLocations$7 = () => {
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(ShopPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(Vanilla$7, {}) });
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(ShopPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(Vanilla$6, {}) });
 };
 const WrinklyPool = ({ children }) => usePoolWrinkly() ? /* @__PURE__ */ jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment, { children }) : null;
 const AztecLobby = () => {
@@ -28351,7 +28361,7 @@ const TinyMedal$6 = () => {
     ) })
   ] });
 };
-const Vanilla$6 = () => {
+const Vanilla$5 = () => {
   const playJapes = usePlayJapes();
   const kongGates = useJapesKongGates();
   const climbing = useClimbing();
@@ -28402,7 +28412,7 @@ const Vanilla$6 = () => {
   ] });
 };
 const ShopLocations$6 = () => {
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(ShopPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(Vanilla$6, {}) });
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(ShopPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(Vanilla$5, {}) });
 };
 const BalloonPool = ({ children }) => usePoolBalloons() ? /* @__PURE__ */ jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment, { children }) : null;
 const TinyHiveBalloon = () => {
@@ -32836,7 +32846,7 @@ const TinyMedal$5 = () => {
     ) })
   ] });
 };
-const Vanilla$5 = () => {
+const Vanilla$4 = () => {
   const aztecFront = useAztecFront();
   const aztecBack = useAztecBack();
   const hasCranky = useCranky();
@@ -32894,7 +32904,7 @@ const Vanilla$5 = () => {
   ] });
 };
 const ShopLocations$5 = () => {
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(ShopPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(Vanilla$5, {}) });
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(ShopPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(Vanilla$4, {}) });
 };
 const CircleVase = () => {
   const hasLogic = useVases();
@@ -37266,7 +37276,7 @@ const TinyMedal$4 = () => {
     ) })
   ] });
 };
-const Vanilla$4 = () => {
+const Vanilla$3 = () => {
   const inStage = usePlayFactory();
   const testing = useFactoryTesting();
   const hasCranky = useCranky();
@@ -37325,7 +37335,7 @@ const Vanilla$4 = () => {
   ] });
 };
 const ShopLocations$4 = () => {
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(ShopPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(Vanilla$4, {}) });
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(ShopPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(Vanilla$3, {}) });
 };
 const TestingBalloons = () => {
   const canReachTesting = useFactoryTesting();
@@ -40922,7 +40932,7 @@ const TinyMedal$3 = () => {
     ) })
   ] });
 };
-const Vanilla$3 = () => {
+const Vanilla$2 = () => {
   const inStage = usePlayGalleon();
   const outskirts = useGalleonOutskirts();
   const lighthouseArea = useGalleonLighthouseArea();
@@ -40984,7 +40994,7 @@ const Vanilla$3 = () => {
   ] });
 };
 const ShopLocations$3 = () => {
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(ShopPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(Vanilla$3, {}) });
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(ShopPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(Vanilla$2, {}) });
 };
 const MiddleChest = () => {
   const falconPunch = useChunkyChestGb();
@@ -48149,17 +48159,17 @@ const Shuffled$H = () => {
   ) });
 };
 const Area2Kasplats = () => useShuffleKasplats() ? /* @__PURE__ */ jsxRuntimeExports.jsx(Shuffled$H, {}) : null;
-const Vanilla$2 = () => {
+const ShopLocations$2 = () => {
   const inStage = usePlayForest();
   const beanstalk = useForestBean();
-  const day = useForestDay();
+  const day = useForestDay() && useDaySwitch();
   const hasCranky = useCranky();
   const hasFunky = whatAFunky();
   const hasSnide = useSnide();
   const [crankyFunky, crankySnide] = useDonkStore(useShallow((state) => [state.shuffledForestCranky.forestCrankyFunky, state.shuffledForestCranky.forestCrankySnide]));
   const [funkyCranky, funkySnide] = useDonkStore(useShallow((state) => [state.shuffledForestFunky.forestFunkyCranky, state.shuffledForestFunky.forestFunkySnide]));
   const [snideCranky, snideFunky] = useDonkStore(useShallow((state) => [state.shuffledForestSnide.forestSnideCranky, state.shuffledForestSnide.forestSnideFunky]));
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(ShopPool, { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx(
       ShopGenerator,
       {
@@ -48194,9 +48204,6 @@ const Vanilla$2 = () => {
       }
     )
   ] });
-};
-const ShopLocations$2 = () => {
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(ShopPool, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(Vanilla$2, {}) });
 };
 const CenterChecks = () => {
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
