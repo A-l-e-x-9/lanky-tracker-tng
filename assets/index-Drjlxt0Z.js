@@ -12901,6 +12901,7 @@ const useDiddyMedalCommonLogic$5 = () => {
   const climbing = useClimbing();
   const bananaport = useBananaportAll();
   const DKPortal = usePortalNearDiddy();
+  const DKPortal2 = useDiddyMinePortal();
   let bananas = 5;
   if (climbing) {
     bananas += 20;
@@ -12914,8 +12915,8 @@ const useDiddyMedalCommonLogic$5 = () => {
   if ((sideArea.in || sideArea.out) && gun) {
     bananas += 10;
   }
-  if (gun && (climbing || bananaport || DKPortal)) {
-    bananas += 20;
+  if (gun && (climbing || bananaport || DKPortal || DKPortal2)) {
+    bananas += 10;
     if (canSlam) {
       bananas += 15;
     }
