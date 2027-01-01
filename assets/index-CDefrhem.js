@@ -12939,6 +12939,7 @@ const useDiddyMedalInLogic$6 = () => {
   const climbing = useClimbing();
   const bananaport = useBananaportAll();
   const DKPortal = usePortalNearDiddy();
+  const DKPortal2 = useDiddyMinePortal();
   let bananas = useDiddyMedalCommonLogic$5();
   if (!inStage.in) {
     return 0;
@@ -12949,7 +12950,7 @@ const useDiddyMedalInLogic$6 = () => {
   if (shuffleBananas) {
     return 100;
   }
-  if ((climbing || bananaport || DKPortal) && gun && canSlam && move) {
+  if (((climbing || bananaport || DKPortal) && gun || DKPortal2) && canSlam && move) {
     bananas += 5;
   }
   return bananas;
@@ -12963,6 +12964,7 @@ const useDiddyMedalOutLogic$6 = () => {
   const climbing = useClimbing();
   const bananaport = useBananaportAll();
   const DKPortal = usePortalNearDiddy();
+  const DKPortal2 = useDiddyMinePortal();
   let bananas = useDiddyMedalCommonLogic$5();
   if (!inStage.out) {
     return 0;
@@ -12973,7 +12975,7 @@ const useDiddyMedalOutLogic$6 = () => {
   if (shuffleBananas) {
     return 100;
   }
-  if ((climbing || bananaport || DKPortal) && gun && highGrab) {
+  if (((climbing || bananaport || DKPortal) && gun || DKPortal2) && highGrab) {
     bananas += 5;
   }
   return bananas;
