@@ -67,7 +67,7 @@ export const useDiddyMedalInLogic = (): number => {
     return 100
   }
 
-  if (((climbing || bananaport || DKPortal) && gun) || DKPortal2) && canSlam && move) {
+  if ((((climbing || bananaport || DKPortal) && gun) || DKPortal2) && canSlam && move) {
     bananas += 5 // by mine cart
   }
 
@@ -96,7 +96,7 @@ export const useDiddyMedalOutLogic = (): number => {
     return 100
   }
 
-  if (((climbing || bananaport || DKPortal) && gun) || DKPortal2) && highGrab) {
+  if ((((climbing || bananaport || DKPortal) && gun) || DKPortal2) && highGrab) {
     bananas += 5 // sequence break
   }
 
