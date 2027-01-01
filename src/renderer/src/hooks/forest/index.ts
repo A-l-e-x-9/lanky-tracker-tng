@@ -647,9 +647,10 @@ export const useMushInteriorKasplat = (): LogicBool => {
   const hasTiny = useTiny()
   const hasDiddy = useDiddy()
   const DKPortal = useShroomLevel2Portal()
+  const evilDKPortal = useFrontMillEscape()
   return {
-    in: inStage.in && (hasClimbing || DKPortal),
-    out: inStage.out && ((hasJetbarrel || hasAllBananaports) || ((isHinaKagiyama || hasChunky) && (hasTiny || hasDiddy)))
+    in: inStage.in && evilDKPortal.in && (hasClimbing || DKPortal),
+    out: inStage.out && evilDKPortal.out && ((hasJetbarrel || hasAllBananaports) || ((isHinaKagiyama || hasChunky) && (hasTiny || hasDiddy)))
   }
 }
 
