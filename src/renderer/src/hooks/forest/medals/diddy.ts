@@ -4,7 +4,9 @@ import {
   useHighGrab,
   usePeanut,
   useRocket,
-  useSpring
+  useSpring,
+  useMini,
+  usePunch
 } from '@renderer/hooks/kongs'
 import { useShuffleColoredBananas } from '@renderer/hooks/settings'
 import {
@@ -15,15 +17,16 @@ import {
   useNightSwitch,
   useForestOwl,
   usePlayForest,
-  useSlamForest
+  useSlamForest,
+  useFrontMillPortal
 } from '..'
 
 const useDiddyMedalCommonLogic = (): number => {
   const top = useForestMushroomTop()
   const owl = useForestOwl()
   const crystal = useRocket()
-
   let bananas = 35 // mushroom bounces (20), warp 4 intro (5), interior kasplat (7), rafters ground (3)
+
   if (top.in || top.out) {
     bananas += 10 // mushroom top
   }
@@ -46,6 +49,10 @@ export const useDiddyMedalInLogic = (): number => {
   const music = useGuitar()
   const pad = useSpring()
   const shuffleBananas = useShuffleColoredBananas()
+  const hasDaySwitch = useDaySwitch()
+  const DKPortal = useFrontMillPortal()
+  const hasMiniMonkey = useMini()
+  const hasFalconPunch = usePunch()
   let bananas = useDiddyMedalCommonLogic()
 
   if (!inStage.in) {
@@ -53,6 +60,9 @@ export const useDiddyMedalInLogic = (): number => {
   }
   if (!kong) {
     return 0
+  }
+  if (DKPortal && !hasDaySwitch.in && (!hasMiniMonkey && !hasFalconPunch)) {
+    return 0 //Bizarre ALEX EDIT to address an edge case of getting a DK Portal in the Front Mill and not having Day (with Time of Day in the rotation) or Back Mill access to get out
   }
   if (shuffleBananas) {
     return 100
@@ -86,6 +96,10 @@ export const useDiddyMedalOutLogic = (): number => {
   const gun = usePeanut()
   const pad = useSpring()
   const shuffleBananas = useShuffleColoredBananas()
+  const hasDaySwitch = useDaySwitch()
+  const DKPortal = useFrontMillPortal()
+  const hasMiniMonkey = useMini()
+  const hasFalconPunch = usePunch()
   let bananas = useDiddyMedalCommonLogic()
 
   if (!inStage.out) {
@@ -93,6 +107,9 @@ export const useDiddyMedalOutLogic = (): number => {
   }
   if (!kong) {
     return 0
+  }
+  if (DKPortal && !hasDaySwitch.out && (!hasMiniMonkey && !hasFalconPunch)) {
+    return 0 //Bizarre ALEX EDIT to address an edge case of getting a DK Portal in the Front Mill and not having Day (with Time of Day in the rotation) or Back Mill access to get out
   }
   if (shuffleBananas) {
     return 100

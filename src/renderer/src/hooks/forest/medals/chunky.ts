@@ -1,4 +1,4 @@
-import { useAnyKong, usePineapple, usePunch, useVine } from '@renderer/hooks/kongs'
+import { useAnyKong, usePineapple, usePunch, useVine, useMini } from '@renderer/hooks/kongs'
 import { useShuffleColoredBananas } from '@renderer/hooks/settings'
 import {
   useForestBean,
@@ -8,7 +8,8 @@ import {
   useForestNight,
   useNightSwitch,
   usePlayForest,
-  useSlamForest
+  useSlamForest,
+  useFrontMillPortal
 } from '..'
 
 const useChunkyMedalCommonLogic = (): number => {
@@ -45,6 +46,9 @@ export const useChunkyMedalInLogic = (): number => {
   const move = usePunch()
   const vine = useVine()
   const shuffleBananas = useShuffleColoredBananas()
+  const hasDaySwitch = useDaySwitch()
+  const DKPortal = useFrontMillPortal()
+  const hasMiniMonkey = useMini()
   let bananas = useChunkyMedalCommonLogic()
 
   if (!inStage.in) {
@@ -52,6 +56,9 @@ export const useChunkyMedalInLogic = (): number => {
   }
   if (!kong) {
     return 0
+  }
+  if (DKPortal && !hasDaySwitch.in && (!hasMiniMonkey && !move)) {
+    return 0 //Bizarre ALEX EDIT to address an edge case of getting a DK Portal in the Front Mill and not having Day (with Time of Day in the rotation) or Back Mill access to get out
   }
   if (shuffleBananas) {
     return 100
@@ -76,6 +83,9 @@ export const useChunkyMedalOutLogic = (): number => {
   const move = usePunch()
   const vine = useVine()
   const shuffleBananas = useShuffleColoredBananas()
+  const hasDaySwitch = useDaySwitch()
+  const DKPortal = useFrontMillPortal()
+  const hasMiniMonkey = useMini()
   let bananas = useChunkyMedalCommonLogic()
 
   if (!inStage.out) {
@@ -83,6 +93,9 @@ export const useChunkyMedalOutLogic = (): number => {
   }
   if (!kong) {
     return 0
+  }
+  if (DKPortal && !hasDaySwitch.out && (!hasMiniMonkey && !move)) {
+    return 0 //Bizarre ALEX EDIT to address an edge case of getting a DK Portal in the Front Mill and not having Day (with Time of Day in the rotation) or Back Mill access to get out
   }
   if (shuffleBananas) {
     return 100
