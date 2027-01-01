@@ -177,6 +177,18 @@ export const useNightSwitch = (): LogicBool => {
   }
 }
 
+//A bizarre ALEX EDIT (and my first of 2027) to address an equally bizarre edge case regarding Time of Day: if given a DK Portal in the Front Mill, can we get out to access the rest of the level? You'd be surprised to learn that the first 2027 seed I played had an answer of "no"! =_=;
+export const useFrontMillEscape = (): LogicBool => {
+  const DKPortal = useFrontMillPortal()
+  const hasDay = useForestDay && useDaySwitch()
+  const hasMiniMonkey = useMini()
+  const hasFalconPunch = usePunch()
+  return {
+    in: DKPortal && (hasDay.in || (hasMiniMonkey && hasFalconPunch)), //The latter two are to access Back Mill and get out that way.
+    out: DKPortal && (hasDay.out || (hasMiniMonkey && hasFalconPunch))
+  }
+}
+
 /**
  * Can we access the spider boss room?
  * @returns true if we can access the spider boss room.

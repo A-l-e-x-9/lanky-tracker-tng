@@ -4,9 +4,7 @@ import {
   useHighGrab,
   usePeanut,
   useRocket,
-  useSpring,
-  useMini,
-  usePunch
+  useSpring
 } from '@renderer/hooks/kongs'
 import { useShuffleColoredBananas } from '@renderer/hooks/settings'
 import {
@@ -18,7 +16,7 @@ import {
   useForestOwl,
   usePlayForest,
   useSlamForest,
-  useFrontMillPortal
+  useFrontMillEscape
 } from '..'
 
 const useDiddyMedalCommonLogic = (): number => {
@@ -49,10 +47,7 @@ export const useDiddyMedalInLogic = (): number => {
   const music = useGuitar()
   const pad = useSpring()
   const shuffleBananas = useShuffleColoredBananas()
-  const hasDaySwitch = useDaySwitch()
-  const DKPortal = useFrontMillPortal()
-  const hasMiniMonkey = useMini()
-  const hasFalconPunch = usePunch()
+  const canGetOutOfFrontMill = useFrontMillEscape()
   let bananas = useDiddyMedalCommonLogic()
 
   if (!inStage.in) {
@@ -61,7 +56,7 @@ export const useDiddyMedalInLogic = (): number => {
   if (!kong) {
     return 0
   }
-  if (DKPortal && !hasDaySwitch.in && (!hasMiniMonkey && !hasFalconPunch)) {
+  if (!canGetOutOfFrontMill.in) {
     return 0 //Bizarre ALEX EDIT to address an edge case of getting a DK Portal in the Front Mill and not having Day (with Time of Day in the rotation) or Back Mill access to get out
   }
   if (shuffleBananas) {
@@ -96,10 +91,7 @@ export const useDiddyMedalOutLogic = (): number => {
   const gun = usePeanut()
   const pad = useSpring()
   const shuffleBananas = useShuffleColoredBananas()
-  const hasDaySwitch = useDaySwitch()
-  const DKPortal = useFrontMillPortal()
-  const hasMiniMonkey = useMini()
-  const hasFalconPunch = usePunch()
+  const canGetOutOfFrontMill = useFrontMillEscape()
   let bananas = useDiddyMedalCommonLogic()
 
   if (!inStage.out) {
@@ -108,7 +100,7 @@ export const useDiddyMedalOutLogic = (): number => {
   if (!kong) {
     return 0
   }
-  if (DKPortal && !hasDaySwitch.out && (!hasMiniMonkey && !hasFalconPunch)) {
+  if (!canGetOutOfFrontMill.out) {
     return 0 //Bizarre ALEX EDIT to address an edge case of getting a DK Portal in the Front Mill and not having Day (with Time of Day in the rotation) or Back Mill access to get out
   }
   if (shuffleBananas) {
